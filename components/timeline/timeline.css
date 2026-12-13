@@ -1,0 +1,153 @@
+/* Timeline. Batang waktu mendatar untuk setiap tugas, dari tanggal mulai sampai tanggal selesai. */
+.xui-timeline {
+  --_label: calc(var(--xui-size-sidebar) * 0.6);
+  display: flex;
+  flex-direction: column;
+  overflow-x: auto;
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+}
+
+.xui-timeline-list {
+  display: flex;
+  flex-direction: column;
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-timeline-row {
+  display: grid;
+  grid-template-columns: var(--_label) minmax(calc(var(--_label) * 2), 1fr);
+  align-items: stretch;
+  border-block-start: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-timeline-head {
+  border-block-start-width: var(--xui-border-width-none);
+  background-color: var(--xui-bg-subtle);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--xui-text-muted);
+}
+
+.xui-timeline-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--xui-space-1);
+  min-inline-size: 0;
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-inline-end: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text);
+}
+
+.xui-timeline-head > .xui-timeline-label {
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+.xui-timeline-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: inherit;
+}
+
+a.xui-timeline-name:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+  border-radius: var(--xui-radius-xs);
+}
+
+.xui-timeline-meta {
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-regular);
+  color: var(--xui-text-muted);
+}
+
+.xui-timeline-track {
+  position: relative;
+  min-block-size: var(--xui-size-control-lg);
+}
+
+.xui-timeline-tick {
+  --_start: 0%;
+  position: absolute;
+  inset-block: var(--xui-space-0);
+  inset-inline-start: var(--_start);
+  display: flex;
+  align-items: center;
+  padding-inline-start: var(--xui-space-2);
+  border-inline-start: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  white-space: nowrap;
+}
+
+.xui-timeline-bar {
+  --_start: 0%;
+  --_span: 0%;
+  --_tone: var(--xui-primary);
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: var(--_start);
+  inline-size: var(--_span);
+  min-inline-size: var(--xui-space-3);
+  block-size: var(--xui-space-5);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--_tone);
+  transform: translateY(-50%);
+}
+
+.xui-timeline-bar.theme-success { --_tone: var(--xui-success); }
+.xui-timeline-bar.theme-danger { --_tone: var(--xui-danger); }
+.xui-timeline-bar.theme-warning { --_tone: var(--xui-warning); }
+.xui-timeline-bar.theme-info { --_tone: var(--xui-info); }
+.xui-timeline-bar.theme-secondary { --_tone: var(--xui-text-muted); }
+
+.xui-timeline-today {
+  --_start: 0%;
+  position: absolute;
+  inset-block: var(--xui-space-0);
+  inset-inline-start: var(--_start);
+  inline-size: var(--xui-border-width-thick);
+  background-color: var(--xui-danger);
+}
+
+.xui-timeline-row-disabled > .xui-timeline-label,
+.xui-timeline-row-disabled .xui-timeline-bar {
+  opacity: var(--xui-opacity-disabled);
+}
+
+.xui-timeline-row:not(.xui-timeline-head):not(.xui-timeline-row-disabled):hover {
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-timeline-message {
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-5);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-timeline-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-2);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-block-start: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-timeline-legend-mark {
+  inline-size: var(--xui-border-width-thick);
+  block-size: var(--xui-space-4);
+  background-color: var(--xui-danger);
+}

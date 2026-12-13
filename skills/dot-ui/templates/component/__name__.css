@@ -1,0 +1,8 @@
+/* __Title__. Hanya boleh memakai token --xui-. */
+.xui-__name__ {
+  padding: var(--xui-space-5);
+  color: var(--xui-text);
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+}

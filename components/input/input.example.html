@@ -1,0 +1,31 @@
+<div class="vstack gap-4 xui-form-narrow">
+  <div class="form-field xui-field">
+    <label for="inputContohNama" class="form-label">Nama lengkap<span class="xui-field-required" aria-hidden="true"> *</span></label>
+    <input type="text" class="form-control xui-input" id="inputContohNama" placeholder="Contoh: Arbianto Mauday" required>
+  </div>
+  <div class="form-field xui-field">
+    <div class="xui-field-label-row">
+      <label for="inputContohAkun" class="form-label">Email atau username</label>
+      <a href="#inputContohLupa">Lupa password?</a>
+    </div>
+    <div class="xui-input-group">
+      <span class="xui-input-icon xui-input-icon-start" aria-hidden="true"><i class="bi bi-person"></i></span>
+      <input type="text" class="form-control form-control-lg xui-input xui-input-tinted" id="inputContohAkun" value="orin.connect">
+      <span class="xui-input-icon xui-input-icon-end xui-input-icon-success" aria-hidden="true"><i class="bi bi-check-circle-fill"></i></span>
+    </div>
+  </div>
+  <div class="form-field xui-field">
+    <label for="inputContohEmail" class="form-label">Email</label>
+    <input type="email" class="form-control xui-input" id="inputContohEmail" value="software@globalxtreme.dev" aria-describedby="inputContohEmailHint">
+    <div class="form-text" id="inputContohEmailHint">Dipakai untuk masuk dan menerima notifikasi.</div>
+  </div>
+  <div class="form-field xui-field">
+    <label for="inputContohUser" class="form-label">Username</label>
+    <input type="text" class="form-control xui-input is-invalid" id="inputContohUser" value="admin" aria-invalid="true" aria-describedby="inputContohUserError">
+    <div class="invalid-feedback d-block" id="inputContohUserError">Username sudah dipakai. Coba yang lain.</div>
+  </div>
+  <div class="form-field xui-field">
+    <label for="inputContohRole" class="form-label">Role</label>
+    <input type="text" class="form-control xui-input" id="inputContohRole" value="Super Admin" disabled>
+  </div>
+</div>

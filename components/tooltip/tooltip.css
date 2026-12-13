@@ -1,0 +1,18 @@
+/* Tooltip. Keterangan singkat yang muncul saat kursor atau fokus berada di sebuah elemen. */
+.xui-tooltip {
+  --bs-tooltip-bg: var(--xui-bg-inverse);
+  --bs-tooltip-color: var(--xui-text-inverse);
+  --bs-tooltip-font-size: var(--xui-font-size-xs);
+  --bs-tooltip-padding-x: var(--xui-space-3);
+  --bs-tooltip-padding-y: var(--xui-space-2);
+  --bs-tooltip-border-radius: var(--xui-radius-sm);
+  --bs-tooltip-max-width: var(--xui-size-sidebar);
+  --bs-tooltip-opacity: 1;
+  --bs-tooltip-zindex: var(--xui-z-tooltip);
+  --bs-tooltip-transition-duration: var(--xui-motion-duration-fast);
+  font-weight: var(--xui-font-weight-medium);
+}
+
+.xui-tooltip-anchor {
+  display: inline-flex;
+}

@@ -1,0 +1,63 @@
+/* Input. Tinggi, radius, dan warna dasar datang dari jembatan token ke Bootstrap 6. */
+.xui-input {
+  --bs-control-border-color: var(--xui-border-control);
+  --bs-control-border-radius: var(--xui-radius-md);
+  --bs-control-bg: var(--xui-bg-surface);
+  --bs-control-box-shadow: var(--xui-shadow-none);
+  --bs-control-placeholder-color: var(--xui-text-muted);
+  --bs-control-disabled-bg: var(--xui-bg-muted);
+  --bs-control-disabled-color: var(--xui-text);
+}
+
+.xui-input:hover:not(:disabled):not(:focus) {
+  border-color: var(--xui-border-strong);
+}
+
+/* Fokus: garis tepi emas dan cincin emas tipis, seperti kotak "Email or username" di screenshot login. */
+.xui-input:focus {
+  border-color: var(--xui-primary);
+  outline: var(--xui-border-width-focus) solid color-mix(in srgb, var(--xui-primary) 30%, transparent);
+  outline-offset: var(--xui-space-0);
+}
+
+.xui-input.is-invalid {
+  border-color: var(--xui-danger);
+}
+
+.xui-input.is-invalid:focus {
+  outline-color: color-mix(in srgb, var(--xui-danger) 25%, transparent);
+}
+
+.xui-input[readonly] {
+  background-color: var(--xui-bg-muted);
+}
+
+/* Latar biru muda. Contoh di screenshot: kotak isian halaman login. */
+.xui-input-tinted {
+  --bs-control-bg: var(--xui-info-subtle);
+  --bs-control-border-color: var(--xui-info-subtle);
+}
+
+/* Input dengan ikon di kiri atau kanan. */
+.xui-input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.xui-input-icon {
+  position: absolute;
+  inset-block: var(--xui-space-0);
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--xui-size-icon-sm);
+  color: var(--xui-text-muted);
+  pointer-events: none;
+}
+
+.xui-input-icon-start { inset-inline-start: var(--xui-space-5); }
+.xui-input-icon-end { inset-inline-end: var(--xui-space-5); }
+.xui-input-icon-success { color: var(--xui-success); }
+
+.xui-input-group:has(.xui-input-icon-start) > .xui-input { padding-inline-start: var(--xui-space-9); }
+.xui-input-group:has(.xui-input-icon-end) > .xui-input { padding-inline-end: var(--xui-space-9); }

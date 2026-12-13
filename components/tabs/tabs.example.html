@@ -1,0 +1,46 @@
+<div class="vstack gap-7">
+  <div>
+    <ul class="nav nav-underline xui-tabs" role="tablist" aria-label="Pengaturan sistem">
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link active" id="tabsContohUmumTab" data-bs-toggle="tab" data-bs-target="#tabsContohUmum" role="tab" aria-controls="tabsContohUmum" aria-selected="true">Umum</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link" id="tabsContohRoleTab" data-bs-toggle="tab" data-bs-target="#tabsContohRole" role="tab" aria-controls="tabsContohRole" aria-selected="false">Role <span class="badge xui-badge badge-subtle theme-secondary">4</span></button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link" id="tabsContohLogTab" data-bs-toggle="tab" data-bs-target="#tabsContohLog" role="tab" aria-controls="tabsContohLog" aria-selected="false">Log aktivitas</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link" role="tab" aria-selected="false" disabled>Tagihan</button>
+      </li>
+    </ul>
+    <div class="tab-content xui-tabs-panels">
+      <div class="tab-pane active" id="tabsContohUmum" role="tabpanel" aria-labelledby="tabsContohUmumTab" tabindex="0">Nama perusahaan, zona waktu, dan bahasa.</div>
+      <div class="tab-pane" id="tabsContohRole" role="tabpanel" aria-labelledby="tabsContohRoleTab" tabindex="0" aria-busy="true">
+        <div class="placeholder-glow" role="status">
+          <span class="visually-hidden">Memuat</span>
+          <span class="placeholder w-100"></span>
+          <span class="placeholder w-75"></span>
+        </div>
+      </div>
+      <div class="tab-pane" id="tabsContohLog" role="tabpanel" aria-labelledby="tabsContohLogTab" tabindex="0">
+        <div class="alert theme-danger mb-0" role="alert">Log gagal dimuat. Coba lagi.</div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <ul class="nav nav-pills xui-tabs" role="tablist" aria-label="Tampilan board">
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link active" id="tabsContohTabelTab" data-bs-toggle="tab" data-bs-target="#tabsContohTabel" role="tab" aria-controls="tabsContohTabel" aria-selected="true"><i class="bi bi-table" aria-hidden="true"></i>Tabel</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button type="button" class="nav-link" id="tabsContohKanbanTab" data-bs-toggle="tab" data-bs-target="#tabsContohKanban" role="tab" aria-controls="tabsContohKanban" aria-selected="false"><i class="bi bi-kanban" aria-hidden="true"></i>Kanban</button>
+      </li>
+    </ul>
+    <div class="tab-content xui-tabs-panels">
+      <div class="tab-pane active" id="tabsContohTabel" role="tabpanel" aria-labelledby="tabsContohTabelTab" tabindex="0">Tugas ditampilkan sebagai tabel.</div>
+      <div class="tab-pane" id="tabsContohKanban" role="tabpanel" aria-labelledby="tabsContohKanbanTab" tabindex="0">Tugas ditampilkan sebagai kolom kanban.</div>
+    </div>
+  </div>
+</div>

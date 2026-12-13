@@ -1,0 +1,49 @@
+/* Skeleton. Kerangka abu-abu yang berdenyut selama isi dimuat. Memakai class placeholder Bootstrap 6. */
+.xui-skeleton-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-3);
+}
+
+.xui-skeleton {
+  display: block;
+  border-radius: var(--xui-radius-xs);
+  background-color: var(--xui-border-control);
+}
+
+.xui-skeleton-circle {
+  flex-shrink: 0;
+  border-radius: var(--xui-radius-pill);
+  inline-size: var(--xui-size-avatar-md);
+  block-size: var(--xui-size-avatar-md);
+}
+
+.xui-skeleton-circle.xui-skeleton-sm {
+  inline-size: var(--xui-size-avatar-sm);
+  block-size: var(--xui-size-avatar-sm);
+}
+
+.xui-skeleton-circle.xui-skeleton-lg {
+  inline-size: var(--xui-size-avatar-lg);
+  block-size: var(--xui-size-avatar-lg);
+}
+
+.xui-skeleton-rect {
+  inline-size: 100%;
+  border-radius: var(--xui-radius-md);
+  block-size: calc(var(--xui-space-11) * 2);
+}
+
+.xui-skeleton-rect.xui-skeleton-sm {
+  block-size: var(--xui-space-11);
+}
+
+.xui-skeleton-rect.xui-skeleton-lg {
+  block-size: calc(var(--xui-space-11) * 4);
+}
+
+/* Kerangka diam: dipakai saat pemuatan gagal atau dijeda. */
+.xui-skeleton-static .xui-skeleton {
+  animation: none;
+  opacity: var(--xui-opacity-disabled);
+}

@@ -1,0 +1,35 @@
+/* Modal. Memakai elemen <dialog class="dialog"> milik Bootstrap 6. */
+.xui-modal {
+  --bs-dialog-width: var(--xui-size-dialog);
+  --bs-dialog-padding: var(--xui-space-6);
+  --bs-dialog-bg: var(--xui-bg-surface);
+  --bs-dialog-color: var(--xui-text);
+  --bs-dialog-border-color: var(--xui-border);
+  --bs-dialog-border-radius: var(--xui-radius-xl);
+  --bs-dialog-box-shadow: var(--xui-shadow-lg);
+  --bs-dialog-header-border-color: var(--xui-border-subtle);
+  --bs-dialog-footer-border-color: var(--xui-border-subtle);
+  --bs-dialog-footer-gap: var(--xui-space-3);
+  --bs-dialog-transition-duration: var(--xui-motion-duration-slow);
+  --bs-dialog-backdrop-bg: color-mix(in srgb, var(--xui-backdrop) calc(var(--xui-opacity-backdrop) * 100%), transparent);
+}
+
+.xui-modal .dialog-title {
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-modal-description {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-modal-busy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin-inline-end: auto;
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}

@@ -1,0 +1,19 @@
+/* Switch. Latar aktif memakai --bs-control-checked-bg yang dijembatani ke --xui-primary. */
+.xui-switch .switch {
+  --bs-switch-bg: var(--xui-bg-muted);
+  --bs-switch-border-color: var(--xui-border);
+  --bs-switch-indicator-bg: var(--xui-text-muted);
+  --bs-switch-checked-indicator-bg: var(--xui-bg-surface);
+  --bs-switch-checked-bg: var(--xui-primary);
+  --bs-switch-transition-duration: var(--xui-motion-duration-base);
+  cursor: pointer;
+}
+
+.xui-switch .switch:has(input:disabled) {
+  cursor: not-allowed;
+}
+
+.xui-switch label {
+  cursor: pointer;
+  color: var(--xui-text);
+}

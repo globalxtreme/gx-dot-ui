@@ -1,0 +1,78 @@
+<div class="hstack gap-6 flex-wrap align-items-start">
+  <span class="xui-menu-wrap">
+    <button type="button" class="xui-navbar-profile" data-bs-toggle="menu" data-bs-placement="bottom-start" aria-expanded="false" aria-label="Menu akun Local Admin">
+      <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">LA</span>
+      <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Local Admin</span><span class="xui-navbar-profile-role">Owner</span></span>
+      <i class="bi bi-chevron-down" aria-hidden="true"></i>
+    </button>
+    <div class="menu xui-menu xui-profile-menu" aria-label="Menu akun">
+      <div class="xui-profile-menu-head">
+        <span class="avatar xui-avatar xui-avatar-lg xui-profile-menu-avatar" aria-hidden="true">LA<span class="avatar-status status-online"></span></span>
+        <div class="xui-profile-menu-who">
+          <p class="xui-profile-menu-name">Local Admin</p>
+          <p class="xui-profile-menu-email">orin.connect@projectconnect.local</p>
+        </div>
+      </div>
+      <div class="xui-profile-menu-foot">
+        <button type="button" class="xui-profile-menu-signout"><i class="bi bi-box-arrow-right" aria-hidden="true"></i><span>Keluar</span></button>
+        <span>Versi 2026.12.12.6</span>
+      </div>
+    </div>
+  </span>
+
+  <div class="menu xui-menu xui-profile-menu xui-profile-menu-static" aria-label="Menu akun, contoh terbuka">
+    <div class="xui-profile-menu-head">
+      <span class="avatar xui-avatar xui-avatar-lg xui-profile-menu-avatar" aria-hidden="true">LA<span class="avatar-status status-online"></span></span>
+      <div class="xui-profile-menu-who">
+        <p class="xui-profile-menu-name">Local Admin</p>
+        <p class="xui-profile-menu-email">orin.connect@projectconnect.local</p>
+        <div class="xui-profile-menu-tags">
+          <span class="xui-profile-menu-tag xui-profile-menu-tag-primary"><i class="bi bi-patch-check-fill" aria-hidden="true"></i>Owner</span>
+          <span class="xui-profile-menu-tag">GlobalXtreme</span>
+        </div>
+      </div>
+    </div>
+    <div class="xui-profile-menu-tiles">
+      <a class="xui-profile-menu-tile" href="#profileContohProfil">
+        <span class="xui-profile-menu-icon xui-profile-menu-icon-info" aria-hidden="true"><i class="bi bi-person-circle"></i></span>
+        <span class="xui-profile-menu-title">Profil</span>
+        <span class="xui-profile-menu-text">Data diri dan preferensi</span>
+      </a>
+      <a class="xui-profile-menu-tile" href="#profileContohWorkspace">
+        <span class="xui-profile-menu-icon xui-profile-menu-icon-accent" aria-hidden="true"><i class="bi bi-columns-gap"></i></span>
+        <span class="xui-profile-menu-title">Semua workspace</span>
+        <span class="xui-profile-menu-text">Pindah atau buat baru</span>
+      </a>
+    </div>
+    <div class="xui-profile-menu-list">
+      <button type="button" class="xui-profile-menu-item">
+        <span class="xui-profile-menu-icon xui-profile-menu-icon-success" aria-hidden="true"><i class="bi bi-download"></i></span>
+        <span class="xui-profile-menu-item-body"><span class="xui-profile-menu-title">Pasang aplikasi</span><span class="xui-profile-menu-text">Buka seperti aplikasi desktop</span></span>
+      </button>
+      <button type="button" class="xui-profile-menu-item">
+        <span class="xui-profile-menu-icon xui-profile-menu-icon-danger" aria-hidden="true"><i class="bi bi-chat-heart"></i></span>
+        <span class="xui-profile-menu-item-body"><span class="xui-profile-menu-title">Kirim masukan</span><span class="xui-profile-menu-text">Beri tahu tim apa yang perlu diperbaiki</span></span>
+      </button>
+      <button type="button" class="xui-profile-menu-item" disabled>
+        <span class="xui-profile-menu-icon xui-profile-menu-icon-warning" aria-hidden="true"><i class="bi bi-shield-lock"></i></span>
+        <span class="xui-profile-menu-item-body"><span class="xui-profile-menu-title">Platform Admin</span><span class="xui-profile-menu-text">Hanya untuk pemilik platform</span></span>
+      </button>
+    </div>
+    <div class="xui-profile-menu-foot">
+      <button type="button" class="xui-profile-menu-signout"><i class="bi bi-box-arrow-right" aria-hidden="true"></i><span>Keluar</span></button>
+      <span>Versi 2026.12.12.6</span>
+    </div>
+  </div>
+
+  <div class="vstack gap-4">
+    <div class="menu xui-menu xui-profile-menu xui-profile-menu-static" aria-label="Menu akun, sedang dimuat" aria-busy="true">
+      <p class="xui-profile-menu-message" role="status"><span class="spinner-border spinner-sm" aria-hidden="true"></span><span>Memuat akun</span></p>
+    </div>
+    <div class="menu xui-menu xui-profile-menu xui-profile-menu-static" aria-label="Menu akun, gagal dimuat">
+      <p class="xui-profile-menu-message xui-profile-menu-message-error" role="alert">Akun gagal dimuat. Coba lagi.</p>
+      <div class="xui-profile-menu-foot">
+        <button type="button" class="xui-profile-menu-signout"><i class="bi bi-box-arrow-right" aria-hidden="true"></i><span>Keluar</span></button>
+      </div>
+    </div>
+  </div>
+</div>

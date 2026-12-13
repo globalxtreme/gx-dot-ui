@@ -1,0 +1,83 @@
+/* Stat Card. Satu angka ringkasan: kotak ikon di kiri, label huruf besar, angka berwarna, lalu keterangan. Dibangun di atas Card. */
+.xui-stat-card > .card-body {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--xui-space-5);
+}
+
+.xui-stat-card-main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: var(--xui-space-2);
+  min-width: 0;
+}
+
+.xui-stat-card-label {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--xui-text-muted);
+}
+
+.xui-stat-card-value {
+  margin: var(--xui-space-0);
+  font-family: var(--xui-font-display);
+  font-size: var(--xui-font-size-2xl);
+  font-weight: var(--xui-font-weight-extrabold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--_tone-text, var(--xui-text));
+}
+
+.xui-stat-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-3);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-stat-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  inline-size: var(--xui-size-control-lg);
+  block-size: var(--xui-size-control-lg);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--_tone-bg, var(--xui-primary-subtle));
+  font-size: var(--xui-size-icon-md);
+  color: var(--_tone-text, var(--xui-primary-text));
+}
+
+/* Warna menurut makna angka. */
+.xui-stat-card-danger { --_tone-bg: var(--xui-danger-subtle); --_tone-text: var(--xui-danger-text); --_tone: var(--xui-danger); }
+.xui-stat-card-warning { --_tone-bg: var(--xui-warning-subtle); --_tone-text: var(--xui-warning-text); --_tone: var(--xui-warning); }
+.xui-stat-card-success { --_tone-bg: var(--xui-success-subtle); --_tone-text: var(--xui-success-text); --_tone: var(--xui-success); }
+.xui-stat-card-info { --_tone-bg: var(--xui-info-subtle); --_tone-text: var(--xui-info-text); --_tone: var(--xui-info); }
+
+/* Garis kemajuan tipis di bawah keterangan. Lebarnya diisi lewat --_progress. */
+.xui-stat-card-progress {
+  inline-size: 100%;
+  max-inline-size: var(--xui-size-form);
+  block-size: var(--xui-space-2);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-muted);
+  overflow: hidden;
+}
+
+.xui-stat-card-progress > span {
+  display: block;
+  inline-size: var(--_progress, 0%);
+  block-size: 100%;
+  border-radius: inherit;
+  background-color: var(--_tone, var(--xui-primary));
+}
+
+.xui-stat-card-error .xui-stat-card-value {
+  color: var(--xui-text-muted);
+}

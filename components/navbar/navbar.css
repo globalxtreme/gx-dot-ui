@@ -1,0 +1,225 @@
+/* Navbar. Bilah atas setinggi 56px. Susunan dari screenshot: tombol menu, judul halaman, lalu di kanan kotak cari, muat ulang, bahasa, mode gelap, lonceng, dan profil. */
+.xui-navbar {
+  --bs-navbar-min-height: var(--xui-size-topbar);
+  --bs-navbar-padding-x: var(--xui-grid-page-padding);
+  --bs-navbar-padding-y: var(--xui-space-0);
+  --bs-navbar-color: var(--xui-text-secondary);
+  --bs-navbar-hover-color: var(--xui-text);
+  --bs-navbar-active-color: var(--xui-text);
+  --bs-navbar-disabled-color: var(--xui-text-muted);
+  --bs-navbar-brand-color: var(--xui-text);
+  --bs-navbar-brand-hover-color: var(--xui-text);
+  --bs-navbar-brand-font-size: var(--xui-font-size-lg);
+  --bs-navbar-brand-font-weight: var(--xui-font-weight-bold);
+  --bs-navbar-brand-margin-end: var(--xui-space-7);
+  --bs-navbar-nav-link-padding-x: var(--xui-space-4);
+  flex-wrap: nowrap;
+  gap: var(--xui-space-4);
+  min-height: var(--xui-size-topbar);
+  padding-inline: var(--xui-grid-page-padding);
+  background-color: var(--xui-bg-surface);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-navbar-sticky {
+  position: sticky;
+  top: var(--xui-space-0);
+  z-index: var(--xui-z-sticky);
+}
+
+.xui-navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  font-family: var(--xui-font-display);
+  text-decoration: none;
+}
+
+/* Tanda merek: kotak kuning dengan huruf atau logo di dalamnya. */
+.xui-navbar-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--xui-size-control-sm);
+  block-size: var(--xui-size-control-sm);
+  border-radius: var(--xui-radius-sm);
+  background-color: var(--xui-primary);
+  color: var(--xui-primary-contrast);
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-extrabold);
+}
+
+.xui-navbar-links {
+  align-items: stretch;
+  align-self: stretch;
+  gap: var(--xui-space-2);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-navbar-links .nav-link {
+  display: flex;
+  align-items: center;
+  block-size: 100%;
+  padding-inline: var(--xui-space-4);
+  border-bottom: var(--xui-border-width-thick) solid transparent;
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text-secondary);
+  text-decoration: none;
+}
+
+.xui-navbar-links .nav-link:hover {
+  color: var(--xui-text);
+}
+
+.xui-navbar-links .nav-link.active {
+  color: var(--xui-text);
+  border-bottom-color: var(--xui-primary);
+}
+
+.xui-navbar-links .nav-link.disabled {
+  color: var(--xui-text-muted);
+  pointer-events: none;
+}
+
+.xui-navbar-links .nav-link:focus-visible,
+.xui-navbar .navbar-brand:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin-inline-start: auto;
+}
+
+/* Garis proses tipis di tepi bawah saat halaman sedang memuat. */
+.xui-navbar-progress {
+  position: absolute;
+  inset-inline: var(--xui-space-0);
+  inset-block-end: calc(var(--xui-border-width-thin) * -1);
+  block-size: var(--xui-border-width-thick);
+  background-image: var(--xui-gradient-brand-2);
+  animation: xui-navbar-progress var(--xui-motion-duration-slow) var(--xui-motion-ease-standard) infinite alternate;
+}
+
+@keyframes xui-navbar-progress {
+  from { opacity: var(--xui-opacity-disabled); }
+  to { opacity: 1; }
+}
+
+/* Judul halaman di sebelah tombol menu, misalnya "Inbox". */
+.xui-navbar-title {
+  margin: var(--xui-space-0);
+  font-family: var(--xui-font-display);
+  font-size: var(--xui-font-size-xl);
+  font-weight: var(--xui-font-weight-extrabold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+  white-space: nowrap;
+}
+
+/* Tombol pembuka pencarian: terlihat seperti kotak cari dengan petunjuk tombol pintas. */
+.xui-navbar-search {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  inline-size: calc(var(--xui-size-form) * 0.5);
+  min-block-size: var(--xui-size-control-md);
+  padding: var(--xui-space-0) var(--xui-space-3) var(--xui-space-0) var(--xui-space-5);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-surface);
+  font: inherit;
+  color: var(--xui-text-muted);
+  text-align: start;
+  cursor: pointer;
+}
+
+.xui-navbar-search > span {
+  flex: 1 1 auto;
+}
+
+.xui-navbar-search > kbd {
+  padding: var(--xui-space-1) var(--xui-space-3);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-sm);
+  background-color: var(--xui-bg-subtle);
+  font-family: var(--xui-font-body);
+  font-size: var(--xui-font-size-2xs);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text-secondary);
+}
+
+.xui-navbar-search:hover {
+  border-color: var(--xui-border-strong);
+}
+
+/* Tombol profil: avatar kecil, nama, peran, dan panah. */
+.xui-navbar-profile {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  min-block-size: var(--xui-size-control-md);
+  padding: var(--xui-space-1) var(--xui-space-5) var(--xui-space-1) var(--xui-space-2);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-surface);
+  font: inherit;
+  color: var(--xui-text);
+  text-align: start;
+  cursor: pointer;
+}
+
+.xui-navbar-profile-text {
+  display: flex;
+  flex-direction: column;
+  line-height: var(--xui-line-height-tight);
+}
+
+.xui-navbar-profile-name {
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-navbar-profile-role {
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-navbar-profile > .bi-chevron-down {
+  font-size: var(--xui-font-size-xs);
+  transition: transform var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-navbar-profile[aria-expanded="true"] > .bi-chevron-down {
+  transform: rotate(180deg);
+}
+
+.xui-navbar-profile:hover,
+.xui-navbar-profile[aria-expanded="true"] {
+  border-color: var(--xui-primary);
+  outline: var(--xui-border-width-focus) solid color-mix(in srgb, var(--xui-primary) 30%, transparent);
+}
+
+.xui-navbar-search:focus-visible,
+.xui-navbar-profile:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-navbar-profile:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+@media (max-width: 767.98px) {
+  .xui-navbar-search,
+  .xui-navbar-profile-text {
+    display: none;
+  }
+}

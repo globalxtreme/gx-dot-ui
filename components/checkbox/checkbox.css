@@ -1,0 +1,23 @@
+/* Checkbox. Warna centang dan latar terpilih datang dari --bs-control-checked-bg yang dijembatani ke --xui-primary. */
+.xui-checkbox .check {
+  --bs-check-border-color: var(--xui-border-control);
+  --bs-check-border-radius: var(--xui-radius-xs);
+  cursor: pointer;
+}
+
+.xui-checkbox .check:hover:not(:disabled):not(:checked) {
+  border-color: var(--xui-text-secondary);
+}
+
+.xui-checkbox .check:disabled {
+  cursor: not-allowed;
+}
+
+.xui-checkbox .check.is-invalid {
+  border-color: var(--xui-danger);
+}
+
+.xui-checkbox label {
+  cursor: pointer;
+  color: var(--xui-text);
+}

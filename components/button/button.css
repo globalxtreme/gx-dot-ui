@@ -1,0 +1,133 @@
+/* Button. Warna datang dari class theme-* Bootstrap 6 yang sudah dijembatani ke token --xui-. */
+.xui-button {
+  --bs-btn-font-weight: var(--xui-font-weight-semibold);
+  --bs-btn-gap: var(--xui-space-3);
+  --bs-btn-border-radius: var(--xui-radius-md);
+  --bs-btn-transition-duration: var(--xui-motion-duration-base);
+  --bs-btn-disabled-opacity: var(--xui-opacity-disabled);
+}
+
+.xui-button.btn-solid.theme-primary:hover:not(:disabled) {
+  background-color: var(--xui-primary-hover);
+  border-color: var(--xui-primary-hover);
+}
+
+.xui-button.btn-solid.theme-primary:active:not(:disabled) {
+  background-color: var(--xui-primary-active);
+  border-color: var(--xui-primary-active);
+}
+
+/* Tombol sekunder: latar putih, garis tepi tipis, teks gelap. Contoh di screenshot: "Cancel", "Trash". */
+.xui-button.btn-outline.theme-secondary {
+  --bs-btn-bg: var(--xui-bg-surface);
+  --bs-btn-color: var(--xui-text);
+  --bs-btn-border-color: var(--xui-border-strong);
+  --bs-btn-disabled-bg: var(--xui-bg-surface);
+  --bs-btn-disabled-color: var(--xui-text-muted);
+  --bs-btn-disabled-border-color: var(--xui-border);
+}
+
+.xui-button.btn-outline.theme-secondary:hover:not(:disabled) {
+  background-color: var(--xui-bg-subtle);
+  border-color: var(--xui-border-strong);
+  color: var(--xui-text);
+}
+
+.xui-button.btn-outline.theme-secondary:active:not(:disabled) {
+  background-color: var(--xui-bg-muted);
+  border-color: var(--xui-border-strong);
+  color: var(--xui-text);
+}
+
+.xui-button-pill {
+  --bs-btn-border-radius: var(--xui-radius-pill);
+}
+
+.xui-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+/* Tombol ikon: lingkaran 32px dengan garis tepi. Contoh di screenshot: ubah dan hapus di baris tabel. */
+.xui-icon-button {
+  --_size: var(--xui-size-control-sm);
+  --_color: var(--xui-text-secondary);
+  --_border: var(--xui-text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  inline-size: var(--_size);
+  block-size: var(--_size);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-thin) solid var(--_border);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-surface);
+  font-size: var(--xui-size-icon-sm);
+  color: var(--_color);
+  cursor: pointer;
+  transition: background-color var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-icon-button-md {
+  --_size: var(--xui-size-control-md);
+}
+
+/* Bentuk kotak bersudut tumpul. Contoh di screenshot: ubah dan hapus di halaman System Settings. */
+.xui-icon-button-square {
+  --_border: var(--xui-border);
+  border-radius: var(--xui-radius-md);
+}
+
+/* Tanpa garis tepi tebal: garis tepi tipis abu-abu. Contoh: lonceng di bilah atas. */
+.xui-icon-button-soft {
+  --_border: var(--xui-border);
+}
+
+.xui-icon-button-danger {
+  --_color: var(--xui-danger);
+  --_border: var(--xui-danger);
+}
+
+.xui-icon-button-square.xui-icon-button-danger {
+  --_border: var(--xui-border);
+}
+
+/* Latar emas muda. Contoh di screenshot: tombol muat ulang di bilah atas. */
+.xui-icon-button-primary {
+  --_color: var(--xui-primary-text);
+  --_border: var(--xui-primary-muted);
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-icon-button:hover:not(:disabled) {
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-icon-button-danger:hover:not(:disabled) {
+  background-color: var(--xui-danger-subtle);
+}
+
+.xui-icon-button-primary:hover:not(:disabled) {
+  background-color: var(--xui-primary-muted);
+}
+
+.xui-icon-button:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-icon-button:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-icon-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+/* Tanpa garis tepi dan tanpa latar. Contoh di screenshot: tombol menu dan tombol mode gelap di bilah atas. */
+.xui-icon-button-ghost {
+  --_border: transparent;
+  background-color: transparent;
+  font-size: var(--xui-size-icon-md);
+}

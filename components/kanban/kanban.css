@@ -1,0 +1,131 @@
+/* Kanban. Papan berisi kolom status. Setiap kolom berisi kartu tugas. */
+.xui-kanban {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--xui-space-5);
+  padding-block-end: var(--xui-space-3);
+  overflow-x: auto;
+}
+
+.xui-kanban-column {
+  display: flex;
+  flex: 1 0 calc(var(--xui-size-sidebar) * 0.8);
+  flex-direction: column;
+  gap: var(--xui-space-4);
+  max-inline-size: var(--xui-size-sidebar);
+  padding: var(--xui-space-4);
+  border: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-kanban-column-over {
+  border-color: var(--xui-primary);
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-kanban-column-header {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-kanban-column-title {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text);
+}
+
+.xui-kanban-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-3);
+  min-block-size: var(--xui-size-control-md);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-kanban-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-3);
+  padding: var(--xui-space-4);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-md);
+  background-color: var(--xui-bg-surface);
+  box-shadow: var(--xui-shadow-xs);
+}
+
+.xui-kanban-card[draggable='true'] {
+  cursor: grab;
+}
+
+.xui-kanban-card:hover:not(.xui-kanban-card-disabled) {
+  border-color: var(--xui-border-strong);
+  box-shadow: var(--xui-shadow-sm);
+}
+
+.xui-kanban-card-dragging {
+  opacity: var(--xui-opacity-disabled);
+}
+
+.xui-kanban-card-disabled {
+  opacity: var(--xui-opacity-disabled);
+}
+
+.xui-kanban-card-title {
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+  background-color: transparent;
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-semibold);
+  line-height: var(--xui-line-height-tight);
+  text-align: start;
+  color: var(--xui-text);
+}
+
+button.xui-kanban-card-title {
+  cursor: pointer;
+}
+
+button.xui-kanban-card-title:hover {
+  text-decoration: underline;
+}
+
+button.xui-kanban-card-title:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+  border-radius: var(--xui-radius-xs);
+}
+
+.xui-kanban-card-text {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-secondary);
+}
+
+.xui-kanban-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-3);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-kanban-card-foot > .xui-menu-wrap {
+  margin-inline-start: auto;
+}
+
+.xui-kanban-empty {
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-4);
+  border: var(--xui-border-width-thin) dashed var(--xui-border-strong);
+  border-radius: var(--xui-radius-md);
+  font-size: var(--xui-font-size-sm);
+  text-align: center;
+  color: var(--xui-text-muted);
+}

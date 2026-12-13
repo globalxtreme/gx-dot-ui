@@ -1,0 +1,275 @@
+/* Date Range. Dua kotak tanggal (awal dan akhir) dengan kalender sendiri, bukan kalender bawaan browser. */
+.xui-date-range {
+  min-inline-size: 0;
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+}
+
+.xui-date-range > legend {
+  margin-block-end: var(--xui-space-2);
+}
+
+.xui-date-range-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--xui-space-3);
+}
+
+.xui-date-range-part {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 calc(var(--xui-size-control-md) * 4.5);
+  min-inline-size: 0;
+}
+
+.xui-date-range-separator {
+  display: inline-flex;
+  align-items: center;
+  block-size: var(--xui-size-control-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text-secondary);
+}
+
+.xui-date-range-sm .xui-date-range-separator {
+  block-size: var(--xui-size-control-sm);
+}
+
+/* Kotak pemicu. Tampilannya sama dengan Input, tetapi berupa tombol yang membuka kalender. */
+.xui-date-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-3);
+  inline-size: 100%;
+  text-align: start;
+  cursor: pointer;
+}
+
+.xui-date-trigger:disabled {
+  cursor: not-allowed;
+}
+
+.xui-date-trigger[aria-expanded="true"] {
+  border-color: var(--xui-primary);
+  outline: var(--xui-border-width-focus) solid color-mix(in srgb, var(--xui-primary) 30%, transparent);
+  outline-offset: var(--xui-space-0);
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-date-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xui-date-placeholder {
+  color: var(--xui-text-muted);
+}
+
+.xui-date-icon {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-sm);
+  color: var(--xui-text-muted);
+}
+
+/* Panel kalender. */
+.xui-datepicker {
+  position: absolute;
+  z-index: var(--xui-z-popover);
+  inset-block-start: calc(100% + var(--xui-space-3));
+  inset-inline-start: var(--xui-space-0);
+  inline-size: calc(var(--xui-size-control-lg) * 7 + var(--xui-space-4) * 2);
+  max-inline-size: calc(100vw - var(--xui-space-7));
+  overflow: hidden;
+  color: var(--xui-text);
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  box-shadow: var(--xui-shadow-md);
+}
+
+/* Panel yang selalu tampil. Dipakai di dokumen untuk menunjukkan kalender yang sedang terbuka. */
+.xui-datepicker-static {
+  position: static;
+  margin-block-start: var(--xui-space-3);
+}
+
+.xui-datepicker-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-3);
+  padding: var(--xui-space-4) var(--xui-space-4);
+  background-image: linear-gradient(to bottom, var(--xui-primary-subtle), var(--xui-bg-surface));
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-datepicker-title {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text);
+}
+
+.xui-datepicker-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--xui-size-control-sm);
+  block-size: var(--xui-size-control-sm);
+  padding: var(--xui-space-0);
+  color: var(--xui-text-secondary);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-pill);
+  cursor: pointer;
+}
+
+.xui-datepicker-nav:hover:not(:disabled) {
+  color: var(--xui-text);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-datepicker-nav:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+}
+
+.xui-datepicker-nav:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-datepicker-grid {
+  inline-size: 100%;
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-2) var(--xui-space-4) var(--xui-space-4);
+  border-collapse: separate;
+  border-spacing: var(--xui-space-0);
+  table-layout: fixed;
+}
+
+.xui-datepicker-grid th {
+  block-size: var(--xui-size-control-md);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-semibold);
+  text-align: center;
+  color: var(--xui-text-muted);
+}
+
+.xui-datepicker-grid abbr {
+  text-decoration: none;
+}
+
+.xui-datepicker-grid td {
+  padding: var(--xui-space-0);
+  text-align: center;
+}
+
+.xui-datepicker-day {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--xui-size-control-lg);
+  block-size: var(--xui-size-control-lg);
+  max-inline-size: 100%;
+  padding: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-medium);
+  color: var(--xui-text);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-pill);
+  cursor: pointer;
+}
+
+.xui-datepicker-day:hover:not(:disabled):not([aria-pressed="true"]) {
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-datepicker-day:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+/* Tanggal di luar bulan yang tampil. */
+.xui-datepicker-outside {
+  color: var(--xui-text-muted);
+  font-weight: var(--xui-font-weight-regular);
+}
+
+/* Hari ini: lingkaran krem dengan angka emas tebal. */
+.xui-datepicker-today {
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-primary-text);
+  background-color: var(--xui-primary-subtle);
+}
+
+/* Tanggal di antara awal dan akhir rentang. */
+.xui-datepicker-grid td.xui-datepicker-in-range {
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-datepicker-grid td.xui-datepicker-range-start {
+  background-image: linear-gradient(to right, transparent 50%, var(--xui-primary-subtle) 50%);
+}
+
+.xui-datepicker-grid td.xui-datepicker-range-end {
+  background-image: linear-gradient(to left, transparent 50%, var(--xui-primary-subtle) 50%);
+}
+
+.xui-datepicker-grid td.xui-datepicker-range-start.xui-datepicker-range-end {
+  background-image: none;
+}
+
+.xui-datepicker-in-range .xui-datepicker-day {
+  color: var(--xui-primary-text);
+}
+
+/* Tanggal terpilih: lingkaran emas penuh. */
+.xui-datepicker-day[aria-pressed="true"] {
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-primary-contrast);
+  background-color: var(--xui-primary);
+}
+
+.xui-datepicker-day:disabled {
+  color: var(--xui-text-muted);
+  text-decoration: line-through;
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-datepicker-foot {
+  display: flex;
+  justify-content: center;
+  padding: var(--xui-space-3);
+  background-color: var(--xui-bg-subtle);
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-datepicker-today-button {
+  padding: var(--xui-space-2) var(--xui-space-5);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-primary-text);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-md);
+  cursor: pointer;
+}
+
+.xui-datepicker-today-button:hover:not(:disabled) {
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-datepicker-today-button:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+}
+
+.xui-datepicker-today-button:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}

@@ -1,0 +1,56 @@
+<div class="vstack gap-6">
+  <fieldset class="xui-choice-group xui-field xui-choice-group-2">
+    <legend>Jenis board</legend>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohJenis" value="tabel" checked>
+      <span class="xui-choice-card-icon" aria-hidden="true"><i class="bi bi-table"></i></span>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Tabel</span>
+        <span class="xui-choice-card-text">Daftar tugas dalam baris dan kolom.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohJenis" value="kanban">
+      <span class="xui-choice-card-icon" aria-hidden="true"><i class="bi bi-kanban"></i></span>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Kanban</span>
+        <span class="xui-choice-card-text">Kartu tugas yang digeser antar kolom status.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohJenis" value="kalender">
+      <span class="xui-choice-card-icon" aria-hidden="true"><i class="bi bi-calendar3"></i></span>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Kalender</span>
+        <span class="xui-choice-card-text">Tugas ditaruh pada tanggal tenggatnya.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohJenis" value="timeline" disabled>
+      <span class="xui-choice-card-icon" aria-hidden="true"><i class="bi bi-bar-chart-steps"></i></span>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Timeline</span>
+        <span class="xui-choice-card-text">Belum tersedia untuk paket ini.</span>
+      </span>
+    </label>
+  </fieldset>
+
+  <fieldset class="xui-choice-group xui-field xui-choice-group-2 xui-choice-group-invalid" aria-describedby="choiceContohAksesError">
+    <legend>Siapa yang boleh melihat<span class="xui-field-required" aria-hidden="true"> *</span></legend>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohAkses" value="tim" required>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Hanya tim</span>
+        <span class="xui-choice-card-text">Anggota board saja.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohAkses" value="semua">
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Semua karyawan</span>
+        <span class="xui-choice-card-text">Semua orang di workspace.</span>
+      </span>
+    </label>
+    <p class="xui-choice-message" id="choiceContohAksesError" role="alert">Pilih salah satu.</p>
+  </fieldset>
+</div>

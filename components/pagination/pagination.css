@@ -1,0 +1,103 @@
+/* Pagination. Berpindah halaman pada daftar atau tabel yang panjang. Bentuknya mengikuti screenshot: tombol pil dan nomor aktif bulat emas. */
+.xui-pagination-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+}
+
+.xui-pagination-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--xui-space-4);
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text-muted);
+}
+
+/* Teks "Halaman 1 / 2" di sebelah ringkasan. */
+.xui-pagination-page {
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-primary-text);
+}
+
+.xui-pagination {
+  --bs-pagination-min-height: var(--xui-size-control-xs);
+  --bs-pagination-padding-x: var(--xui-space-3);
+  --bs-pagination-padding-y: var(--xui-space-0);
+  --bs-pagination-font-size: var(--xui-font-size-md);
+  --bs-pagination-color: var(--xui-text);
+  --bs-pagination-bg: transparent;
+  --bs-pagination-border-width: var(--xui-border-width-none);
+  --bs-pagination-border-color: transparent;
+  --bs-pagination-hover-color: var(--xui-text);
+  --bs-pagination-hover-bg: var(--xui-bg-muted);
+  --bs-pagination-hover-border-color: transparent;
+  --bs-pagination-active-color: var(--xui-primary-contrast);
+  --bs-pagination-active-bg: var(--xui-primary);
+  --bs-pagination-active-border-color: transparent;
+  --bs-pagination-disabled-color: var(--xui-text-muted);
+  --bs-pagination-disabled-bg: var(--xui-bg-subtle);
+  --bs-pagination-disabled-border-color: transparent;
+  align-items: center;
+  gap: var(--xui-space-2);
+  margin: var(--xui-space-0);
+  font-weight: var(--xui-font-weight-medium);
+}
+
+.xui-pagination .page-link {
+  gap: var(--xui-space-3);
+  min-inline-size: var(--xui-size-control-xs);
+  justify-content: center;
+  border-radius: var(--xui-radius-pill);
+  text-align: center;
+}
+
+.xui-pagination .active > .page-link {
+  font-weight: var(--xui-font-weight-bold);
+  box-shadow: var(--xui-shadow-sm);
+}
+
+/* Tombol "Sebelumnya" dan "Berikutnya": pil putih dengan bayangan tipis. */
+.xui-pagination .xui-pagination-step {
+  padding-inline: var(--xui-space-5);
+  background-color: var(--xui-bg-surface);
+  box-shadow: var(--xui-shadow-xs);
+}
+
+.xui-pagination .xui-pagination-step > i {
+  font-size: var(--xui-font-size-2xs);
+}
+
+.xui-pagination .disabled > .xui-pagination-step,
+.xui-pagination .xui-pagination-step:disabled {
+  background-color: var(--xui-bg-subtle);
+  box-shadow: var(--xui-shadow-none);
+  color: var(--xui-text-muted);
+}
+
+.xui-pagination .page-link:focus-visible {
+  position: relative;
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-pagination-gap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--xui-size-control-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-pagination-busy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-pagination-error {
+  color: var(--xui-danger-text);
+}

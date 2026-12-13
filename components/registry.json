@@ -1,0 +1,367 @@
+{
+  "name": "@globalxtreme/dot-ui",
+  "bootstrap": "6.0.0-alpha.2",
+  "icons": "1.13.2",
+  "components": [
+    {
+      "name": "button",
+      "component": "Button",
+      "title": "Button",
+      "category": "Aksi",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/button"
+    },
+    {
+      "name": "input",
+      "component": "Input",
+      "title": "Input",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/input"
+    },
+    {
+      "name": "select",
+      "component": "Select",
+      "title": "Select",
+      "category": "Form",
+      "status": "stable",
+      "version": "2.0.0",
+      "path": "components/select"
+    },
+    {
+      "name": "checkbox",
+      "component": "Checkbox",
+      "title": "Checkbox",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/checkbox"
+    },
+    {
+      "name": "radio",
+      "component": "Radio",
+      "title": "Radio",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/radio"
+    },
+    {
+      "name": "switch",
+      "component": "Switch",
+      "title": "Switch",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/switch"
+    },
+    {
+      "name": "card",
+      "component": "Card",
+      "title": "Card",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/card"
+    },
+    {
+      "name": "modal",
+      "component": "Modal",
+      "title": "Modal",
+      "category": "Overlay",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/modal"
+    },
+    {
+      "name": "table",
+      "component": "Table",
+      "title": "Table",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/table"
+    },
+    {
+      "name": "badge",
+      "component": "Badge",
+      "title": "Badge",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/badge"
+    },
+    {
+      "name": "alert",
+      "component": "Alert",
+      "title": "Alert",
+      "category": "Umpan balik",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/alert"
+    },
+    {
+      "name": "toast",
+      "component": "Toast",
+      "title": "Toast",
+      "category": "Umpan balik",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/toast"
+    },
+    {
+      "name": "tabs",
+      "component": "Tabs",
+      "title": "Tabs",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/tabs"
+    },
+    {
+      "name": "navbar",
+      "component": "Navbar",
+      "title": "Navbar",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/navbar"
+    },
+    {
+      "name": "sidebar",
+      "component": "Sidebar",
+      "title": "Sidebar",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/sidebar"
+    },
+    {
+      "name": "pagination",
+      "component": "Pagination",
+      "title": "Pagination",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "2.0.0",
+      "path": "components/pagination"
+    },
+    {
+      "name": "tooltip",
+      "component": "Tooltip",
+      "title": "Tooltip",
+      "category": "Overlay",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/tooltip"
+    },
+    {
+      "name": "empty-state",
+      "component": "EmptyState",
+      "title": "Empty State",
+      "category": "Umpan balik",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/empty-state"
+    },
+    {
+      "name": "skeleton",
+      "component": "Skeleton",
+      "title": "Skeleton",
+      "category": "Umpan balik",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/skeleton"
+    },
+    {
+      "name": "avatar",
+      "component": "Avatar",
+      "title": "Avatar",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/avatar"
+    },
+    {
+      "name": "menu",
+      "component": "Menu",
+      "title": "Menu",
+      "category": "Overlay",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/menu"
+    },
+    {
+      "name": "drawer",
+      "component": "Drawer",
+      "title": "Drawer",
+      "category": "Overlay",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/drawer"
+    },
+    {
+      "name": "search-input",
+      "component": "SearchInput",
+      "title": "Search Input",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/search-input"
+    },
+    {
+      "name": "password-input",
+      "component": "PasswordInput",
+      "title": "Password Input",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/password-input"
+    },
+    {
+      "name": "chip-filter",
+      "component": "ChipFilter",
+      "title": "Chip Filter",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/chip-filter"
+    },
+    {
+      "name": "segmented-control",
+      "component": "SegmentedControl",
+      "title": "Segmented Control",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/segmented-control"
+    },
+    {
+      "name": "stat-card",
+      "component": "StatCard",
+      "title": "Stat Card",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "2.0.0",
+      "path": "components/stat-card"
+    },
+    {
+      "name": "page-hero",
+      "component": "PageHero",
+      "title": "Page Hero",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "2.0.0",
+      "path": "components/page-hero"
+    },
+    {
+      "name": "choice-card",
+      "component": "ChoiceCard",
+      "title": "Choice Card",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.1.0",
+      "path": "components/choice-card"
+    },
+    {
+      "name": "accordion",
+      "component": "Accordion",
+      "title": "Accordion",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/accordion"
+    },
+    {
+      "name": "activity-feed",
+      "component": "ActivityFeed",
+      "title": "Activity Feed",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/activity-feed"
+    },
+    {
+      "name": "combobox",
+      "component": "Combobox",
+      "title": "Combobox",
+      "category": "Form",
+      "status": "stable",
+      "version": "2.0.0",
+      "path": "components/combobox"
+    },
+    {
+      "name": "date-range",
+      "component": "DateRange",
+      "title": "Date Range",
+      "category": "Form",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/date-range"
+    },
+    {
+      "name": "chart-card",
+      "component": "ChartCard",
+      "title": "Chart Card",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/chart-card"
+    },
+    {
+      "name": "kanban",
+      "component": "Kanban",
+      "title": "Kanban",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/kanban"
+    },
+    {
+      "name": "calendar",
+      "component": "Calendar",
+      "title": "Calendar",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/calendar"
+    },
+    {
+      "name": "timeline",
+      "component": "Timeline",
+      "title": "Timeline",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/timeline"
+    },
+    {
+      "name": "logo",
+      "component": "Logo",
+      "title": "Logo",
+      "category": "Brand",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/logo"
+    },
+    {
+      "name": "profile-menu",
+      "component": "ProfileMenu",
+      "title": "Profile Menu",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/profile-menu"
+    },
+    {
+      "name": "board-table",
+      "component": "BoardTable",
+      "title": "Board Table",
+      "category": "Tampilan data",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/board-table"
+    }
+  ]
+}

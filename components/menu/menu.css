@@ -1,0 +1,65 @@
+/* Menu. Daftar aksi yang muncul saat sebuah tombol diklik. Di Bootstrap 5 bernama Dropdown. */
+.xui-menu-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.xui-menu {
+  --bs-menu-bg: var(--xui-bg-surface);
+  --bs-menu-color: var(--xui-text);
+  --bs-menu-border-color: var(--xui-border);
+  --bs-menu-border-radius: var(--xui-radius-lg);
+  --bs-menu-box-shadow: var(--xui-shadow-md);
+  --bs-menu-font-size: var(--xui-font-size-md);
+  --bs-menu-padding-x: var(--xui-space-2);
+  --bs-menu-padding-y: var(--xui-space-2);
+  --bs-menu-item-color: var(--xui-text);
+  --bs-menu-item-padding-x: var(--xui-space-4);
+  --bs-menu-item-padding-y: var(--xui-space-3);
+  --bs-menu-item-gap: var(--xui-space-3);
+  --bs-menu-item-border-radius: var(--xui-radius-sm);
+  --bs-menu-item-hover-bg: var(--xui-bg-muted);
+  --bs-menu-item-hover-color: var(--xui-text);
+  --bs-menu-item-focus-bg: var(--xui-bg-muted);
+  --bs-menu-item-focus-color: var(--xui-text);
+  --bs-menu-item-active-bg: var(--xui-primary-subtle);
+  --bs-menu-item-active-color: var(--xui-text);
+  --bs-menu-item-disabled-color: var(--xui-text-muted);
+  --bs-menu-divider-bg: var(--xui-border-subtle);
+  --bs-menu-header-color: var(--xui-text-muted);
+  --bs-menu-zindex: var(--xui-z-menu);
+}
+
+.xui-menu .menu-item:hover:not(:disabled):not(.disabled) {
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-menu .menu-item:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-menu .menu-item:disabled,
+.xui-menu .menu-item.disabled {
+  color: var(--xui-text-muted);
+  cursor: not-allowed;
+}
+
+.xui-menu-item-danger,
+.xui-menu .xui-menu-item-danger:hover {
+  color: var(--xui-danger-text);
+}
+
+.xui-menu-message {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-menu-message-error {
+  color: var(--xui-danger-text);
+}

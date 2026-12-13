@@ -1,0 +1,84 @@
+/* Logo. Logo resmi GlobalXtreme: ikon (bulatan) dan wordmark (tulisan lengkap). */
+.xui-logo {
+  --_size: var(--xui-size-control-sm);
+  display: inline-flex;
+  flex-shrink: 0;
+  block-size: var(--_size);
+  color: var(--xui-text);
+  text-decoration: none;
+}
+
+.xui-logo-sm {
+  --_size: var(--xui-size-icon-lg);
+}
+
+.xui-logo-lg {
+  --_size: var(--xui-size-control-lg);
+}
+
+/* Ikon: SVG di dalam elemen. Bagian gelap mengikuti warna teks, bagian kuning tetap kuning. */
+.xui-logo-icon {
+  inline-size: var(--_size);
+}
+
+.xui-logo-icon > svg {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.xui-logo-accent {
+  fill: var(--xui-color-yellow-500);
+}
+
+/* Wordmark: gambar PNG resmi sebagai latar. Versi hitam untuk latar terang, versi putih untuk latar gelap. */
+.xui-logo-wordmark {
+  aspect-ratio: 597 / 103;
+  background-image: url("../../assets/logo/globalxtreme-wordmark-black.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+[data-bs-theme='dark'] .xui-logo-wordmark {
+  background-image: url("../../assets/logo/globalxtreme-wordmark-white.png");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) .xui-logo-wordmark {
+    background-image: url("../../assets/logo/globalxtreme-wordmark-white.png");
+  }
+}
+
+/* Memaksa versi tertentu, misalnya logo di atas foto atau bidang warna tetap. */
+.xui-logo.xui-logo-on-light {
+  color: var(--xui-color-black);
+}
+
+.xui-logo-wordmark.xui-logo-on-light {
+  background-image: url("../../assets/logo/globalxtreme-wordmark-black.png");
+}
+
+.xui-logo.xui-logo-on-dark {
+  color: var(--xui-color-white);
+}
+
+.xui-logo-wordmark.xui-logo-on-dark {
+  background-image: url("../../assets/logo/globalxtreme-wordmark-white.png");
+}
+
+a.xui-logo:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-2);
+  border-radius: var(--xui-radius-xs);
+}
+
+.xui-logo-disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+.xui-logo > .placeholder {
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: var(--xui-radius-sm);
+}

@@ -1,0 +1,25 @@
+<div class="vstack gap-4 align-items-start">
+  <div class="xui-segmented" role="radiogroup" aria-label="Rentang waktu">
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohRentang" value="7"><span>7 hari</span></label>
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohRentang" value="30" checked><span>30 hari</span></label>
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohRentang" value="90"><span>90 hari</span></label>
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohRentang" value="365" disabled><span>1 tahun</span></label>
+  </div>
+
+  <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Tampilan board">
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohTampilan" value="tabel" checked><i class="bi bi-table" aria-hidden="true"></i><span>Tabel</span></label>
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohTampilan" value="kanban"><i class="bi bi-kanban" aria-hidden="true"></i><span>Kanban</span></label>
+    <label class="xui-segmented-option"><input type="radio" name="segmentedContohTampilan" value="kalender"><i class="bi bi-calendar3" aria-hidden="true"></i><span>Kalender</span></label>
+  </div>
+
+  <div class="xui-segmented-wrap">
+    <div class="xui-segmented-row">
+      <div class="xui-segmented" role="radiogroup" aria-label="Bahasa, sedang dimuat" aria-busy="true">
+        <label class="xui-segmented-option"><input type="radio" name="segmentedContohBahasa" value="id" checked disabled><span>ID</span></label>
+        <label class="xui-segmented-option"><input type="radio" name="segmentedContohBahasa" value="en" disabled><span>EN</span></label>
+      </div>
+      <span class="spinner-border spinner-sm" role="status" aria-label="Memuat"></span>
+    </div>
+    <p class="xui-segmented-message" role="alert">Bahasa gagal diganti. Coba lagi.</p>
+  </div>
+</div>

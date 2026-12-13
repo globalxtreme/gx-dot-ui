@@ -1,0 +1,68 @@
+<div class="vstack gap-5 xui-form-narrow">
+  <div class="form-field xui-field xui-select">
+    <span class="form-label" id="selectContohBarisLabel">Baris per halaman</span>
+    <span class="xui-menu-wrap xui-select-wrap">
+      <button type="button" class="xui-select-trigger" data-bs-toggle="menu" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="selectContohBarisLabel selectContohBarisNilai">
+        <span class="xui-select-value" id="selectContohBarisNilai">50 baris</span>
+        <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+      </button>
+      <div class="menu xui-menu xui-select-menu" role="listbox" aria-labelledby="selectContohBarisLabel">
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>25 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="true"><span>50 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>100 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+      </div>
+    </span>
+  </div>
+
+  <div class="form-field xui-field xui-select">
+    <span class="form-label" id="selectContohRoleLabel">Role (daftar terbuka)</span>
+    <span class="xui-select-wrap">
+      <button type="button" class="xui-select-trigger" aria-haspopup="listbox" aria-expanded="true" aria-labelledby="selectContohRoleLabel selectContohRoleNilai">
+        <span class="xui-select-value" id="selectContohRoleNilai">Editor</span>
+        <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+      </button>
+      <div class="menu xui-menu xui-select-menu xui-select-menu-static mt-2" role="listbox" aria-labelledby="selectContohRoleLabel">
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>Super Admin</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="true"><span>Editor</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option disabled" role="option" aria-selected="false" aria-disabled="true" disabled><span>Viewer</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+      </div>
+    </span>
+  </div>
+
+  <div class="hstack gap-3 flex-wrap align-items-center">
+    <span class="xui-menu-wrap">
+      <button type="button" class="xui-select-trigger xui-select-trigger-pill" data-bs-toggle="menu" aria-haspopup="listbox" aria-expanded="false" aria-label="Status: Semua status">
+        <i class="bi bi-circle-half" aria-hidden="true"></i>
+        <span class="xui-select-value">Semua status</span>
+        <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+      </button>
+      <div class="menu xui-menu xui-select-menu" role="listbox" aria-label="Status">
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="true"><span>Semua status</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>Baru</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>Sedang dikerjakan</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+      </div>
+    </span>
+    <span class="xui-menu-wrap">
+      <button type="button" class="xui-select-trigger xui-select-trigger-sm" aria-haspopup="listbox" aria-expanded="false" aria-label="Kategori, sedang dimuat" aria-busy="true" disabled>
+        <span class="spinner-border spinner-sm" aria-hidden="true"></span>
+        <span class="xui-select-value">Memuat pilihan</span>
+        <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+      </button>
+    </span>
+  </div>
+
+  <div class="form-field xui-field xui-select">
+    <span class="form-label" id="selectContohCabangLabel">Kantor cabang<span class="xui-field-required" aria-hidden="true"> *</span></span>
+    <span class="xui-menu-wrap xui-select-wrap">
+      <button type="button" class="xui-select-trigger is-invalid" data-bs-toggle="menu" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="selectContohCabangLabel selectContohCabangNilai" aria-describedby="selectContohCabangError" aria-invalid="true">
+        <span class="xui-select-value xui-select-placeholder" id="selectContohCabangNilai">Pilih kantor cabang</span>
+        <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+      </button>
+      <div class="menu xui-menu xui-select-menu" role="listbox" aria-labelledby="selectContohCabangLabel">
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>GlobalXtreme Bali</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+        <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>GlobalXtreme Malang</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+      </div>
+    </span>
+    <div class="invalid-feedback d-block" id="selectContohCabangError">Pilih salah satu kantor cabang.</div>
+  </div>
+</div>

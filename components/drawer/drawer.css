@@ -1,0 +1,56 @@
+/* Drawer. Panel yang masuk dari sisi layar. Memakai <dialog class="drawer"> milik Bootstrap 6. */
+.xui-drawer {
+  --bs-drawer-width: var(--xui-size-drawer);
+  --bs-drawer-padding-x: var(--xui-space-7);
+  --bs-drawer-padding-y: var(--xui-space-6);
+  --bs-drawer-bg: var(--xui-bg-surface);
+  --bs-drawer-color: var(--xui-text);
+  --bs-drawer-border-color: var(--xui-border);
+  --bs-drawer-box-shadow: var(--xui-shadow-lg);
+  --bs-drawer-transition-duration: var(--xui-motion-duration-slow);
+  --bs-drawer-backdrop-bg: var(--xui-backdrop);
+  --bs-drawer-backdrop-opacity: var(--xui-opacity-backdrop);
+  --bs-drawer-zindex: var(--xui-z-drawer);
+}
+
+.xui-drawer-sm {
+  --bs-drawer-width: var(--xui-size-sidebar);
+}
+
+.xui-drawer .drawer-header {
+  gap: var(--xui-space-4);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-drawer .drawer-header > .btn-close {
+  margin-inline-start: auto;
+}
+
+.xui-drawer .drawer-title {
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-drawer-description {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-drawer .drawer-body {
+  overflow-y: auto;
+}
+
+.xui-drawer .drawer-footer {
+  padding: var(--xui-space-5) var(--xui-space-7);
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-drawer-busy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin-inline-end: auto;
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}

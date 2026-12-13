@@ -1,0 +1,40 @@
+<div class="hstack gap-3 flex-wrap">
+  <button type="button" class="xui-button btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#modalContohForm"><span>Buka Modal form</span></button>
+  <button type="button" class="xui-button btn-outline theme-danger" data-bs-toggle="dialog" data-bs-target="#modalContohHapus" data-bs-backdrop="static"><span>Buka Modal konfirmasi</span></button>
+</div>
+
+<dialog class="dialog xui-modal" id="modalContohForm" aria-labelledby="modalContohFormJudul" aria-describedby="modalContohFormKet">
+  <div class="dialog-header">
+    <div class="min-w-0">
+      <h2 class="dialog-title" id="modalContohFormJudul">Board baru</h2>
+      <p class="xui-modal-description" id="modalContohFormKet">Board mengelompokkan tugas satu tim.</p>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Tutup"></button>
+  </div>
+  <div class="dialog-body">
+    <div class="alert theme-danger" role="alert">Nama board sudah dipakai. Pilih nama lain.</div>
+    <div class="form-field xui-field">
+      <label for="modalContohNama" class="form-label">Nama board<span class="xui-field-required" aria-hidden="true"> *</span></label>
+      <input type="text" class="form-control xui-input is-invalid" id="modalContohNama" value="Daily Task" aria-invalid="true" required>
+    </div>
+  </div>
+  <div class="dialog-footer">
+    <button type="button" class="xui-button btn-outline theme-secondary" data-bs-dismiss="dialog"><span>Batal</span></button>
+    <button type="button" class="xui-button btn-solid theme-primary"><span>Buat board</span></button>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog-sm xui-modal" id="modalContohHapus" aria-labelledby="modalContohHapusJudul" aria-busy="true">
+  <div class="dialog-header">
+    <h2 class="dialog-title" id="modalContohHapusJudul">Hapus board ini?</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Tutup"></button>
+  </div>
+  <div class="dialog-body">
+    <p class="mb-0">Semua tugas di dalam board ikut terhapus. Tindakan ini tidak bisa dibatalkan.</p>
+  </div>
+  <div class="dialog-footer">
+    <span class="xui-modal-busy" role="status"><span class="spinner-border spinner-sm" aria-hidden="true"></span><span>Memproses</span></span>
+    <button type="button" class="xui-button btn-outline theme-secondary" data-bs-dismiss="dialog"><span>Batal</span></button>
+    <button type="button" class="xui-button btn-solid theme-danger" disabled aria-busy="true"><span>Hapus</span></button>
+  </div>
+</dialog>

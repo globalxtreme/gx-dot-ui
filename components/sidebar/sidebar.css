@@ -1,0 +1,129 @@
+/* Sidebar. Navigasi tegak di sisi kiri. Lebar 320px seperti di screenshot. */
+.xui-sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: var(--xui-space-5);
+  inline-size: var(--xui-size-sidebar);
+  max-inline-size: 100%;
+  padding: var(--xui-space-5);
+  background-color: var(--xui-bg-surface);
+  border-inline-end: var(--xui-border-width-thin) solid var(--xui-border);
+  overflow-y: auto;
+}
+
+.xui-sidebar-header,
+.xui-sidebar-footer {
+  flex-shrink: 0;
+}
+
+.xui-sidebar-footer {
+  margin-top: auto;
+  padding-top: var(--xui-space-5);
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-sidebar-group + .xui-sidebar-group {
+  margin-top: var(--xui-space-6);
+}
+
+.xui-sidebar-heading {
+  margin: var(--xui-space-0) var(--xui-space-0) var(--xui-space-3);
+  padding-inline: var(--xui-space-4);
+  font-size: var(--xui-font-size-2xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--xui-text-muted);
+}
+
+.xui-sidebar-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-1);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  min-block-size: var(--xui-size-control-md);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-radius: var(--xui-radius-md);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-medium);
+  color: var(--xui-text-secondary);
+  text-decoration: none;
+  transition: background-color var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-sidebar-link > .bi {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-sm);
+}
+
+.xui-sidebar-label {
+  flex-grow: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xui-sidebar-link:hover {
+  background-color: var(--xui-bg-muted);
+  color: var(--xui-text);
+}
+
+.xui-sidebar-link:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-sidebar-link.active {
+  background-color: var(--xui-primary-subtle);
+  color: var(--xui-text);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-sidebar-link.active > .bi {
+  color: var(--xui-primary-text);
+}
+
+.xui-sidebar-link.disabled {
+  color: var(--xui-text-muted);
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+/* Varian rail: hanya ikon. */
+.xui-sidebar-rail {
+  inline-size: var(--xui-size-sidebar-rail);
+  padding-inline: var(--xui-space-3);
+}
+
+.xui-sidebar-rail .xui-sidebar-label,
+.xui-sidebar-rail .xui-sidebar-heading,
+.xui-sidebar-rail .xui-sidebar-link > .badge {
+  position: absolute;
+  inline-size: var(--xui-border-width-thin);
+  block-size: var(--xui-border-width-thin);
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.xui-sidebar-rail .xui-sidebar-link {
+  justify-content: center;
+  padding-inline: var(--xui-space-0);
+}
+
+/* Sidebar di dalam Drawer Bootstrap 6 untuk layar kecil. */
+.drawer > .xui-sidebar {
+  inline-size: 100%;
+  block-size: 100%;
+  border-inline-end-width: var(--xui-border-width-none);
+}

@@ -1,0 +1,113 @@
+/* Chart Card. Grafik batang sederhana di dalam Card. Dibuat dengan CSS, tanpa pustaka grafik. */
+.xui-chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-4);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-chart-item {
+  --_bar: 0%;
+  --_tone: var(--xui-primary);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--xui-space-2) var(--xui-space-4);
+  align-items: baseline;
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text);
+}
+
+.xui-chart-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--xui-text-secondary);
+}
+
+.xui-chart-value {
+  font-weight: var(--xui-font-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.xui-chart-track {
+  grid-column: 1 / -1;
+  block-size: var(--xui-space-3);
+  overflow: hidden;
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-chart-bar {
+  display: block;
+  inline-size: var(--_bar);
+  block-size: 100%;
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--_tone);
+  transition: inline-size var(--xui-motion-duration-slow) var(--xui-motion-ease-standard);
+}
+
+.xui-chart-item.theme-success { --_tone: var(--xui-success); }
+.xui-chart-item.theme-danger { --_tone: var(--xui-danger); }
+.xui-chart-item.theme-warning { --_tone: var(--xui-warning); }
+.xui-chart-item.theme-info { --_tone: var(--xui-info); }
+.xui-chart-item.theme-secondary { --_tone: var(--xui-text-muted); }
+
+/* Varian kolom: batang berdiri, cocok untuk urutan waktu. */
+.xui-chart-columns {
+  flex-direction: row;
+  align-items: stretch;
+  gap: var(--xui-space-3);
+  block-size: calc(var(--xui-size-control-md) * 5);
+}
+
+.xui-chart-columns > .xui-chart-item {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--xui-space-2);
+  min-inline-size: 0;
+}
+
+.xui-chart-columns .xui-chart-value {
+  order: 1;
+  font-size: var(--xui-font-size-xs);
+}
+
+.xui-chart-columns .xui-chart-track {
+  order: 2;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: flex-end;
+  inline-size: 100%;
+  max-inline-size: var(--xui-space-9);
+  block-size: auto;
+  border-radius: var(--xui-radius-sm);
+}
+
+.xui-chart-columns .xui-chart-bar {
+  inline-size: 100%;
+  block-size: var(--_bar);
+  border-radius: var(--xui-radius-sm);
+  transition-property: block-size;
+}
+
+.xui-chart-columns .xui-chart-label {
+  order: 3;
+  max-inline-size: 100%;
+  font-size: var(--xui-font-size-xs);
+}
+
+.xui-chart-summary {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xui-chart-bar {
+    transition-duration: var(--xui-motion-duration-none);
+  }
+}

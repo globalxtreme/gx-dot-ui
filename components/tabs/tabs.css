@@ -1,0 +1,69 @@
+/* Tabs. Berpindah antar panel isi dalam satu halaman. */
+.xui-tabs {
+  --bs-nav-link-color: var(--xui-text-secondary);
+  --bs-nav-link-hover-color: var(--xui-text);
+  --bs-nav-link-disabled-color: var(--xui-text-muted);
+  --bs-nav-link-font-weight: var(--xui-font-weight-semibold);
+  --bs-nav-link-padding-y: var(--xui-space-4);
+  --bs-nav-link-gap: var(--xui-space-3);
+  --bs-nav-gap: var(--xui-space-7);
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-tabs.nav-underline {
+  --bs-nav-underline-border-width: var(--xui-border-width-thick);
+  --bs-nav-underline-link-active-color: var(--xui-text);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-tabs.nav-underline .nav-link {
+  margin-bottom: calc(var(--xui-border-width-thin) * -1);
+}
+
+.xui-tabs.nav-underline .nav-link:hover:not(.active) {
+  border-block-end-color: var(--xui-border-strong);
+}
+
+.xui-tabs.nav-underline .nav-link.active {
+  border-block-end-color: var(--xui-primary);
+}
+
+.xui-tabs.nav-pills {
+  --bs-nav-gap: var(--xui-space-1);
+  --bs-nav-link-padding-y: var(--xui-space-3);
+  --bs-nav-link-padding-x: var(--xui-space-5);
+  --bs-nav-pills-bg: var(--xui-bg-muted);
+  --bs-nav-pills-padding: var(--xui-space-2);
+  --bs-nav-pills-border-radius: var(--xui-radius-pill);
+  --bs-nav-pills-link-border-radius: var(--xui-radius-pill);
+  --bs-nav-pills-link-active-bg: var(--xui-bg-surface);
+  --bs-nav-pills-link-active-color: var(--xui-text);
+}
+
+/* Tab pil aktif: putih dengan garis tepi biru, seperti "Operations" di halaman Analytics. */
+.xui-tabs.nav-pills .nav-link {
+  border: var(--xui-border-width-thick) solid transparent;
+}
+
+.xui-tabs.nav-pills .nav-link.active {
+  border-color: var(--xui-info);
+  box-shadow: var(--xui-shadow-xs);
+}
+
+/* Tab pil selebar wadah, untuk bilah tab di bawah banner. */
+.xui-tabs-block.nav-pills {
+  display: flex;
+}
+
+.xui-tabs .nav-link:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-tabs .nav-link:disabled {
+  cursor: not-allowed;
+}
+
+.xui-tabs-panels {
+  padding-top: var(--xui-space-6);
+}

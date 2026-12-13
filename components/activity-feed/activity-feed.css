@@ -1,0 +1,204 @@
+/* Activity Feed. Daftar kejadian urut waktu. Dua bentuk dari screenshot: daftar notifikasi dan kartu log aktivitas. */
+.xui-activity {
+  display: flex;
+  flex-direction: column;
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  list-style: none;
+}
+
+.xui-activity-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--xui-space-5);
+  padding: var(--xui-space-4) var(--xui-space-4);
+  border-radius: var(--xui-radius-md);
+  color: var(--xui-text);
+  text-decoration: none;
+}
+
+a.xui-activity-item:hover {
+  background-color: var(--xui-bg-subtle);
+}
+
+a.xui-activity-item:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-activity-item-unread {
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-activity-item-unread::before {
+  content: "";
+  position: absolute;
+  inset-block: var(--xui-space-3);
+  inset-inline-start: var(--xui-space-0);
+  inline-size: var(--xui-border-width-focus);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-primary);
+}
+
+/* Lingkaran ikon berwarna lembut menurut jenis kejadian. */
+.xui-activity-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  inline-size: var(--xui-size-control-sm);
+  block-size: var(--xui-size-control-sm);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--_tone-bg, var(--xui-bg-muted));
+  font-size: var(--xui-size-icon-sm);
+  color: var(--_tone-text, var(--xui-text-secondary));
+}
+
+.xui-activity-icon-danger { --_tone-bg: var(--xui-danger-subtle); --_tone-text: var(--xui-danger-text); }
+.xui-activity-icon-warning { --_tone-bg: var(--xui-primary-subtle); --_tone-text: var(--xui-warning-text); }
+.xui-activity-icon-success { --_tone-bg: var(--xui-success-subtle); --_tone-text: var(--xui-success-text); }
+.xui-activity-icon-info { --_tone-bg: var(--xui-info-subtle); --_tone-text: var(--xui-info-text); }
+
+.xui-activity-icon-square {
+  border-radius: var(--xui-radius-md);
+}
+
+.xui-activity-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: var(--xui-space-1);
+  min-width: 0;
+}
+
+.xui-activity-title {
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text);
+}
+
+.xui-activity-text {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-activity-title + .xui-activity-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--xui-text-secondary);
+}
+
+.xui-activity-time {
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-activity-item-disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+.xui-activity-message {
+  padding: var(--xui-space-7) var(--xui-space-5);
+  text-align: center;
+  color: var(--xui-text-muted);
+}
+
+/* ---------- Bentuk kartu: log aktivitas ---------- */
+
+.xui-activity-cards {
+  gap: var(--xui-space-4);
+}
+
+/* Judul kelompok tanggal, misalnya "SABTU, 12 DESEMBER 2026". */
+.xui-activity-group {
+  padding-block: var(--xui-space-3);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--xui-text-secondary);
+}
+
+.xui-activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--xui-space-5);
+  padding: var(--xui-space-5);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+}
+
+.xui-activity-card > .xui-activity-body {
+  gap: var(--xui-space-4);
+}
+
+.xui-activity-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+}
+
+.xui-activity-actor {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+}
+
+.xui-activity-actor-name {
+  display: block;
+  font-weight: var(--xui-font-weight-semibold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+}
+
+.xui-activity-actor-text {
+  display: block;
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+/* Bilah rincian abu-abu: pasangan nama dan nilai. */
+.xui-activity-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--xui-space-2) var(--xui-space-6);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-radius: var(--xui-radius-md);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-activity-details > div {
+  display: flex;
+  gap: var(--xui-space-3);
+}
+
+.xui-activity-details dt {
+  font-weight: var(--xui-font-weight-regular);
+  color: var(--xui-text-muted);
+}
+
+.xui-activity-details dd {
+  margin: var(--xui-space-0);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text);
+}
+
+.xui-activity-code {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-activity-code > code {
+  font-family: var(--xui-font-mono);
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text);
+}

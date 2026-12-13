@@ -1,0 +1,157 @@
+/* Select. Tombol pemicu dan daftar pilihan buatan sendiri, seperti "50 rows" di screenshot. Daftarnya memakai Menu Bootstrap 6. */
+.xui-select-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.xui-select-trigger {
+  --_height: var(--xui-size-control-md);
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  inline-size: 100%;
+  min-block-size: var(--_height);
+  padding: var(--xui-space-0) var(--xui-space-4);
+  border: var(--xui-border-width-thin) solid var(--xui-border-control);
+  border-radius: var(--xui-radius-md);
+  background-color: var(--xui-bg-surface);
+  font: inherit;
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text);
+  text-align: start;
+  cursor: pointer;
+  transition: border-color var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-select-trigger-sm {
+  --_height: var(--xui-size-control-sm);
+  font-size: var(--xui-font-size-sm);
+}
+
+.xui-select-trigger-lg {
+  --_height: var(--xui-size-control-lg);
+}
+
+/* Bentuk pil dengan teks tebal. Contoh di screenshot: "All statuses" di bilah filter tiket. */
+.xui-select-trigger-pill {
+  border-radius: var(--xui-radius-pill);
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-select-value {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xui-select-placeholder {
+  color: var(--xui-text-muted);
+}
+
+/* Keterangan kecil di kanan nilai, misalnya "UTC+08:00 · WITA". */
+.xui-select-meta {
+  flex: 0 0 auto;
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-select-caret {
+  flex: 0 0 auto;
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text);
+  transition: transform var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-select-trigger[aria-expanded="true"] .xui-select-caret {
+  transform: rotate(180deg);
+}
+
+.xui-select-trigger:hover:not(:disabled) {
+  border-color: var(--xui-border-strong);
+}
+
+.xui-select-trigger:focus-visible,
+.xui-select-trigger[aria-expanded="true"] {
+  border-color: var(--xui-primary);
+  outline: var(--xui-border-width-focus) solid color-mix(in srgb, var(--xui-primary) 30%, transparent);
+  outline-offset: var(--xui-space-0);
+}
+
+.xui-select-trigger.is-invalid {
+  border-color: var(--xui-danger);
+}
+
+.xui-select-trigger:disabled {
+  background-color: var(--xui-bg-muted);
+  color: var(--xui-text-muted);
+  cursor: not-allowed;
+}
+
+/* Daftar pilihan. */
+.xui-select-menu {
+  --bs-menu-min-width: 100%;
+  --bs-menu-padding-x: var(--xui-space-2);
+  --bs-menu-padding-y: var(--xui-space-2);
+  --bs-menu-border-radius: var(--xui-radius-lg);
+  --bs-menu-item-padding-x: var(--xui-space-4);
+  --bs-menu-item-padding-y: var(--xui-space-3);
+  --bs-menu-item-border-radius: var(--xui-radius-md);
+  max-block-size: calc(var(--xui-size-control-md) * 8);
+  overflow-y: auto;
+}
+
+/* Daftar yang selalu terlihat. Dipakai di dokumentasi dan di panel filter. */
+.xui-select-menu-static {
+  position: static;
+  display: flex;
+  inline-size: 100%;
+  opacity: 1;
+  transform: none;
+}
+
+.xui-select-option {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  inline-size: 100%;
+  min-block-size: var(--xui-size-control-sm);
+  font-size: var(--xui-font-size-md);
+  text-align: start;
+}
+
+.xui-select-option > :first-child {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
+.xui-select-check {
+  flex: 0 0 auto;
+  visibility: hidden;
+}
+
+.xui-select-option[aria-selected="true"],
+.xui-select-option[aria-selected="true"]:hover {
+  background-color: var(--xui-primary-muted);
+  color: var(--xui-primary-text);
+}
+
+.xui-select-option[aria-selected="true"] .xui-select-meta {
+  color: var(--xui-primary-text);
+}
+
+.xui-select-option[aria-selected="true"] .xui-select-check {
+  visibility: visible;
+}
+
+/* Judul kelompok pilihan, misalnya "SUGGESTED". */
+.xui-select-group-label {
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-4) var(--xui-space-4) var(--xui-space-2);
+  font-size: var(--xui-font-size-2xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--xui-text-muted);
+}

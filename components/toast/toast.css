@@ -1,0 +1,59 @@
+/* Toast. Pemberitahuan singkat di sudut layar yang hilang sendiri. */
+.xui-toast-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-4);
+}
+
+.xui-toast {
+  --bs-toast-bg: var(--xui-bg-surface);
+  --bs-toast-color: var(--xui-text);
+  --bs-toast-border-color: var(--xui-border);
+  --bs-toast-border-width: var(--xui-border-width-thin);
+  --bs-toast-border-radius: var(--xui-radius-lg);
+  --bs-toast-box-shadow: var(--xui-shadow-md);
+  --bs-toast-font-size: var(--xui-font-size-md);
+  --bs-toast-padding-x: var(--xui-space-5);
+  --bs-toast-max-width: var(--xui-size-form);
+  --bs-toast-spacing: var(--xui-space-0);
+  --bs-toast-transition-duration: var(--xui-motion-duration-slow);
+  --_toast-accent: var(--xui-info);
+}
+
+.xui-toast-success { --_toast-accent: var(--xui-success); }
+.xui-toast-warning { --_toast-accent: var(--xui-warning-text); }
+.xui-toast-danger { --_toast-accent: var(--xui-danger); }
+
+.xui-toast > .toast-body {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--xui-space-4);
+  inline-size: 100%;
+}
+
+.xui-toast-icon {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-md);
+  line-height: var(--xui-line-height-tight);
+  color: var(--_toast-accent);
+}
+
+.xui-toast-content {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.xui-toast-title {
+  margin: var(--xui-space-0);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-toast-text {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-secondary);
+}
+
+.xui-toast-action {
+  margin-top: var(--xui-space-3);
+}

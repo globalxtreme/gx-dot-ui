@@ -1,0 +1,40 @@
+<div class="hstack gap-3 flex-wrap">
+  <button type="button" class="xui-button btn-solid theme-primary" data-bs-toggle="drawer" data-bs-target="#drawerContohUbah"><span>Ubah karyawan</span></button>
+  <button type="button" class="xui-button btn-outline theme-secondary" data-bs-toggle="drawer" data-bs-target="#drawerContohMenu"><span>Buka dari kiri</span></button>
+</div>
+
+<dialog class="drawer drawer-end xui-drawer" id="drawerContohUbah" aria-labelledby="drawerContohUbahJudul" aria-describedby="drawerContohUbahKet">
+  <div class="drawer-header">
+    <div class="min-w-0">
+      <h2 class="drawer-title" id="drawerContohUbahJudul">Ubah karyawan</h2>
+      <p class="xui-drawer-description" id="drawerContohUbahKet">Perubahan berlaku setelah disimpan.</p>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Tutup"></button>
+  </div>
+  <div class="drawer-body">
+    <div class="alert theme-danger mb-0" role="alert">Email sudah dipakai karyawan lain.</div>
+    <div class="form-field xui-field">
+      <label for="drawerContohNama" class="form-label">Nama lengkap</label>
+      <input type="text" class="form-control xui-input" id="drawerContohNama" value="Dewi Lestari">
+    </div>
+    <div class="form-field xui-field">
+      <label for="drawerContohEmail" class="form-label">Email</label>
+      <input type="email" class="form-control xui-input is-invalid" id="drawerContohEmail" value="dewi@globalxtreme.dev" aria-invalid="true">
+    </div>
+  </div>
+  <div class="drawer-footer">
+    <span class="xui-drawer-busy" role="status"><span class="spinner-border spinner-sm" aria-hidden="true"></span><span>Menyimpan</span></span>
+    <button type="button" class="xui-button btn-outline theme-secondary" data-bs-dismiss="drawer"><span>Batal</span></button>
+    <button type="button" class="xui-button btn-solid theme-primary" disabled aria-busy="true"><span>Simpan</span></button>
+  </div>
+</dialog>
+
+<dialog class="drawer drawer-start xui-drawer xui-drawer-sm" id="drawerContohMenu" aria-labelledby="drawerContohMenuJudul">
+  <div class="drawer-header">
+    <h2 class="drawer-title" id="drawerContohMenuJudul">Menu</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Tutup"></button>
+  </div>
+  <div class="drawer-body">
+    <p class="mb-0">Di layar kecil, Sidebar ditaruh di sini.</p>
+  </div>
+</dialog>

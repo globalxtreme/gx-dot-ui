@@ -1,0 +1,65 @@
+<div class="row g-4">
+  <div class="col-12 md:col-6">
+    <section class="card xui-card xui-chart-card">
+      <header class="card-header">
+        <div class="min-w-0">
+          <h3 class="xui-card-title">Tugas per status</h3>
+          <p class="xui-card-subtitle">Board Daily Task, minggu ini.</p>
+        </div>
+        <div class="hstack gap-2 ms-auto"><a class="xui-button btn-outline theme-secondary btn-sm" href="#chartContohRincian"><span>Rincian</span></a></div>
+      </header>
+      <div class="card-body vstack gap-4">
+        <ul class="xui-chart">
+          <li class="xui-chart-item theme-success" style="--_bar: 100%"><span class="xui-chart-label">Selesai</span><span class="xui-chart-value">24</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item" style="--_bar: 50%"><span class="xui-chart-label">Dikerjakan</span><span class="xui-chart-value">12</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item theme-secondary" style="--_bar: 25%"><span class="xui-chart-label">Belum mulai</span><span class="xui-chart-value">6</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item theme-danger" style="--_bar: 12.5%"><span class="xui-chart-label">Terlambat</span><span class="xui-chart-value">3</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+        </ul>
+        <p class="xui-chart-summary">Total 45 tugas. 53% sudah selesai.</p>
+      </div>
+    </section>
+  </div>
+  <div class="col-12 md:col-6">
+    <section class="card xui-card xui-chart-card">
+      <header class="card-header">
+        <div class="min-w-0">
+          <h3 class="xui-card-title">Tiket masuk per hari</h3>
+          <p class="xui-card-subtitle">7 hari terakhir.</p>
+        </div>
+      </header>
+      <div class="card-body vstack gap-4">
+        <ul class="xui-chart xui-chart-columns">
+          <li class="xui-chart-item" style="--_bar: 45%"><span class="xui-chart-label">Sen</span><span class="xui-chart-value">18</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item" style="--_bar: 60%"><span class="xui-chart-label">Sel</span><span class="xui-chart-value">24</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item" style="--_bar: 80%"><span class="xui-chart-label">Rab</span><span class="xui-chart-value">32</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item theme-danger" style="--_bar: 100%"><span class="xui-chart-label">Kam</span><span class="xui-chart-value">40</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item" style="--_bar: 55%"><span class="xui-chart-label">Jum</span><span class="xui-chart-value">22</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item theme-secondary" style="--_bar: 20%"><span class="xui-chart-label">Sab</span><span class="xui-chart-value">8</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+          <li class="xui-chart-item theme-secondary" style="--_bar: 10%"><span class="xui-chart-label">Min</span><span class="xui-chart-value">4</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+        </ul>
+        <p class="xui-chart-summary">Paling ramai hari Kamis, 40 tiket.</p>
+      </div>
+    </section>
+  </div>
+  <div class="col-12 md:col-6">
+    <section class="card xui-card xui-chart-card" aria-busy="true">
+      <header class="card-header"><div class="min-w-0"><h3 class="xui-card-title">Beban kerja per orang</h3></div></header>
+      <div class="card-body vstack gap-4">
+        <div class="placeholder-glow vstack gap-3" role="status">
+          <span class="visually-hidden">Memuat grafik</span>
+          <span class="placeholder w-100"></span>
+          <span class="placeholder w-75"></span>
+          <span class="placeholder w-50"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="col-12 md:col-6">
+    <section class="card xui-card xui-chart-card xui-card-error">
+      <header class="card-header"><div class="min-w-0"><h3 class="xui-card-title">Waktu respons</h3></div></header>
+      <div class="card-body vstack gap-4">
+        <div class="alert theme-danger mb-0" role="alert">Grafik gagal dimuat. Muat ulang halaman.</div>
+      </div>
+    </section>
+  </div>
+</div>

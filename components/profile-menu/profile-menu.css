@@ -1,0 +1,237 @@
+/* Profile Menu. Panel akun yang muncul dari tombol profil di Navbar. Susunannya mengikuti screenshot "dropdown profile". Panelnya memakai Menu Bootstrap 6. */
+.xui-profile-menu {
+  --bs-menu-min-width: var(--xui-size-menu);
+  --bs-menu-padding-x: var(--xui-space-0);
+  --bs-menu-padding-y: var(--xui-space-0);
+  --bs-menu-gap: var(--xui-space-0);
+  --bs-menu-border-radius: var(--xui-radius-lg);
+  inline-size: var(--xui-size-menu);
+  overflow: hidden;
+}
+
+/* Panel yang selalu terlihat. Dipakai di dokumentasi. */
+.xui-profile-menu-static {
+  position: static;
+  display: flex;
+  opacity: 1;
+  transform: none;
+}
+
+/* Kepala: avatar besar, nama, email, dan pil peran. */
+.xui-profile-menu-head {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-5) var(--xui-space-4);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  background-image: linear-gradient(160deg, var(--xui-primary-subtle), var(--xui-bg-subtle));
+}
+
+.xui-profile-menu-avatar {
+  --bs-avatar-bg: var(--xui-primary-subtle);
+  box-shadow: 0 0 0 var(--xui-border-width-focus) var(--xui-bg-surface);
+}
+
+.xui-profile-menu-who {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-1);
+  min-inline-size: 0;
+}
+
+.xui-profile-menu-name {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+}
+
+.xui-profile-menu-email {
+  margin: var(--xui-space-0);
+  overflow: hidden;
+  font-size: var(--xui-font-size-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--xui-text-muted);
+}
+
+.xui-profile-menu-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--xui-space-2);
+  margin-block-start: var(--xui-space-2);
+}
+
+.xui-profile-menu-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-2);
+  padding: var(--xui-space-1) var(--xui-space-3);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-surface);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text);
+}
+
+.xui-profile-menu-tag-primary {
+  color: var(--xui-primary-text);
+}
+
+/* Dua ubin besar di bawah kepala. */
+.xui-profile-menu-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--xui-space-3);
+  padding: var(--xui-space-4) var(--xui-space-4) var(--xui-space-2);
+}
+
+.xui-profile-menu-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--xui-space-1);
+  padding: var(--xui-space-4);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+  font: inherit;
+  color: var(--xui-text);
+  text-align: start;
+  text-decoration: none;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.xui-profile-menu-tile > .xui-profile-menu-icon {
+  margin-block-end: var(--xui-space-3);
+}
+
+/* Kotak ikon berwarna lembut. */
+.xui-profile-menu-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  inline-size: var(--xui-size-control-sm);
+  block-size: var(--xui-size-control-sm);
+  border-radius: var(--xui-radius-md);
+  background-color: var(--_tone-bg, var(--xui-bg-muted));
+  font-size: var(--xui-size-icon-sm);
+  color: var(--_tone-text, var(--xui-text-secondary));
+}
+
+.xui-profile-menu-icon-info { --_tone-bg: var(--xui-info-subtle); --_tone-text: var(--xui-info-text); }
+.xui-profile-menu-icon-accent { --_tone-bg: var(--xui-accent-subtle); --_tone-text: var(--xui-accent-text); }
+.xui-profile-menu-icon-success { --_tone-bg: var(--xui-success-subtle); --_tone-text: var(--xui-success-text); }
+.xui-profile-menu-icon-danger { --_tone-bg: var(--xui-danger-subtle); --_tone-text: var(--xui-danger-text); }
+.xui-profile-menu-icon-warning { --_tone-bg: var(--xui-warning-subtle); --_tone-text: var(--xui-warning-text); }
+
+.xui-profile-menu-title {
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+}
+
+.xui-profile-menu-text {
+  font-size: var(--xui-font-size-xs);
+  line-height: var(--xui-line-height-snug);
+  color: var(--xui-text-muted);
+}
+
+/* Daftar butir: kotak ikon, judul, dan keterangan. */
+.xui-profile-menu-list {
+  display: flex;
+  flex-direction: column;
+  padding: var(--xui-space-2);
+}
+
+.xui-profile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-3);
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-md);
+  background: none;
+  font: inherit;
+  color: var(--xui-text);
+  text-align: start;
+  text-decoration: none;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.xui-profile-menu-item-body {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+
+.xui-profile-menu-tile:hover,
+.xui-profile-menu-item:hover {
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-profile-menu-tile:focus-visible,
+.xui-profile-menu-item:focus-visible,
+.xui-profile-menu-signout:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-profile-menu-tile:disabled,
+.xui-profile-menu-item:disabled,
+.xui-profile-menu-tile[aria-disabled="true"],
+.xui-profile-menu-item[aria-disabled="true"] {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+/* Kaki: tombol keluar di kiri, versi di kanan. */
+.xui-profile-menu-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-profile-menu-signout {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  padding: var(--xui-space-3);
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-md);
+  background: none;
+  font: inherit;
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-danger-text);
+  cursor: pointer;
+}
+
+.xui-profile-menu-signout:hover {
+  background-color: var(--xui-danger-subtle);
+}
+
+.xui-profile-menu-message {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-5) var(--xui-space-4);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-profile-menu-message-error {
+  color: var(--xui-danger-text);
+}

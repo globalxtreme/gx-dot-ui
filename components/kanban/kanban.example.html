@@ -1,0 +1,81 @@
+<div class="vstack gap-5">
+  <div class="xui-kanban" role="group" aria-label="Board Daily Task">
+    <section class="xui-kanban-column" aria-labelledby="kanbanContohBelum">
+      <header class="xui-kanban-column-header">
+        <h3 class="xui-kanban-column-title" id="kanbanContohBelum">Belum mulai</h3>
+        <span class="badge xui-badge badge-subtle theme-secondary" aria-label="2 kartu">2</span>
+      </header>
+      <ul class="xui-kanban-list">
+        <li>
+          <article class="xui-kanban-card" draggable="true">
+            <button type="button" class="xui-kanban-card-title">Uji beban API tiket</button>
+            <p class="xui-kanban-card-text">Target 500 permintaan per detik.</p>
+            <div class="xui-kanban-card-foot">
+              <span class="badge xui-badge badge-subtle theme-danger">Tinggi</span>
+              <span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Made Wirawan"><span aria-hidden="true">MW</span></span>
+              <span><i class="bi bi-calendar-event" aria-hidden="true"></i> 15 Des</span>
+              <span class="xui-menu-wrap">
+                <button type="button" class="xui-button btn-text theme-secondary btn-icon btn-sm" data-bs-toggle="menu" data-bs-placement="bottom-end" aria-expanded="false" aria-label="Pindahkan &quot;Uji beban API tiket&quot;"><i class="bi bi-arrows-move" aria-hidden="true"></i></button>
+                <div class="menu xui-menu">
+                  <button type="button" class="menu-item"><span>Pindahkan ke Dikerjakan</span></button>
+                  <button type="button" class="menu-item"><span>Pindahkan ke Selesai</span></button>
+                </div>
+              </span>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="xui-kanban-card xui-kanban-card-disabled" aria-disabled="true">
+            <h4 class="xui-kanban-card-title">Migrasi arsip 2024</h4>
+            <div class="xui-kanban-card-foot">
+              <span class="badge xui-badge badge-subtle theme-secondary">Terkunci</span>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="xui-kanban-column xui-kanban-column-over" aria-labelledby="kanbanContohKerja">
+      <header class="xui-kanban-column-header">
+        <h3 class="xui-kanban-column-title" id="kanbanContohKerja">Dikerjakan</h3>
+        <span class="badge xui-badge badge-subtle theme-secondary" aria-label="1 kartu">1</span>
+      </header>
+      <ul class="xui-kanban-list">
+        <li>
+          <article class="xui-kanban-card xui-kanban-card-dragging" draggable="true">
+            <button type="button" class="xui-kanban-card-title">Perbaiki halaman login</button>
+            <div class="xui-kanban-card-foot">
+              <span class="badge xui-badge badge-subtle theme-warning">Sedang</span>
+              <span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Dewi Lestari"><span aria-hidden="true">DL</span></span>
+              <span><i class="bi bi-calendar-event" aria-hidden="true"></i> 13 Des</span>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+    <section class="xui-kanban-column" aria-labelledby="kanbanContohSelesai">
+      <header class="xui-kanban-column-header">
+        <h3 class="xui-kanban-column-title" id="kanbanContohSelesai">Selesai</h3>
+        <span class="badge xui-badge badge-subtle theme-secondary" aria-label="0 kartu">0</span>
+      </header>
+      <p class="xui-kanban-empty">Seret kartu ke sini jika sudah selesai.</p>
+    </section>
+  </div>
+
+  <div class="xui-kanban" role="group" aria-label="Board Rilis Desember, sedang dimuat" aria-busy="true">
+    <section class="xui-kanban-column" aria-labelledby="kanbanContohMuatSatu">
+      <header class="xui-kanban-column-header"><h3 class="xui-kanban-column-title" id="kanbanContohMuatSatu">Belum mulai</h3></header>
+      <ul class="xui-kanban-list">
+        <li class="xui-kanban-card placeholder-glow"><span class="placeholder w-75"></span><span class="placeholder placeholder-sm w-50"></span></li>
+        <li class="xui-kanban-card placeholder-glow"><span class="placeholder w-75"></span><span class="placeholder placeholder-sm w-50"></span></li>
+      </ul>
+    </section>
+    <section class="xui-kanban-column" aria-labelledby="kanbanContohMuatDua">
+      <header class="xui-kanban-column-header"><h3 class="xui-kanban-column-title" id="kanbanContohMuatDua">Dikerjakan</h3></header>
+      <ul class="xui-kanban-list">
+        <li class="xui-kanban-card placeholder-glow"><span class="placeholder w-75"></span><span class="placeholder placeholder-sm w-50"></span></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="alert theme-danger mb-0" role="alert">Board gagal dimuat. Muat ulang halaman.</div>
+</div>

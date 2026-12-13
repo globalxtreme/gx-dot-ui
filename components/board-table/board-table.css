@@ -1,0 +1,318 @@
+/* Board Table. Tabel tugas yang dibagi per grup. Baris bisa digeser ke grup lain. */
+.xui-board-table {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-7);
+  color: var(--xui-text);
+}
+
+.xui-board-group {
+  --_tone: var(--xui-text-muted);
+  --_tone-text: var(--xui-text);
+}
+
+.xui-board-group-success { --_tone: var(--xui-success); --_tone-text: var(--xui-success-text); }
+.xui-board-group-primary { --_tone: var(--xui-primary); --_tone-text: var(--xui-primary-text); }
+.xui-board-group-info { --_tone: var(--xui-info); --_tone-text: var(--xui-info-text); }
+.xui-board-group-warning { --_tone: var(--xui-warning); --_tone-text: var(--xui-warning-text); }
+.xui-board-group-danger { --_tone: var(--xui-danger); --_tone-text: var(--xui-danger-text); }
+
+.xui-board-group-head {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin-bottom: var(--xui-space-4);
+}
+
+.xui-board-group-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--xui-size-control-sm);
+  height: var(--xui-size-control-sm);
+  padding: var(--xui-space-0);
+  font-size: var(--xui-size-icon-md);
+  color: var(--_tone-text);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-pill);
+  cursor: pointer;
+  transition: transform var(--xui-motion-duration-base) var(--xui-motion-ease-standard);
+}
+
+.xui-board-group-toggle:hover {
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-board-group-toggle:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-board-group-toggle[aria-expanded="false"] {
+  transform: rotate(-90deg);
+}
+
+.xui-board-group-title {
+  margin: var(--xui-space-0);
+  font-family: var(--xui-font-display);
+  font-size: var(--xui-font-size-xl);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--_tone-text);
+}
+
+.xui-board-group-count {
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-board-group-body {
+  overflow-x: auto;
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-inline-start: var(--xui-border-width-thick) solid var(--_tone);
+  border-radius: var(--xui-radius-md);
+}
+
+.xui-board-grid {
+  width: 100%;
+  margin: var(--xui-space-0);
+  border-collapse: collapse;
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-board-grid th,
+.xui-board-grid td {
+  height: var(--xui-size-control-lg);
+  padding: var(--xui-space-2) var(--xui-space-4);
+  vertical-align: middle;
+  white-space: nowrap;
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-board-grid > thead th {
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text-secondary);
+  text-align: center;
+  border-inline-start: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-board-grid > thead th > .bi {
+  margin-inline-end: var(--xui-space-3);
+  color: var(--xui-text-muted);
+}
+
+.xui-board-grid > thead th.xui-board-check,
+.xui-board-grid > thead th.xui-board-item {
+  text-align: start;
+  border-inline-start-width: var(--xui-border-width-none);
+}
+
+.xui-board-check {
+  width: var(--xui-size-control-lg);
+  text-align: center;
+}
+
+.xui-board-check .check {
+  margin: var(--xui-space-0);
+  vertical-align: middle;
+}
+
+.xui-board-item {
+  min-width: var(--xui-size-menu);
+  font-weight: var(--xui-font-weight-medium);
+  text-align: start;
+}
+
+.xui-board-item-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-board-item-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.xui-board-comments {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-2);
+  padding: var(--xui-space-1) var(--xui-space-3);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-info-text);
+  background-color: var(--xui-info-subtle);
+  border-radius: var(--xui-radius-pill);
+}
+
+/* Pegangan untuk menggeser baris. Bisa dipakai dengan mouse dan keyboard. */
+.xui-board-handle {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--xui-size-control-xs);
+  height: var(--xui-size-control-xs);
+  padding: var(--xui-space-0);
+  color: var(--xui-text-muted);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-sm);
+  cursor: grab;
+}
+
+.xui-board-handle:hover:not(:disabled) {
+  color: var(--xui-text);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-board-handle:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-board-handle:active:not(:disabled) {
+  cursor: grabbing;
+}
+
+.xui-board-handle:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-board-row:hover > * {
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-board-row[aria-selected="true"] > * {
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-board-row-dragging {
+  opacity: var(--xui-opacity-disabled);
+}
+
+/* Garis emas menandai tempat baris akan dijatuhkan. */
+.xui-board-row-over > * {
+  box-shadow: inset 0 var(--xui-border-width-thick) 0 0 var(--xui-primary);
+}
+
+.xui-board-row-disabled > * {
+  color: var(--xui-text-muted);
+}
+
+.xui-board-center {
+  text-align: center;
+}
+
+/* Sel berwarna untuk status dan prioritas. */
+.xui-board-cell {
+  --_cell-bg: var(--xui-bg-muted);
+  --_cell-border: var(--xui-border);
+  --_cell-text: var(--xui-text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--xui-space-3);
+  min-width: calc(var(--xui-size-control-lg) * 3);
+  height: var(--xui-size-control-sm);
+  padding: var(--xui-space-0) var(--xui-space-4);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--_cell-text);
+  background-color: var(--_cell-bg);
+  border: var(--xui-border-width-thin) solid var(--_cell-border);
+  border-radius: var(--xui-radius-sm);
+}
+
+.xui-board-cell-primary { --_cell-bg: var(--xui-primary-subtle); --_cell-border: var(--xui-primary-border-subtle); --_cell-text: var(--xui-primary-text); }
+.xui-board-cell-success { --_cell-bg: var(--xui-success-subtle); --_cell-border: var(--xui-success-border); --_cell-text: var(--xui-success-text); }
+.xui-board-cell-warning { --_cell-bg: var(--xui-warning-subtle); --_cell-border: var(--xui-warning-border); --_cell-text: var(--xui-warning-text); }
+.xui-board-cell-danger { --_cell-bg: var(--xui-danger-subtle); --_cell-border: var(--xui-danger-border); --_cell-text: var(--xui-danger-text); }
+.xui-board-cell-info { --_cell-bg: var(--xui-info-subtle); --_cell-border: var(--xui-info-border); --_cell-text: var(--xui-info-text); }
+
+.xui-board-due {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-2);
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-board-due-late {
+  color: var(--xui-danger-text);
+}
+
+.xui-board-empty > td {
+  padding-inline-start: var(--xui-space-9);
+  color: var(--xui-text-muted);
+}
+
+.xui-board-add-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-2) var(--xui-space-3);
+  color: var(--xui-text-muted);
+  background-color: transparent;
+  border: var(--xui-border-width-none) solid transparent;
+  border-radius: var(--xui-radius-sm);
+  cursor: pointer;
+}
+
+.xui-board-add-button:hover:not(:disabled) {
+  color: var(--xui-text);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-board-add-button:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+}
+
+.xui-board-add-button:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-board-summary > td {
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-semibold);
+  text-align: center;
+  background-color: var(--xui-bg-subtle);
+  border-bottom-width: var(--xui-border-width-none);
+}
+
+/* Batang ringkasan. Lebar tiap bagian diatur lewat --_share. */
+.xui-board-bar {
+  display: flex;
+  overflow: hidden;
+  min-width: calc(var(--xui-size-control-lg) * 3);
+  height: var(--xui-size-control-xs);
+  border-radius: var(--xui-radius-xs);
+}
+
+.xui-board-bar-part {
+  flex: 0 0 var(--_share, 0%);
+  background-color: var(--xui-text-muted);
+}
+
+.xui-board-bar-primary { background-color: var(--xui-primary); }
+.xui-board-bar-success { background-color: var(--xui-success); }
+.xui-board-bar-warning { background-color: var(--xui-warning); }
+.xui-board-bar-danger { background-color: var(--xui-danger); }
+.xui-board-bar-info { background-color: var(--xui-info); }
+
+.xui-board-message {
+  padding: var(--xui-space-8) var(--xui-space-6);
+  text-align: center;
+  color: var(--xui-text-secondary);
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-md);
+}
+
+.xui-board-table-disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}

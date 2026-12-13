@@ -1,0 +1,170 @@
+<div class="xui-board-table" aria-label="Board Daily Task">
+  <section class="xui-board-group xui-board-group-success" aria-labelledby="boardContohBaruJudul">
+    <header class="xui-board-group-head">
+      <button type="button" class="xui-board-group-toggle" aria-expanded="true" aria-controls="boardContohBaruIsi" aria-label="Buka atau tutup grup Grup Baru"><i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+      <h3 class="xui-board-group-title" id="boardContohBaruJudul">Grup Baru</h3>
+      <span class="xui-board-group-count">0 tugas</span>
+      <button type="button" class="xui-icon-button xui-icon-button-ghost" aria-label="Menu grup Grup Baru"><i class="bi bi-three-dots" aria-hidden="true"></i></button>
+    </header>
+    <div class="xui-board-group-body" id="boardContohBaruIsi">
+      <table class="xui-board-grid">
+        <thead>
+          <tr>
+            <th scope="col" class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih semua tugas di grup Grup Baru"></th>
+            <th scope="col" class="xui-board-item">Tugas</th>
+            <th scope="col"><i class="bi bi-person" aria-hidden="true"></i>Penanggung jawab</th>
+            <th scope="col"><i class="bi bi-circle-half" aria-hidden="true"></i>Status</th>
+            <th scope="col"><i class="bi bi-calendar3" aria-hidden="true"></i>Tenggat</th>
+            <th scope="col"><i class="bi bi-flag" aria-hidden="true"></i>Prioritas</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr class="xui-board-empty"><td colspan="6">Belum ada tugas di grup ini. Geser baris ke sini.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr class="xui-board-add">
+            <td></td>
+            <td colspan="5"><button type="button" class="xui-board-add-button"><i class="bi bi-plus-lg" aria-hidden="true"></i><span>Tambah tugas</span></button></td>
+          </tr>
+          <tr class="xui-board-summary">
+            <td></td><td></td><td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+  <section class="xui-board-group xui-board-group-primary" aria-labelledby="boardContohHariJudul">
+    <header class="xui-board-group-head">
+      <button type="button" class="xui-board-group-toggle" aria-expanded="true" aria-controls="boardContohHariIsi" aria-label="Buka atau tutup grup Hari ini"><i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+      <h3 class="xui-board-group-title" id="boardContohHariJudul">Hari ini</h3>
+      <span class="xui-board-group-count">2 tugas</span>
+      <button type="button" class="xui-icon-button xui-icon-button-ghost" aria-label="Menu grup Hari ini"><i class="bi bi-three-dots" aria-hidden="true"></i></button>
+    </header>
+    <div class="xui-board-group-body" id="boardContohHariIsi">
+      <table class="xui-board-grid">
+        <thead>
+          <tr>
+            <th scope="col" class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih semua tugas di grup Hari ini"></th>
+            <th scope="col" class="xui-board-item">Tugas</th>
+            <th scope="col"><i class="bi bi-person" aria-hidden="true"></i>Penanggung jawab</th>
+            <th scope="col"><i class="bi bi-circle-half" aria-hidden="true"></i>Status</th>
+            <th scope="col"><i class="bi bi-calendar3" aria-hidden="true"></i>Tenggat</th>
+            <th scope="col"><i class="bi bi-flag" aria-hidden="true"></i>Prioritas</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr class="xui-board-row" draggable="true">
+              <td class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih Konfirmasi survei lokasi Denpasar"></td>
+              <th scope="row" class="xui-board-item">
+                <span class="xui-board-item-inner">
+                  <button type="button" class="xui-board-handle" aria-label="Pindahkan Konfirmasi survei lokasi Denpasar. Tekan panah atas atau bawah."><i class="bi bi-grip-vertical" aria-hidden="true"></i></button>
+                  <span class="xui-board-item-name">Konfirmasi survei lokasi Denpasar</span>
+                  <span class="xui-board-comments"><i class="bi bi-chat-left-text-fill" aria-hidden="true"></i><span>5</span><span class="visually-hidden"> komentar</span></span>
+                </span>
+              </th>
+              <td class="xui-board-center"><span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Local Admin">LA</span></td>
+              <td><span class="xui-board-cell xui-board-cell-danger">Macet</span></td>
+              <td class="xui-board-center"><span class="xui-board-due xui-board-due-late"><i class="bi bi-exclamation-circle" aria-hidden="true"></i><span class="visually-hidden">Terlambat. </span>5 Des</span></td>
+              <td><span class="xui-board-cell xui-board-cell-warning"><i class="bi bi-flag-fill" aria-hidden="true"></i>Tinggi</span></td>
+            </tr>
+            <tr class="xui-board-row" draggable="true" aria-selected="true">
+              <td class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih Ambil router cadangan dari gudang" checked></td>
+              <th scope="row" class="xui-board-item">
+                <span class="xui-board-item-inner">
+                  <button type="button" class="xui-board-handle" aria-label="Pindahkan Ambil router cadangan dari gudang. Tekan panah atas atau bawah."><i class="bi bi-grip-vertical" aria-hidden="true"></i></button>
+                  <span class="xui-board-item-name">Ambil router cadangan dari gudang</span>
+                </span>
+              </th>
+              <td class="xui-board-center"><span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Local Admin">LA</span></td>
+              <td><span class="xui-board-cell xui-board-cell-primary">Sedang dikerjakan</span></td>
+              <td class="xui-board-center"><span class="xui-board-due xui-board-due-late"><i class="bi bi-exclamation-circle" aria-hidden="true"></i><span class="visually-hidden">Terlambat. </span>5 Des</span></td>
+              <td><span class="xui-board-cell xui-board-cell-info"><i class="bi bi-flag-fill" aria-hidden="true"></i>Sedang</span></td>
+            </tr>
+        </tbody>
+        <tfoot>
+          <tr class="xui-board-add">
+            <td></td>
+            <td colspan="5"><button type="button" class="xui-board-add-button"><i class="bi bi-plus-lg" aria-hidden="true"></i><span>Tambah tugas</span></button></td>
+          </tr>
+          <tr class="xui-board-summary">
+            <td></td><td></td><td></td>
+            <td><span class="xui-board-bar" role="img" aria-label="Sedang dikerjakan 50%, Macet 50%"><span class="xui-board-bar-part xui-board-bar-primary" style="--_share: 50%"></span><span class="xui-board-bar-part xui-board-bar-danger" style="--_share: 50%"></span></span></td>
+            <td>5 Des</td>
+            <td><span class="xui-board-bar" role="img" aria-label="Sedang 50%, Tinggi 50%"><span class="xui-board-bar-part xui-board-bar-info" style="--_share: 50%"></span><span class="xui-board-bar-part xui-board-bar-warning" style="--_share: 50%"></span></span></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+  <section class="xui-board-group xui-board-group-info" aria-labelledby="boardContohMingguJudul">
+    <header class="xui-board-group-head">
+      <button type="button" class="xui-board-group-toggle" aria-expanded="true" aria-controls="boardContohMingguIsi" aria-label="Buka atau tutup grup Minggu ini"><i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+      <h3 class="xui-board-group-title" id="boardContohMingguJudul">Minggu ini</h3>
+      <span class="xui-board-group-count">2 tugas</span>
+      <button type="button" class="xui-icon-button xui-icon-button-ghost" aria-label="Menu grup Minggu ini"><i class="bi bi-three-dots" aria-hidden="true"></i></button>
+    </header>
+    <div class="xui-board-group-body" id="boardContohMingguIsi">
+      <table class="xui-board-grid">
+        <thead>
+          <tr>
+            <th scope="col" class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih semua tugas di grup Minggu ini"></th>
+            <th scope="col" class="xui-board-item">Tugas</th>
+            <th scope="col"><i class="bi bi-person" aria-hidden="true"></i>Penanggung jawab</th>
+            <th scope="col"><i class="bi bi-circle-half" aria-hidden="true"></i>Status</th>
+            <th scope="col"><i class="bi bi-calendar3" aria-hidden="true"></i>Tenggat</th>
+            <th scope="col"><i class="bi bi-flag" aria-hidden="true"></i>Prioritas</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr class="xui-board-row" draggable="true">
+              <td class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih Susun ringkasan gangguan mingguan"></td>
+              <th scope="row" class="xui-board-item">
+                <span class="xui-board-item-inner">
+                  <button type="button" class="xui-board-handle" aria-label="Pindahkan Susun ringkasan gangguan mingguan. Tekan panah atas atau bawah."><i class="bi bi-grip-vertical" aria-hidden="true"></i></button>
+                  <span class="xui-board-item-name">Susun ringkasan gangguan mingguan</span>
+                </span>
+              </th>
+              <td class="xui-board-center"><span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Local Admin">LA</span></td>
+              <td><span class="xui-board-cell xui-board-cell-neutral">Belum mulai</span></td>
+              <td class="xui-board-center"><span class="xui-board-due">18 Des</span></td>
+              <td><span class="xui-board-cell xui-board-cell-neutral"><i class="bi bi-flag-fill" aria-hidden="true"></i>Rendah</span></td>
+            </tr>
+            <tr class="xui-board-row xui-board-row-disabled" draggable="false">
+              <td class="xui-board-check"><input type="checkbox" class="check" aria-label="Pilih Perbarui daftar kontak pelanggan" disabled></td>
+              <th scope="row" class="xui-board-item">
+                <span class="xui-board-item-inner">
+                  <button type="button" class="xui-board-handle" aria-label="Pindahkan Perbarui daftar kontak pelanggan. Tekan panah atas atau bawah." disabled><i class="bi bi-grip-vertical" aria-hidden="true"></i></button>
+                  <span class="xui-board-item-name">Perbarui daftar kontak pelanggan</span>
+                </span>
+              </th>
+              <td class="xui-board-center"><span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Local Admin">LA</span></td>
+              <td><span class="xui-board-cell xui-board-cell-success">Selesai</span></td>
+              <td class="xui-board-center"><span class="xui-board-due">17 Des</span></td>
+              <td><span class="xui-board-cell xui-board-cell-info"><i class="bi bi-flag-fill" aria-hidden="true"></i>Sedang</span></td>
+            </tr>
+        </tbody>
+        <tfoot>
+          <tr class="xui-board-add">
+            <td></td>
+            <td colspan="5"><button type="button" class="xui-board-add-button"><i class="bi bi-plus-lg" aria-hidden="true"></i><span>Tambah tugas</span></button></td>
+          </tr>
+          <tr class="xui-board-summary">
+            <td></td><td></td><td></td>
+            <td><span class="xui-board-bar" role="img" aria-label="Belum mulai 50%, Selesai 50%"><span class="xui-board-bar-part xui-board-bar-neutral" style="--_share: 50%"></span><span class="xui-board-bar-part xui-board-bar-success" style="--_share: 50%"></span></span></td>
+            <td>17 sampai 18 Des</td>
+            <td><span class="xui-board-bar" role="img" aria-label="Rendah 50%, Sedang 50%"><span class="xui-board-bar-part xui-board-bar-neutral" style="--_share: 50%"></span><span class="xui-board-bar-part xui-board-bar-info" style="--_share: 50%"></span></span></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+  <div class="xui-board-message placeholder-glow" role="status" aria-busy="true">
+    <span class="visually-hidden">Memuat board</span>
+    <span class="placeholder w-100"></span>
+    <span class="placeholder w-75"></span>
+  </div>
+  <div class="xui-board-message" role="alert">Board gagal dimuat. Coba lagi.</div>
+</div>

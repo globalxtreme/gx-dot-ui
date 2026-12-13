@@ -1,0 +1,117 @@
+/* Card. Wadah putih bergaris tepi untuk mengelompokkan isi. */
+.xui-card {
+  --bs-card-bg: var(--xui-bg-surface);
+  --bs-card-color: var(--xui-text);
+  --bs-card-border-color: var(--xui-border);
+  --bs-card-border-width: var(--xui-border-width-thin);
+  --bs-card-border-radius: var(--xui-radius-lg);
+  --bs-card-spacer-x: var(--xui-space-6);
+  --bs-card-spacer-y: var(--xui-space-6);
+  --bs-card-cap-padding-x: var(--xui-space-6);
+  --bs-card-cap-padding-y: var(--xui-space-5);
+  --bs-card-cap-bg: var(--xui-bg-surface);
+  --bs-card-cap-color: var(--xui-text);
+  --bs-card-subtitle-color: var(--xui-text-muted);
+  --bs-card-box-shadow: var(--xui-shadow-xs);
+}
+
+.xui-card > .card-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-5);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+/* Kelompok aksi di kepala Card tidak ikut melebar, sehingga tetap rata kanan. */
+.xui-card > .card-header > .ms-auto {
+  flex: 0 0 auto;
+}
+
+.xui-card > .card-footer {
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+.xui-card-title {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-card-subtitle {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-card-sm {
+  --bs-card-spacer-x: var(--xui-space-5);
+  --bs-card-spacer-y: var(--xui-space-5);
+  --bs-card-cap-padding-x: var(--xui-space-5);
+  --bs-card-cap-padding-y: var(--xui-space-4);
+}
+
+.xui-card-lg {
+  --bs-card-spacer-x: var(--xui-space-8);
+  --bs-card-spacer-y: var(--xui-space-8);
+  --bs-card-cap-padding-x: var(--xui-space-8);
+  --bs-card-cap-padding-y: var(--xui-space-6);
+}
+
+/* Card yang bisa diklik seluruhnya. */
+.xui-card-interactive {
+  color: var(--xui-text);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color var(--xui-motion-duration-base) var(--xui-motion-ease-standard), box-shadow var(--xui-motion-duration-base) var(--xui-motion-ease-standard);
+}
+
+.xui-card-interactive:hover {
+  --bs-card-border-color: var(--xui-border-control);
+  --bs-card-box-shadow: var(--xui-shadow-sm);
+}
+
+.xui-card-interactive:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-card-interactive:active {
+  --bs-card-bg: var(--xui-bg-subtle);
+}
+
+.xui-card-disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+.xui-card-error {
+  --bs-card-border-color: var(--xui-danger-border);
+}
+
+/* Kepala bagian dengan ikon di kiri judul, seperti kartu bagian di halaman analitik. */
+.xui-card-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  min-width: 0;
+}
+
+.xui-card-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--xui-size-control-md);
+  height: var(--xui-size-control-md);
+  font-size: var(--xui-size-icon-md);
+  color: var(--xui-primary-text);
+  background-color: var(--xui-primary-subtle);
+  border-radius: var(--xui-radius-md);
+}
+
+/* Card yang isinya sedang disembunyikan. */
+.xui-card-collapsed > .card-header {
+  border-bottom-color: transparent;
+}

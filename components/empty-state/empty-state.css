@@ -1,0 +1,63 @@
+/* Empty State. Pengisi ruang saat belum ada data, hasil pencarian kosong, atau data gagal dimuat. */
+.xui-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--xui-space-3);
+  max-inline-size: var(--xui-size-form);
+  margin-inline: auto;
+  padding: var(--xui-space-9) var(--xui-space-5);
+  text-align: center;
+}
+
+.xui-empty-state-sm {
+  padding-block: var(--xui-space-7);
+}
+
+.xui-empty-state-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--xui-size-avatar-lg);
+  block-size: var(--xui-size-avatar-lg);
+  margin-bottom: var(--xui-space-3);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-muted);
+  font-size: var(--xui-size-icon-lg);
+  color: var(--xui-text-secondary);
+}
+
+.xui-empty-state-sm .xui-empty-state-icon {
+  inline-size: var(--xui-size-avatar-md);
+  block-size: var(--xui-size-avatar-md);
+  font-size: var(--xui-size-icon-sm);
+}
+
+.xui-empty-state-error .xui-empty-state-icon {
+  background-color: var(--xui-danger-subtle);
+  color: var(--xui-danger-text);
+}
+
+.xui-empty-state-title {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-empty-state-text {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text-muted);
+}
+
+.xui-empty-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--xui-space-3);
+  margin-top: var(--xui-space-4);
+}
+
+.xui-empty-state-disabled {
+  opacity: var(--xui-opacity-disabled);
+}

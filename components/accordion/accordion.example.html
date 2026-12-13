@@ -1,0 +1,120 @@
+<div class="accordion xui-accordion">
+  <details class="accordion-item" name="accordionContoh" open>
+    <summary class="accordion-header">
+      <span>Role dan hak akses</span>
+      <span class="xui-accordion-meta">4 role</span>
+      <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+    </summary>
+    <div class="accordion-body">Atur siapa yang boleh melihat, mengubah, dan menghapus data.</div>
+  </details>
+  <details class="accordion-item" name="accordionContoh">
+    <summary class="accordion-header">
+      <span>Zona waktu</span>
+      <span class="xui-accordion-meta">WITA</span>
+      <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+    </summary>
+    <div class="accordion-body" aria-busy="true">
+      <div class="placeholder-glow" role="status">
+        <span class="visually-hidden">Memuat</span>
+        <span class="placeholder w-100"></span>
+        <span class="placeholder w-75"></span>
+      </div>
+    </div>
+  </details>
+  <details class="accordion-item" name="accordionContoh">
+    <summary class="accordion-header">
+      <span>Notifikasi email</span>
+      <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+    </summary>
+    <div class="accordion-body">
+      <div class="alert theme-danger mb-0" role="alert">Pengaturan gagal dimuat. Coba lagi.</div>
+    </div>
+  </details>
+  <details class="accordion-item xui-accordion-item-disabled">
+    <summary class="accordion-header" aria-disabled="true" tabindex="-1">
+      <span>Tagihan</span>
+      <span class="xui-accordion-meta">Hanya untuk pemilik</span>
+      <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+    </summary>
+    <div class="accordion-body">Tidak tersedia.</div>
+  </details>
+</div>
+
+<div class="xui-accordion-group mt-4">
+  <span class="xui-accordion-group-dot" aria-hidden="true"></span>
+  <span>Keluhan</span>
+  <span class="badge xui-badge xui-badge-pill badge-subtle theme-secondary">2</span>
+  <span class="xui-accordion-group-note">Kategori yang dipakai saat jenis tiket adalah Keluhan.</span>
+</div>
+<div class="accordion xui-accordion xui-accordion-cards">
+  <div class="xui-accordion-row xui-accordion-row-actions">
+    <details class="accordion-item" open>
+      <summary class="accordion-header">
+        <span class="xui-accordion-title">Gangguan Layanan</span>
+        <span class="xui-accordion-tags">
+          <span class="badge xui-badge theme-danger">Keluhan</span>
+          <span class="badge xui-badge xui-badge-code badge-subtle theme-secondary">service_incident</span>
+          <span class="badge xui-badge theme-success">Aktif</span>
+          <span class="badge xui-badge badge-subtle theme-secondary">2 jenis masalah</span>
+        </span>
+        <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+      </summary>
+      <div class="accordion-body xui-accordion-body-flush">
+        <table class="table xui-table mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Jenis masalah</th>
+              <th scope="col">Kode</th>
+              <th scope="col" class="text-end"><button type="button" class="xui-button btn-text theme-info btn-sm"><i class="bi bi-plus-circle" aria-hidden="true"></i><span>Tambah</span></button></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Offline</strong></td>
+              <td><code class="xui-table-code xui-table-code-accent">offline</code></td>
+              <td>
+                <div class="xui-table-actions">
+                  <button type="button" class="xui-icon-button xui-icon-button-square" aria-label="Ubah Offline"><i class="bi bi-pencil" aria-hidden="true"></i></button>
+                  <button type="button" class="xui-icon-button xui-icon-button-square" aria-label="Hapus Offline"><i class="bi bi-trash3" aria-hidden="true"></i></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Lambat / Putus-putus</strong></td>
+              <td><code class="xui-table-code xui-table-code-accent">slow_intermittent</code></td>
+              <td>
+                <div class="xui-table-actions">
+                  <button type="button" class="xui-icon-button xui-icon-button-square" aria-label="Ubah Lambat / Putus-putus"><i class="bi bi-pencil" aria-hidden="true"></i></button>
+                  <button type="button" class="xui-icon-button xui-icon-button-square" aria-label="Hapus Lambat / Putus-putus"><i class="bi bi-trash3" aria-hidden="true"></i></button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <div class="xui-accordion-actions">
+      <button type="button" class="xui-icon-button xui-icon-button-square xui-icon-button-md" aria-label="Ubah Gangguan Layanan"><i class="bi bi-pencil" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-square xui-icon-button-md" aria-label="Hapus Gangguan Layanan"><i class="bi bi-trash3" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <div class="xui-accordion-row xui-accordion-row-actions">
+    <details class="accordion-item">
+      <summary class="accordion-header">
+        <span class="xui-accordion-title">Masalah Tagihan</span>
+        <span class="xui-accordion-tags">
+          <span class="badge xui-badge theme-danger">Keluhan</span>
+          <span class="badge xui-badge xui-badge-code badge-subtle theme-secondary">billing_problem</span>
+          <span class="badge xui-badge theme-success">Aktif</span>
+          <span class="badge xui-badge badge-subtle theme-secondary">13 jenis masalah</span>
+        </span>
+        <i class="bi bi-chevron-down accordion-icon xui-accordion-icon" aria-hidden="true"></i>
+      </summary>
+      <div class="accordion-body">Belum ada jenis masalah.</div>
+    </details>
+    <div class="xui-accordion-actions">
+      <button type="button" class="xui-icon-button xui-icon-button-square xui-icon-button-md" aria-label="Ubah Masalah Tagihan"><i class="bi bi-pencil" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-square xui-icon-button-md" aria-label="Hapus Masalah Tagihan"><i class="bi bi-trash3" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,133 @@
+/* Combobox. Select yang daftarnya bisa dicari, seperti pemilih "Time zone" di screenshot. Tombol pemicu dan pilihan memakai gaya Select. */
+.xui-combobox-control {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.xui-combobox-panel {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: var(--xui-space-0);
+  z-index: var(--xui-z-menu);
+  display: flex;
+  flex-direction: column;
+  margin-block-start: var(--xui-space-3);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+  box-shadow: var(--xui-shadow-md);
+  overflow: hidden;
+}
+
+.xui-combobox-panel[hidden] {
+  display: none;
+}
+
+/* Varian inline: panel selalu terlihat dan ikut mendorong isi di bawahnya. */
+.xui-combobox-inline .xui-combobox-panel {
+  position: static;
+  box-shadow: var(--xui-shadow-none);
+}
+
+.xui-combobox-search {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-0) var(--xui-space-4);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  color: var(--xui-text-muted);
+}
+
+.xui-combobox-input {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  min-block-size: var(--xui-size-control-md);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+  background: none;
+  font: inherit;
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text);
+  outline: none;
+}
+
+.xui-combobox-input::placeholder {
+  color: var(--xui-text-muted);
+}
+
+.xui-combobox-search:focus-within {
+  box-shadow: inset 0 calc(var(--xui-border-width-thick) * -1) 0 var(--xui-primary);
+}
+
+.xui-combobox-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-1);
+  max-block-size: calc(var(--xui-size-control-md) * 7);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-2);
+  overflow-y: auto;
+  list-style: none;
+}
+
+.xui-combobox-option {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  min-block-size: var(--xui-size-control-sm);
+  padding: var(--xui-space-3) var(--xui-space-4);
+  border-radius: var(--xui-radius-md);
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text);
+  cursor: pointer;
+}
+
+.xui-combobox-option-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: var(--xui-space-1);
+  min-inline-size: 0;
+}
+
+.xui-combobox-option:hover:not([aria-disabled='true']):not([aria-selected='true']) {
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-combobox-option.active {
+  outline: var(--xui-border-width-thick) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-thick) * -1);
+}
+
+.xui-combobox-option[aria-selected='true'] {
+  background-color: var(--xui-primary-muted);
+  color: var(--xui-primary-text);
+}
+
+.xui-combobox-option[aria-selected='true'] .xui-select-meta {
+  color: var(--xui-primary-text);
+}
+
+.xui-combobox-option[aria-selected='true'] .xui-select-check {
+  visibility: visible;
+}
+
+.xui-combobox-option[aria-disabled='true'] {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-combobox-option-text {
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+}
+
+.xui-combobox-message {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  padding: var(--xui-space-4);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}

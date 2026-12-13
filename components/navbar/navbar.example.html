@@ -1,0 +1,46 @@
+<div class="vstack gap-5">
+<header class="navbar xui-navbar">
+  <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Buka menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+  <p class="xui-navbar-title">Inbox</p>
+  <div class="xui-navbar-actions">
+    <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas Command K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-primary" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+    <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa">
+      <label class="xui-segmented-option"><input type="radio" name="navbarContohBahasa" value="en" checked><span>EN</span></label>
+      <label class="xui-segmented-option"><input type="radio" name="navbarContohBahasa" value="id"><span>ID</span></label>
+    </div>
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+    <button type="button" class="xui-navbar-profile" aria-label="Menu akun Local Admin" aria-expanded="false">
+      <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">LA</span>
+      <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Local Admin</span><span class="xui-navbar-profile-role">Owner</span></span>
+      <i class="bi bi-chevron-down" aria-hidden="true"></i>
+    </button>
+  </div>
+</header>
+
+<header class="navbar xui-navbar" aria-busy="true">
+  <button type="button" class="xui-button btn-text theme-secondary btn-icon lg:d-none" aria-label="Buka menu">
+    <i class="bi bi-list" aria-hidden="true"></i>
+  </button>
+  <a class="navbar-brand" href="#navbarContohBeranda">
+    <span class="xui-logo xui-logo-icon" aria-hidden="true"><svg viewBox="0 0 384 384" fill="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M312.297 40.4036C278.929 13.5048 238.866 0 192 0C136.927 0 91.1406 18.5967 54.6412 55.6794C18.2497 92.8729 0 138.368 0 192.277C0 204.342 1.07987 215.855 2.91564 227.035L312.297 40.4036Z"/><path fill="currentColor" d="M341.669 69.4053L163.6 382.007C172.778 383.225 182.173 384 192 384C247.073 384 292.859 365.514 329.359 328.652C365.858 291.791 384 246.295 384 192.387C384 144.788 369.854 103.942 341.669 69.4053Z"/><path class="xui-logo-accent" d="M282.385 100.953L12.6348 263.785C21.7056 287.695 35.6359 309.391 54.7495 328.652C75.6989 349.906 99.8879 364.849 126.992 373.816L282.385 100.953Z"/></svg></span>
+    <span>Project Connect</span>
+  </a>
+  <nav aria-label="Navigasi utama" class="d-none lg:d-flex align-self-stretch">
+    <ul class="xui-navbar-links d-flex">
+      <li class="nav-item d-flex"><a class="nav-link active" href="#navbarContohKerja" aria-current="page">My Work</a></li>
+      <li class="nav-item d-flex"><a class="nav-link" href="#navbarContohSpaces">Spaces</a></li>
+      <li class="nav-item d-flex"><a class="nav-link" href="#navbarContohBantuan">Bantuan</a></li>
+      <li class="nav-item d-flex"><a class="nav-link disabled" href="#navbarContohLaporan" aria-disabled="true" tabindex="-1">Laporan</a></li>
+    </ul>
+  </nav>
+  <div class="xui-navbar-actions">
+    <button type="button" class="xui-button btn-text theme-secondary btn-icon" aria-label="Notifikasi, 3 belum dibaca">
+      <i class="bi bi-bell" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="xui-button btn-outline theme-secondary btn-sm xui-button-pill"><span>ID</span></button>
+  </div>
+  <span class="xui-navbar-progress" role="status" aria-label="Memuat halaman"></span>
+</header>
+</div>

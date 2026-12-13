@@ -1,0 +1,27 @@
+<div class="vstack gap-4">
+  <div class="xui-chip-bar">
+    <div class="xui-chip-group" role="group" aria-label="Rentang tanggal">
+      <button type="button" class="chip xui-chip active" aria-pressed="true">Hari ini</button>
+      <button type="button" class="chip xui-chip" aria-pressed="false">Kemarin</button>
+      <button type="button" class="chip xui-chip" aria-pressed="false">7 hari</button>
+      <button type="button" class="chip xui-chip" aria-pressed="false">Bulan ini</button>
+      <button type="button" class="chip xui-chip" aria-pressed="false"><i class="bi bi-calendar3" aria-hidden="true"></i>Atur sendiri</button>
+    </div>
+    <p class="xui-chip-bar-meta mb-0"><i class="bi bi-calendar3" aria-hidden="true"></i><span>12 Des 2026 – 12 Des 2026</span></p>
+  </div>
+  <div class="xui-chip-group" role="group" aria-label="Filter status tiket">
+    <button type="button" class="chip xui-chip active" aria-pressed="true">Semua<span class="xui-chip-count">128</span></button>
+    <button type="button" class="chip xui-chip" aria-pressed="false">Terbuka<span class="xui-chip-count">42</span></button>
+    <button type="button" class="chip xui-chip" aria-pressed="false">Menunggu pelanggan<span class="xui-chip-count">17</span></button>
+    <button type="button" class="chip xui-chip" aria-pressed="false">Selesai<span class="xui-chip-count">69</span></button>
+    <button type="button" class="chip xui-chip" aria-pressed="false" disabled>Arsip</button>
+  </div>
+  <div>
+    <div class="xui-chip-group" role="group" aria-label="Filter prioritas, sedang dimuat" aria-busy="true">
+      <button type="button" class="chip xui-chip active" aria-pressed="true" disabled>Tinggi</button>
+      <button type="button" class="chip xui-chip" aria-pressed="false" disabled>Sedang</button>
+      <span class="spinner-border spinner-sm" role="status" aria-label="Memuat"></span>
+    </div>
+    <p class="xui-chip-message" role="alert">Filter gagal diterapkan. Coba lagi.</p>
+  </div>
+</div>

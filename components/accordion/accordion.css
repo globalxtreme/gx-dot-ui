@@ -1,0 +1,160 @@
+/* Accordion. Daftar bagian yang bisa dibuka dan ditutup. Memakai elemen <details> lewat class Bootstrap 6. */
+.xui-accordion {
+  --bs-accordion-padding-x: var(--xui-space-6);
+  --bs-accordion-padding-y: var(--xui-space-5);
+  --bs-accordion-color: var(--xui-text);
+  --bs-accordion-bg: var(--xui-bg-surface);
+  --bs-accordion-border-color: var(--xui-border);
+  --bs-accordion-border-radius: var(--xui-radius-lg);
+  --bs-accordion-btn-color: var(--xui-text);
+  --bs-accordion-btn-bg: var(--xui-bg-surface);
+  --bs-accordion-active-color: var(--xui-text);
+  --bs-accordion-active-bg: var(--xui-bg-subtle);
+  --bs-accordion-font-size: var(--xui-font-size-md);
+  --bs-accordion-transition-duration: var(--xui-motion-duration-base);
+}
+
+.xui-accordion .accordion-header {
+  gap: var(--xui-space-4);
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-accordion .accordion-header:hover {
+  background-color: var(--xui-bg-subtle);
+}
+
+.xui-accordion .accordion-header:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-accordion-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--xui-size-icon-sm);
+  color: var(--xui-text-muted);
+}
+
+.xui-accordion-meta {
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-regular);
+  color: var(--xui-text-muted);
+}
+
+.xui-accordion .accordion-body {
+  color: var(--xui-text-secondary);
+}
+
+.xui-accordion-item-disabled > .accordion-header {
+  color: var(--xui-text-muted);
+  pointer-events: none;
+}
+
+/* Bentuk kartu. Setiap bagian punya kartu sendiri, dengan label dan tombol aksi di judul. Dipakai di halaman pengaturan. */
+.xui-accordion-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-4);
+  --bs-accordion-padding-x: var(--xui-space-6);
+  --bs-accordion-padding-y: var(--xui-space-5);
+  --bs-accordion-bg: var(--xui-bg-subtle);
+  --bs-accordion-btn-bg: transparent;
+  --bs-accordion-active-bg: transparent;
+}
+
+.xui-accordion-row {
+  position: relative;
+  /* Membuat urutan tumpukan sendiri, supaya tombol aksi tidak menimpa elemen di luar baris. */
+  isolation: isolate;
+}
+
+.xui-accordion-cards .accordion-item {
+  margin: var(--xui-space-0);
+  border-radius: var(--xui-radius-lg);
+  overflow: hidden;
+}
+
+.xui-accordion-cards .accordion-header {
+  flex-wrap: wrap;
+  min-height: var(--xui-size-row);
+  border-radius: var(--xui-space-0);
+}
+
+.xui-accordion-cards .accordion-header:hover {
+  background-color: transparent;
+}
+
+/* Sisakan ruang di kanan judul untuk tombol aksi yang menumpang di atasnya. */
+.xui-accordion-row-actions .accordion-header {
+  padding-inline-end: calc(var(--xui-space-6) + var(--xui-size-control-md) * 2 + var(--xui-space-6));
+}
+
+.xui-accordion-row-actions .accordion-icon {
+  position: absolute;
+  inset-inline-end: var(--xui-space-6);
+  top: calc((var(--xui-size-row) - var(--xui-size-icon-sm)) / 2);
+}
+
+.xui-accordion-title {
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text);
+}
+
+.xui-accordion-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-accordion-actions {
+  position: absolute;
+  z-index: var(--xui-z-sticky);
+  top: calc((var(--xui-size-row) - var(--xui-size-control-md)) / 2);
+  inset-inline-end: calc(var(--xui-space-6) + var(--xui-size-icon-md) + var(--xui-space-4));
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-accordion .xui-accordion-body-flush {
+  padding: var(--xui-space-0);
+  border-top: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+}
+
+/* Judul kelompok di atas beberapa bagian, misalnya "Keluhan 10". */
+.xui-accordion-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-3);
+  padding-bottom: var(--xui-space-4);
+  margin-bottom: var(--xui-space-4);
+  border-bottom: var(--xui-border-width-thin) solid var(--xui-border-subtle);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text);
+}
+
+.xui-accordion-group-dot {
+  width: var(--xui-space-3);
+  height: var(--xui-space-3);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-danger);
+}
+
+.xui-accordion-group-note {
+  margin-inline-start: auto;
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-regular);
+  color: var(--xui-text-secondary);
+}
+
+.xui-accordion-body-flush .xui-table > * > tr > :first-child {
+  padding-inline-start: var(--xui-space-6);
+}
+
+.xui-accordion-body-flush .xui-table > * > tr > :last-child {
+  padding-inline-end: var(--xui-space-6);
+}

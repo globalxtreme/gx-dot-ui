@@ -1,0 +1,59 @@
+{
+  "name": "@globalxtreme/dot-ui",
+  "version": "0.7.0",
+  "description": "DoT UI: design system GlobalXtreme di atas React 19, Vite, dan Bootstrap 6.",
+  "main": "./dist/dot-ui.js",
+  "scripts": {
+    "docs:build": "node scripts/docs-build.mjs",
+    "ds:check": "node scripts/ds-check.mjs",
+    "ds:new": "node scripts/ds-new.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run ds:check && npm run docs:build && vite build && tsc -p tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@floating-ui/dom": "1.8.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "bootstrap": "6.0.0-alpha.2",
+    "bootstrap-icons": "1.13.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  },
+  "type": "module",
+  "private": false,
+  "module": "./dist/dot-ui.js",
+  "types": "./dist/types/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/src/index.d.ts",
+      "import": "./dist/dot-ui.js"
+    },
+    "./tokens.json": "./tokens/tokens.json",
+    "./dot-ui.css": "./dist/css/dot-ui.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "dist",
+    "src",
+    "components",
+    "assets",
+    "tokens",
+    "skills",
+    "scripts/install-skill.mjs",
+    "AGENTS.md",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "@floating-ui/dom": "1.8.0",
+    "bootstrap": "6.0.0-alpha.2",
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  },
+  "license": "UNLICENSED",
+  "bin": {
+    "dot-ui-install-skill": "./scripts/install-skill.mjs"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "sections": [
+    {
+      "id": "pendahuluan",
+      "title": "Pendahuluan",
+      "files": [
+        "01-pendahuluan.md"
+      ]
+    },
+    {
+      "id": "brand",
+      "title": "Brand",
+      "files": [
+        "02-brand.md"
+      ]
+    },
+    {
+      "id": "token",
+      "title": "Token",
+      "files": [
+        "03-token.md"
+      ]
+    },
+    {
+      "id": "penamaan",
+      "title": "Aturan Penamaan",
+      "files": [
+        "04-penamaan.md"
+      ]
+    },
+    {
+      "id": "komponen",
+      "title": "Komponen",
+      "type": "components",
+      "intro": "05-komponen.md"
+    },
+    {
+      "id": "layout",
+      "title": "Pola Layout dan Contoh Halaman",
+      "files": [
+        "06-layout.md",
+        "pages/login.md",
+        "pages/list.md",
+        "pages/tickets.md",
+        "pages/analytics.md",
+        "pages/board.md",
+        "pages/settings.md",
+        "pages/profile.md",
+        "pages/notifications.md",
+        "pages/activity-log.md",
+        "pages/whats-new.md",
+        "pages/guide.md",
+        "pages/dashboard.md",
+        "pages/form.md"
+      ]
+    },
+    {
+      "id": "ikon",
+      "title": "Ikon dan Ilustrasi",
+      "files": [
+        "07-ikon.md"
+      ]
+    },
+    {
+      "id": "temuan",
+      "title": "Temuan Inkonsistensi dan Daftar ASUMSI",
+      "files": [
+        "08-temuan.md"
+      ]
+    },
+    {
+      "id": "alpha",
+      "title": "Risiko Alpha dan Cara Upgrade",
+      "files": [
+        "09-risiko-alpha.md"
+      ]
+    },
+    {
+      "id": "panduan",
+      "title": "Panduan Implementasi",
+      "files": [
+        "10-panduan.md",
+        "guides/monolith.md",
+        "guides/microservice.md",
+        "guides/monorepo.md",
+        "guides/perbandingan.md"
+      ]
+    },
+    {
+      "id": "glosarium",
+      "title": "Glosarium",
+      "files": [
+        "11-glosarium.md"
+      ]
+    }
+  ],
+  "bootstrap6": "09-risiko-alpha.md",
+  "recipes": [
+    "06-layout.md",
+    "pages/login.md",
+    "pages/list.md",
+    "pages/tickets.md",
+    "pages/analytics.md",
+    "pages/board.md",
+    "pages/settings.md",
+    "pages/profile.md",
+    "pages/notifications.md",
+    "pages/activity-log.md",
+    "pages/whats-new.md",
+    "pages/guide.md",
+    "pages/dashboard.md",
+    "pages/form.md"
+  ]
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<!-- {{BANNER}} -->
+<html lang="id" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} {{VERSION}}</title>
+<link rel="stylesheet" href="{{BOOTSTRAP_CSS}}">
+<link rel="stylesheet" href="{{ICONS_CSS}}">
+<style>
+{{CSS}}
+</style>
+</head>
+<body class="doc-body">
+<a class="visually-hidden-focusable doc-skip" href="#doc-main">Lompat ke isi</a>
+<header class="doc-topbar">
+  <button type="button" class="btn-icon btn-text theme-secondary doc-menu-toggle" id="docMenuToggle" aria-label="Buka navigasi" aria-controls="docSidebar" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+  <strong class="doc-brand">DoT UI</strong>
+  <span class="badge badge-subtle theme-primary">v{{VERSION}}</span>
+  <span class="badge badge-outline theme-secondary doc-hide-sm">Bootstrap {{BOOTSTRAP}}</span>
+  <div class="doc-search">
+    <label class="visually-hidden" for="docSearch">Cari komponen atau token</label>
+    <input type="search" class="form-control" id="docSearch" placeholder="Cari komponen atau token" autocomplete="off">
+  </div>
+  <button type="button" class="btn-outline theme-secondary" id="docTheme" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i> <span>Mode gelap</span></button>
+</header>
+<div class="doc-layout">
+  <nav class="doc-sidebar" id="docSidebar" aria-label="Navigasi dokumen">
+    <ul class="doc-nav">
+{{NAV}}
+    </ul>
+    <p class="doc-empty" id="docEmpty" hidden>Tidak ada hasil.</p>
+  </nav>
+  <main class="doc-main" id="doc-main" tabindex="-1">
+{{MAIN}}
+  </main>
+</div>
+<script type="module" src="{{BOOTSTRAP_JS}}"></script>
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeButton = document.getElementById('docTheme');
+  function setTheme(mode) {
+    root.setAttribute('data-bs-theme', mode);
+    themeButton.setAttribute('aria-pressed', String(mode === 'dark'));
+    themeButton.querySelector('span').textContent = mode === 'dark' ? 'Mode terang' : 'Mode gelap';
+    try { localStorage.setItem('dot-ui-theme', mode); } catch (error) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('dot-ui-theme'); } catch (error) {}
+  setTheme(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  themeButton.addEventListener('click', function () {
+    setTheme(root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  var sidebar = document.getElementById('docSidebar');
+  var menuToggle = document.getElementById('docMenuToggle');
+  menuToggle.addEventListener('click', function () {
+    var open = sidebar.classList.toggle('is-open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+  });
+  sidebar.addEventListener('click', function (event) {
+    if (event.target.closest('a')) { sidebar.classList.remove('is-open'); menuToggle.setAttribute('aria-expanded', 'false'); }
+  });
+
+  var search = document.getElementById('docSearch');
+  var empty = document.getElementById('docEmpty');
+  search.addEventListener('input', function () {
+    var query = search.value.trim().toLowerCase();
+    var shown = 0;
+    document.querySelectorAll('.doc-nav [data-search]').forEach(function (item) {
+      var match = !query || item.getAttribute('data-search').toLowerCase().indexOf(query) !== -1;
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    document.querySelectorAll('.doc-main [data-search]').forEach(function (item) {
+      item.hidden = !!query && item.getAttribute('data-search').toLowerCase().indexOf(query) === -1;
+    });
+    empty.hidden = shown > 0;
+  });
+
+  document.addEventListener('click', function (event) {
+    var copy = event.target.closest('[data-copy]');
+    if (copy) {
+      var code = copy.parentElement.querySelector('code').textContent;
+      navigator.clipboard.writeText(code).then(function () {
+        copy.textContent = 'Tersalin';
+        setTimeout(function () { copy.textContent = 'Salin'; }, 1500);
+      });
+      return;
+    }
+    var tab = event.target.closest('.doc-tablist [role="tab"]');
+    if (tab) selectTab(tab);
+    var link = event.target.closest('.doc-preview a[href="#"]');
+    if (link) event.preventDefault();
+  });
+  document.addEventListener('submit', function (event) {
+    if (event.target.closest('.doc-preview')) event.preventDefault();
+  });
+  document.addEventListener('keydown', function (event) {
+    var tab = event.target.closest('.doc-tablist [role="tab"]');
+    if (!tab || (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft')) return;
+    var tabs = Array.prototype.slice.call(tab.parentElement.querySelectorAll('[role="tab"]'));
+    var next = tabs[(tabs.indexOf(tab) + (event.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+    selectTab(next);
+    next.focus();
+  });
+  function selectTab(tab) {
+    tab.parentElement.querySelectorAll('[role="tab"]').forEach(function (other) {
+      var active = other === tab;
+      other.setAttribute('aria-selected', String(active));
+      other.tabIndex = active ? 0 : -1;
+      document.getElementById(other.getAttribute('aria-controls')).hidden = !active;
+    });
+  }
+})();
+</script>
+</body>
+</html>

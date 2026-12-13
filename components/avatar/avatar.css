@@ -1,0 +1,45 @@
+/* Avatar. Foto atau inisial pengguna di dalam lingkaran. */
+.xui-avatar {
+  --bs-avatar-size: var(--xui-size-avatar-md);
+  --bs-avatar-bg: var(--xui-primary-soft);
+  --bs-avatar-color: var(--xui-text);
+  --bs-avatar-border-color: var(--xui-bg-surface);
+  --bs-avatar-status-border-color: var(--xui-bg-surface);
+  --bs-avatar-font-weight: var(--xui-font-weight-bold);
+  flex-shrink: 0;
+}
+
+.xui-avatar-sm { --bs-avatar-size: var(--xui-size-avatar-sm); }
+.xui-avatar-lg { --bs-avatar-size: var(--xui-size-avatar-lg); }
+
+.xui-avatar .avatar-status.status-online { background-color: var(--xui-success); }
+.xui-avatar .avatar-status.status-busy { background-color: var(--xui-danger); }
+.xui-avatar .avatar-status.status-away { background-color: var(--xui-warning); }
+.xui-avatar .avatar-status.status-offline { background-color: var(--xui-border-control); }
+
+a.xui-avatar:hover,
+button.xui-avatar:hover {
+  box-shadow: 0 0 0 var(--xui-border-width-thick) var(--xui-primary-border);
+}
+
+a.xui-avatar:focus-visible,
+button.xui-avatar:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+button.xui-avatar {
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+  cursor: pointer;
+}
+
+.xui-avatar-disabled {
+  opacity: var(--xui-opacity-disabled);
+}
+
+.xui-avatar > .placeholder {
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: inherit;
+}

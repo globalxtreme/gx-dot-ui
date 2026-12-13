@@ -1,0 +1,172 @@
+/* Table. Kepala huruf besar kecil tanpa latar, garis tipis antar baris, baris setinggi 57px seperti di halaman Users. */
+.xui-table-wrap {
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+  overflow-x: auto;
+}
+
+.xui-table {
+  --bs-table-bg: var(--xui-bg-surface);
+  --bs-table-color: var(--xui-text);
+  --bs-table-border-color: var(--xui-border);
+  --bs-table-cell-padding-x: var(--xui-space-4);
+  --bs-table-cell-padding-y: var(--xui-space-3);
+  --bs-table-cell-vertical-align: middle;
+  margin-bottom: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-table.table-sm > :not(caption) > * > * {
+  padding: var(--xui-space-3) var(--xui-space-4);
+}
+
+.xui-table > caption {
+  padding: var(--xui-space-4) var(--xui-space-5);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+  caption-side: top;
+  text-align: start;
+}
+
+.xui-table > thead > tr > th {
+  padding-block: var(--xui-space-4);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-bold);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--xui-text-muted);
+}
+
+.xui-table > tbody > tr {
+  block-size: var(--xui-size-row);
+}
+
+.xui-table.table-sm > tbody > tr {
+  block-size: auto;
+}
+
+.xui-table > tbody > tr:last-child > * {
+  border-bottom-width: var(--xui-border-width-none);
+}
+
+.xui-table.table-hover > tbody > tr:hover > * {
+  --bs-table-bg-state: var(--xui-bg-subtle);
+}
+
+.xui-table > tbody > tr[aria-selected="true"] > * {
+  --bs-table-bg-state: var(--xui-primary-subtle);
+}
+
+.xui-table > tbody > tr.xui-table-row-clickable {
+  cursor: pointer;
+}
+
+.xui-table > tbody > tr:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-table > tbody > tr.xui-table-row-disabled > * {
+  color: var(--xui-text-muted);
+}
+
+/* Tombol urut di kepala kolom. */
+.xui-table-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-2);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.xui-table-sort:hover {
+  color: var(--xui-text);
+}
+
+.xui-table-sort:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+  border-radius: var(--xui-radius-xs);
+}
+
+.xui-table-message {
+  padding: var(--xui-space-8) var(--xui-space-5);
+  text-align: center;
+  color: var(--xui-text-muted);
+}
+
+/* Pembungkus tanpa garis tepi, untuk tabel yang sudah berada di dalam Card. */
+.xui-table-wrap-flush {
+  border-width: var(--xui-border-width-none);
+  border-radius: var(--xui-radius-none);
+}
+
+/* Sel pengguna: avatar, nama tebal, dan email kecil. */
+.xui-table-user {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-5);
+  min-inline-size: 0;
+}
+
+.xui-table-user-name {
+  display: block;
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-semibold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+}
+
+.xui-table-user-text {
+  display: block;
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text-muted);
+}
+
+/* Sel aksi: tombol ikon rata kanan. */
+.xui-table-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--xui-space-2);
+}
+
+/* Kepala tabel berwarna, untuk tabel di dalam panel peringatan. */
+.xui-table-caution > thead > tr > th {
+  --bs-table-bg: var(--xui-danger-subtle);
+  color: var(--xui-danger-text);
+}
+
+.xui-table-code {
+  font-family: var(--xui-font-mono);
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-table-code-accent {
+  color: var(--xui-warning-text);
+}
+
+.xui-table-code-info {
+  color: var(--xui-info-text);
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+/* Kolom kotak centang. */
+.xui-table-check {
+  width: var(--xui-size-control-lg);
+  text-align: center;
+}
+
+.xui-table-check .check,
+.xui-table-check .xui-checkbox {
+  margin: var(--xui-space-0);
+  vertical-align: middle;
+}

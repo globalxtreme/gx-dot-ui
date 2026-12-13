@@ -1,0 +1,61 @@
+<div class="vstack gap-5">
+  <section class="card xui-card">
+    <header class="card-header">
+      <div class="min-w-0">
+        <h3 class="xui-card-title">Data pribadi</h3>
+        <p class="xui-card-subtitle">Nama dan kontak yang tampil di profil.</p>
+      </div>
+      <div class="hstack gap-2 ms-auto">
+        <button type="button" class="xui-button btn-outline theme-secondary btn-sm"><span>Ubah</span></button>
+      </div>
+    </header>
+    <div class="card-body">
+      <p class="mb-0">Arbianto Mauday, Super Admin. Bergabung sejak 12 Januari 2026.</p>
+    </div>
+    <footer class="card-footer">
+      <span class="xui-text-muted fs-sm">Terakhir diubah 2 jam lalu</span>
+    </footer>
+  </section>
+
+  <a href="#cardContohTujuan" class="card xui-card xui-card-interactive xui-card-sm">
+    <div class="card-body">
+      <h3 class="xui-card-title">Daily Task</h3>
+      <p class="xui-card-subtitle">Card yang bisa diklik seluruhnya. 24 tugas aktif.</p>
+    </div>
+  </a>
+
+  <section class="card xui-card" aria-busy="true">
+    <div class="card-body">
+      <div class="placeholder-glow" role="status">
+        <span class="visually-hidden">Memuat</span>
+        <span class="placeholder w-100"></span>
+        <span class="placeholder w-75"></span>
+        <span class="placeholder w-50"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card xui-card xui-card-error">
+    <div class="card-body">
+      <div class="alert theme-danger mb-0" role="alert">Data gagal dimuat. Periksa koneksi lalu coba lagi.</div>
+    </div>
+  </section>
+
+  <section class="card xui-card">
+    <header class="card-header">
+      <div class="xui-card-heading">
+        <span class="xui-card-icon" aria-hidden="true"><i class="bi bi-activity"></i></span>
+        <div class="min-w-0">
+          <h3 class="xui-card-title">Kesehatan operasional</h3>
+          <p class="xui-card-subtitle">Ringkasan tiket hari ini.</p>
+        </div>
+      </div>
+      <div class="hstack gap-2 ms-auto">
+        <button type="button" class="xui-icon-button" aria-label="Sembunyikan isi Kesehatan operasional" aria-expanded="true" aria-controls="cardContohIsi"><i class="bi bi-chevron-up" aria-hidden="true"></i></button>
+      </div>
+    </header>
+    <div class="card-body" id="cardContohIsi">
+      <p class="mb-0">Isi bagian. Tombol di kanan atas menyembunyikan dan menampilkan isi ini.</p>
+    </div>
+  </section>
+</div>

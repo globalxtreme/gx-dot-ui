@@ -1,0 +1,65 @@
+/* Badge. Label kecil untuk status atau jumlah. Warna datang dari class theme-*. */
+.xui-badge {
+  --bs-badge-font-size: var(--xui-font-size-xs);
+  --bs-badge-font-weight: var(--xui-font-weight-bold);
+  --bs-badge-padding-x: var(--xui-space-3);
+  --bs-badge-padding-y: var(--xui-space-2);
+  --bs-badge-border-radius: var(--xui-radius-sm);
+  --bs-badge-gap: var(--xui-space-2);
+}
+
+.xui-badge-pill {
+  --bs-badge-border-radius: var(--xui-radius-pill);
+  --bs-badge-padding-x: var(--xui-space-4);
+}
+
+/* Titik warna di depan teks, untuk status seperti "Aktif". */
+.xui-badge-dot::before {
+  content: "";
+  inline-size: var(--xui-space-3);
+  block-size: var(--xui-space-3);
+  border-radius: var(--xui-radius-pill);
+  background-color: currentColor;
+}
+
+.xui-badge.badge-subtle.theme-primary { color: var(--xui-primary-text); }
+.xui-badge.badge-subtle.theme-success { color: var(--xui-success-text); }
+.xui-badge.badge-subtle.theme-danger { color: var(--xui-danger-text); }
+.xui-badge.badge-subtle.theme-warning { color: var(--xui-warning-text); }
+.xui-badge.badge-subtle.theme-info { color: var(--xui-info-text); }
+.xui-badge.badge-subtle.theme-secondary { color: var(--xui-text-secondary); }
+
+/* Garis tepi tipis dengan latar putih. Contoh di screenshot: role "Editor". */
+.xui-badge.badge-outline.theme-secondary {
+  --bs-badge-border-color: var(--xui-border);
+  background-color: var(--xui-bg-surface);
+  color: var(--xui-text-secondary);
+}
+
+/* Huruf besar dengan garis tepi sewarna. Contoh di screenshot: "IN PROGRESS", "URGENT FOLLOW-UP". */
+.xui-badge-caps {
+  --bs-badge-font-size: var(--xui-font-size-2xs);
+  --bs-badge-padding-x: var(--xui-space-4);
+  --bs-badge-border-radius: var(--xui-radius-pill);
+  letter-spacing: var(--xui-letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.xui-badge-caps.theme-primary { border-color: var(--xui-primary-muted); }
+.xui-badge-caps.theme-success { border-color: var(--xui-success-border); }
+.xui-badge-caps.theme-danger { border-color: var(--xui-danger-border); }
+.xui-badge-caps.theme-warning { border-color: var(--xui-warning-border); }
+.xui-badge-caps.theme-info { border-color: var(--xui-info-border); }
+.xui-badge-caps.theme-secondary { border-color: var(--xui-border); }
+
+/* Tulisan kode dengan latar abu-abu. Contoh di screenshot: "service_incident". */
+.xui-badge-code {
+  --bs-badge-font-weight: var(--xui-font-weight-regular);
+  background-color: var(--xui-bg-muted);
+  font-family: var(--xui-font-mono);
+  color: var(--xui-text-secondary);
+}
+
+.xui-badge-disabled {
+  opacity: var(--xui-opacity-disabled);
+}

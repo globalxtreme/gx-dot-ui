@@ -1,0 +1,189 @@
+/* Alert. Pesan penting di dalam alur halaman. Warna datang dari class theme-*. */
+.xui-alert {
+  --bs-alert-padding-x: var(--xui-space-5);
+  --bs-alert-padding-y: var(--xui-space-4);
+  --bs-alert-border-radius: var(--xui-radius-md);
+  --bs-alert-gap: var(--xui-space-4);
+  display: flex;
+  align-items: flex-start;
+  font-size: var(--xui-font-size-md);
+}
+
+.xui-alert.theme-info { color: var(--xui-info-text); }
+.xui-alert.theme-success { color: var(--xui-success-text); }
+.xui-alert.theme-warning { color: var(--xui-warning-text); }
+.xui-alert.theme-danger { color: var(--xui-danger-text); }
+
+.xui-alert-icon {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-md);
+  line-height: var(--xui-line-height-tight);
+}
+
+.xui-alert-content {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.xui-alert-title {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: inherit;
+}
+
+.xui-alert-text {
+  margin: var(--xui-space-0);
+  color: var(--xui-text);
+}
+
+.xui-alert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--xui-space-3);
+  margin-top: var(--xui-space-4);
+}
+
+/* Catatan. Kotak krem dengan ikon lampu, untuk tips di dalam panduan. */
+.xui-alert-note {
+  --bs-alert-bg: var(--xui-primary-subtle);
+  --bs-alert-border-color: var(--xui-primary-border-subtle);
+  background-color: var(--xui-primary-subtle);
+  border-color: var(--xui-primary-border-subtle);
+  color: var(--xui-primary-text);
+}
+
+/* Panel tindak lanjut. Kotak bergaris merah muda dengan judul, tombol, dan isi (biasanya Table). */
+.xui-alert-panel {
+  overflow: hidden;
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-danger-border);
+  border-radius: var(--xui-radius-lg);
+}
+
+.xui-alert-panel-warning {
+  border-color: var(--xui-warning-border);
+}
+
+.xui-alert-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-5) var(--xui-space-6);
+}
+
+.xui-alert-panel-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-danger-text);
+}
+
+.xui-alert-panel-warning .xui-alert-panel-title {
+  color: var(--xui-warning-text);
+}
+
+.xui-alert-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--xui-space-3);
+  margin-inline-start: auto;
+}
+
+.xui-alert-panel-body {
+  border-top: var(--xui-border-width-thin) solid var(--xui-danger-border);
+}
+
+.xui-alert-panel-warning .xui-alert-panel-body {
+  border-top-color: var(--xui-warning-border);
+}
+
+/* Zona bahaya. Kelompok aksi yang sulit dibatalkan, misalnya arsipkan dan hapus. */
+.xui-danger-zone {
+  padding: var(--xui-space-5);
+  background-color: var(--xui-danger-subtle);
+  border: var(--xui-border-width-thin) solid var(--xui-danger-border);
+  border-radius: var(--xui-radius-lg);
+}
+
+.xui-danger-zone-title {
+  margin: var(--xui-space-0) var(--xui-space-0) var(--xui-space-4);
+  font-size: var(--xui-font-size-sm);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-danger-text);
+}
+
+.xui-danger-zone-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--xui-size-menu), 1fr));
+  gap: var(--xui-space-4);
+}
+
+.xui-danger-zone-action {
+  display: flex;
+  align-items: center;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-4);
+  text-align: start;
+  color: var(--xui-text);
+  background-color: var(--xui-bg-surface);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-md);
+  cursor: pointer;
+  transition: border-color var(--xui-motion-duration-base) var(--xui-motion-ease-standard);
+}
+
+.xui-danger-zone-action:hover:not(:disabled) {
+  border-color: var(--xui-danger-border);
+}
+
+.xui-danger-zone-action:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-danger-zone-action:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-danger-zone-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--xui-size-control-md);
+  height: var(--xui-size-control-md);
+  font-size: var(--xui-size-icon-md);
+  color: var(--xui-text-secondary);
+  background-color: var(--xui-bg-subtle);
+  border-radius: var(--xui-radius-md);
+}
+
+.xui-danger-zone-icon-danger {
+  color: var(--xui-danger-text);
+  background-color: var(--xui-danger-subtle);
+}
+
+.xui-danger-zone-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.xui-danger-zone-name {
+  font-weight: var(--xui-font-weight-bold);
+}
+
+.xui-danger-zone-name-danger {
+  color: var(--xui-danger-text);
+}
+
+.xui-danger-zone-desc {
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+}

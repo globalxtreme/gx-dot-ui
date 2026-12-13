@@ -1,0 +1,90 @@
+<div class="vstack gap-4">
+  <div class="alert xui-alert theme-info" role="status">
+    <i class="bi bi-info-circle-fill xui-alert-icon" aria-hidden="true"></i>
+    <div class="xui-alert-content">
+      <p class="xui-alert-title">Pemeliharaan terjadwal</p>
+      <div class="xui-alert-text">Sistem tidak bisa diakses pada Sabtu pukul 22.00 sampai 23.00 WITA.</div>
+    </div>
+  </div>
+  <div class="alert xui-alert theme-success" role="status">
+    <i class="bi bi-check-circle-fill xui-alert-icon" aria-hidden="true"></i>
+    <div class="xui-alert-content">
+      <div class="xui-alert-text">Perubahan profil sudah disimpan.</div>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup pesan"></button>
+  </div>
+  <div class="alert xui-alert theme-warning" role="alert">
+    <i class="bi bi-exclamation-triangle-fill xui-alert-icon" aria-hidden="true"></i>
+    <div class="xui-alert-content">
+      <p class="xui-alert-title">3 tugas melewati tenggat</p>
+      <div class="xui-alert-text">Periksa tugas yang berisiko sebelum rapat mingguan.</div>
+      <div class="xui-alert-actions">
+        <button type="button" class="xui-button btn-outline theme-secondary btn-sm"><span>Lihat tugas</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="alert xui-alert theme-danger" role="alert">
+    <i class="bi bi-x-octagon-fill xui-alert-icon" aria-hidden="true"></i>
+    <div class="xui-alert-content">
+      <p class="xui-alert-title">Gagal menyimpan</p>
+      <div class="xui-alert-text">Koneksi terputus. Data belum tersimpan. Coba lagi.</div>
+    </div>
+  </div>
+  <div class="alert xui-alert theme-info" role="status" aria-busy="true">
+    <span class="spinner-border spinner-sm xui-alert-icon" aria-hidden="true"></span>
+    <div class="xui-alert-content">
+      <div class="xui-alert-text">Sedang mengimpor 120 data pelanggan.</div>
+    </div>
+  </div>
+  <div class="alert xui-alert xui-alert-note" role="note">
+    <i class="bi bi-lightbulb xui-alert-icon" aria-hidden="true"></i>
+    <div class="xui-alert-content">
+      <div class="xui-alert-text"><strong>Tips.</strong> Tekan Ctrl K untuk mencari tugas dari halaman mana pun.</div>
+    </div>
+  </div>
+
+  <section class="xui-alert-panel" aria-labelledby="alertContohPanelJudul">
+    <div class="xui-alert-panel-head">
+      <h3 class="xui-alert-panel-title" id="alertContohPanelJudul"><i class="bi bi-bell" aria-hidden="true"></i><span>1 Perlu tindak lanjut</span></h3>
+      <div class="xui-alert-panel-actions">
+        <button type="button" class="xui-button btn-outline theme-secondary btn-sm xui-button-pill"><i class="bi bi-volume-up" aria-hidden="true"></i><span>Suara aktif</span></button>
+        <button type="button" class="xui-button btn-outline theme-secondary btn-sm xui-button-pill"><span>Semua tindak lanjut</span></button>
+      </div>
+    </div>
+    <div class="xui-alert-panel-body">
+      <table class="table xui-table xui-table-caution mb-0">
+        <thead>
+          <tr><th scope="col">Tiket</th><th scope="col">Pelanggan</th><th scope="col">Status</th><th scope="col">Terakhir diubah</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code class="xui-table-code">CS-20261212-0007</code></td>
+            <td>Putu Ayu</td>
+            <td><span class="badge xui-badge xui-badge-caps badge-subtle theme-danger">Tindak lanjut segera</span></td>
+            <td>2 jam lalu</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="xui-danger-zone" aria-labelledby="alertContohZonaJudul">
+    <h3 class="xui-danger-zone-title" id="alertContohZonaJudul">Zona bahaya</h3>
+    <div class="xui-danger-zone-list">
+      <button type="button" class="xui-danger-zone-action">
+        <span class="xui-danger-zone-icon" aria-hidden="true"><i class="bi bi-archive"></i></span>
+        <span class="xui-danger-zone-text">
+          <span class="xui-danger-zone-name">Arsipkan board</span>
+          <span class="xui-danger-zone-desc">Sembunyikan dari daftar. Bisa dipulihkan.</span>
+        </span>
+      </button>
+      <button type="button" class="xui-danger-zone-action">
+        <span class="xui-danger-zone-icon xui-danger-zone-icon-danger" aria-hidden="true"><i class="bi bi-trash3"></i></span>
+        <span class="xui-danger-zone-text">
+          <span class="xui-danger-zone-name xui-danger-zone-name-danger">Hapus board</span>
+          <span class="xui-danger-zone-desc">Pindahkan ke tempat sampah.</span>
+        </span>
+      </button>
+    </div>
+  </section>
+</div>

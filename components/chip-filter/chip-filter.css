@@ -1,0 +1,86 @@
+/* Chip Filter. Deretan pil yang bisa ditekan untuk menyaring data. Memakai class chip Bootstrap 6. */
+.xui-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-chip {
+  --bs-chip-height: var(--xui-size-control-sm);
+  --bs-chip-padding-x: var(--xui-space-5);
+  --bs-chip-gap: var(--xui-space-3);
+  --bs-chip-font-size: var(--xui-font-size-md);
+  --bs-chip-font-weight: var(--xui-font-weight-semibold);
+  --bs-chip-color: var(--xui-text);
+  --bs-chip-bg: var(--xui-bg-surface);
+  --bs-chip-border-color: var(--xui-border);
+  --bs-chip-border-radius: var(--xui-radius-pill);
+  --bs-chip-selected-bg: var(--xui-accent-subtle);
+  --bs-chip-selected-color: var(--xui-accent-text);
+  --bs-chip-selected-border-color: color-mix(in srgb, var(--xui-accent-text) 20%, var(--xui-bg-surface));
+  cursor: pointer;
+}
+
+.xui-chip:hover:not(:disabled):not(.active) {
+  background-color: var(--xui-bg-muted);
+  color: var(--xui-text);
+}
+
+/* Chip aktif: latar biru keunguan muda dan teks biru keunguan, seperti "Today" dan "All activity" di screenshot. */
+.xui-chip.active {
+  background-color: var(--xui-accent-subtle);
+  border-color: color-mix(in srgb, var(--xui-accent-text) 20%, var(--xui-bg-surface));
+  color: var(--xui-accent-text);
+}
+
+.xui-chip:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-chip:disabled {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-chip-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--xui-size-icon-md);
+  block-size: var(--xui-size-icon-md);
+  padding-inline: var(--xui-space-2);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-muted);
+  font-size: var(--xui-font-size-xs);
+  font-weight: var(--xui-font-weight-bold);
+  color: var(--xui-text-secondary);
+}
+
+/* Bilah filter: chip di kiri, keterangan rentang di kanan, di dalam kartu putih. */
+.xui-chip-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-4) var(--xui-space-5);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+}
+
+.xui-chip-bar-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text-secondary);
+}
+
+.xui-chip-message {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-danger-text);
+}

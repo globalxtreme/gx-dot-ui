@@ -1,0 +1,108 @@
+/* Choice Card. Pilihan tunggal berbentuk kartu, seperti di dialog "New board". */
+.xui-choice-group {
+  display: grid;
+  gap: var(--xui-space-4);
+  margin: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  border: var(--xui-border-width-none) solid transparent;
+  min-inline-size: 0;
+}
+
+.xui-choice-group-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.xui-choice-group-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media (max-width: 575.98px) {
+  .xui-choice-group-2,
+  .xui-choice-group-3 { grid-template-columns: minmax(0, 1fr); }
+}
+
+.xui-choice-group > legend {
+  grid-column: 1 / -1;
+  margin-bottom: var(--xui-space-0);
+  padding: var(--xui-space-0);
+  float: none;
+}
+
+.xui-choice-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-4) var(--xui-space-5);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-lg);
+  background-color: var(--xui-bg-surface);
+  cursor: pointer;
+  transition: border-color var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-choice-card > input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.xui-choice-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-lg);
+  line-height: 1;
+  color: var(--xui-text-secondary);
+}
+
+.xui-choice-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: var(--xui-space-1);
+  min-width: 0;
+}
+
+.xui-choice-card-title {
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-semibold);
+  line-height: var(--xui-line-height-tight);
+  color: var(--xui-text);
+}
+
+.xui-choice-card-text {
+  font-size: var(--xui-font-size-md);
+  color: var(--xui-text-muted);
+}
+
+.xui-choice-card:hover {
+  border-color: var(--xui-border-strong);
+}
+
+/* Terpilih: latar emas muda dan garis tepi emas, seperti pilihan "Space" di screenshot Board settings. */
+.xui-choice-card:has(input:checked) {
+  border-color: var(--xui-primary-border);
+  background-color: var(--xui-primary-subtle);
+}
+
+.xui-choice-card:has(input:checked) .xui-choice-card-icon {
+  color: var(--xui-primary-text);
+}
+
+.xui-choice-card:has(input:focus-visible) {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-choice-card:has(input:disabled) {
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-choice-group-invalid .xui-choice-card:not(:has(input:checked)) {
+  border-color: var(--xui-danger);
+}
+
+.xui-choice-message {
+  grid-column: 1 / -1;
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-danger-text);
+}

@@ -1,0 +1,78 @@
+/* Segmented Control. Beberapa pilihan dalam satu bilah, hanya satu yang aktif. */
+.xui-segmented {
+  display: inline-flex;
+  align-items: stretch;
+  gap: var(--xui-space-1);
+  padding: var(--xui-space-2);
+  border: var(--xui-border-width-thin) solid var(--xui-border);
+  border-radius: var(--xui-radius-pill);
+  background-color: var(--xui-bg-muted);
+}
+
+.xui-segmented-option {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--xui-space-3);
+  min-block-size: var(--xui-size-control-sm);
+  padding: var(--xui-space-2) var(--xui-space-5);
+  border-radius: var(--xui-radius-pill);
+  font-size: var(--xui-font-size-md);
+  font-weight: var(--xui-font-weight-semibold);
+  color: var(--xui-text-secondary);
+  cursor: pointer;
+  transition: background-color var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-segmented-sm .xui-segmented-option {
+  min-block-size: var(--xui-size-icon-lg);
+  padding-inline: var(--xui-space-4);
+  font-size: var(--xui-font-size-xs);
+}
+
+.xui-segmented-option > input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.xui-segmented-option:hover {
+  color: var(--xui-text);
+}
+
+.xui-segmented-option:has(input:checked) {
+  background-color: var(--xui-primary);
+  color: var(--xui-primary-contrast);
+  font-weight: var(--xui-font-weight-bold);
+  box-shadow: var(--xui-shadow-xs);
+}
+
+.xui-segmented-option:has(input:focus-visible) {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-space-1);
+}
+
+.xui-segmented-option:has(input:disabled) {
+  color: var(--xui-text-muted);
+  opacity: var(--xui-opacity-disabled);
+  cursor: not-allowed;
+}
+
+.xui-segmented-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--xui-space-2);
+}
+
+.xui-segmented-row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--xui-space-3);
+}
+
+.xui-segmented-message {
+  margin: var(--xui-space-0);
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-danger-text);
+}

@@ -1,0 +1,29 @@
+/* Radio. Titik terpilih memakai --bs-control-checked-bg yang dijembatani ke --xui-primary. */
+.xui-radio {
+  border: var(--xui-border-width-none);
+  padding: var(--xui-space-0);
+  margin: var(--xui-space-0);
+  min-width: var(--xui-space-0);
+}
+
+.xui-radio .radio {
+  --bs-radio-border-color: var(--xui-border-control);
+  cursor: pointer;
+}
+
+.xui-radio .radio:hover:not(:disabled):not(:checked) {
+  border-color: var(--xui-text-secondary);
+}
+
+.xui-radio .radio:disabled {
+  cursor: not-allowed;
+}
+
+.xui-radio .radio.is-invalid {
+  border-color: var(--xui-danger);
+}
+
+.xui-radio label {
+  cursor: pointer;
+  color: var(--xui-text);
+}

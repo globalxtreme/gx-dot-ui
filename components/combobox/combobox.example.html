@@ -1,0 +1,83 @@
+<div class="row g-4">
+  <div class="col-12 md:col-6">
+    <div class="form-field xui-field xui-combobox xui-combobox-inline">
+      <span class="form-label" id="comboboxContohZonaLabel">Zona waktu<span class="xui-field-required" aria-hidden="true"> *</span></span>
+      <div class="xui-combobox-control">
+        <button type="button" class="xui-select-trigger" aria-haspopup="listbox" aria-expanded="true" aria-controls="comboboxContohZonaList" aria-labelledby="comboboxContohZonaLabel comboboxContohZonaNilai" aria-required="true">
+          <span class="xui-select-value" id="comboboxContohZonaNilai">Asia/Makassar</span>
+          <span class="xui-select-meta">UTC+08:00 · WITA</span>
+          <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+        </button>
+        <div class="xui-combobox-panel">
+          <div class="xui-combobox-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="text" role="combobox" class="xui-combobox-input" placeholder="Cari kota, wilayah, atau selisih UTC" aria-label="Cari kota, wilayah, atau selisih UTC" autocomplete="off" aria-expanded="true" aria-controls="comboboxContohZonaList" aria-autocomplete="list" aria-activedescendant="comboboxContohZonaJakarta">
+          </div>
+          <ul class="xui-combobox-list" role="listbox" id="comboboxContohZonaList" aria-labelledby="comboboxContohZonaLabel">
+            <li class="xui-select-group-label" role="presentation">Disarankan</li>
+            <li class="xui-combobox-option" role="option" aria-selected="true"><span class="xui-combobox-option-body"><span>Asia/Makassar</span></span><span class="xui-select-meta">UTC+08:00 · WITA</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></li>
+            <li class="xui-combobox-option active" role="option" id="comboboxContohZonaJakarta" aria-selected="false"><span class="xui-combobox-option-body"><span>Asia/Jakarta</span></span><span class="xui-select-meta">UTC+07:00 · WIB</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></li>
+            <li class="xui-combobox-option" role="option" aria-selected="false"><span class="xui-combobox-option-body"><span>Asia/Jayapura</span></span><span class="xui-select-meta">UTC+09:00 · WIT</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></li>
+            <li class="xui-select-group-label" role="presentation">Afrika</li>
+            <li class="xui-combobox-option" role="option" aria-selected="false"><span class="xui-combobox-option-body"><span>Africa/Abidjan</span></span><span class="xui-select-meta">UTC+00:00</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></li>
+            <li class="xui-combobox-option" role="option" aria-selected="false" aria-disabled="true"><span class="xui-combobox-option-body"><span>Africa/Accra</span><span class="xui-combobox-option-text">Tidak tersedia untuk workspace ini</span></span><span class="xui-select-meta">UTC+00:00</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></li>
+          </ul>
+        </div>
+      </div>
+      <div class="form-text">Dipakai untuk jam tenggat dan laporan.</div>
+    </div>
+  </div>
+  <div class="col-12 md:col-6">
+    <div class="vstack gap-4">
+      <div class="form-field xui-field xui-combobox">
+        <span class="form-label" id="comboboxContohBoardLabel">Board</span>
+        <div class="xui-combobox-control">
+          <button type="button" class="xui-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="comboboxContohBoardList" aria-labelledby="comboboxContohBoardLabel comboboxContohBoardNilai">
+            <span class="xui-select-value xui-select-placeholder" id="comboboxContohBoardNilai">Pilih board</span>
+            <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="xui-combobox-panel" hidden><ul class="xui-combobox-list" role="listbox" id="comboboxContohBoardList" aria-labelledby="comboboxContohBoardLabel"></ul></div>
+        </div>
+      </div>
+      <div class="form-field xui-field xui-combobox">
+        <span class="form-label" id="comboboxContohCabangLabel">Kantor cabang<span class="xui-field-required" aria-hidden="true"> *</span></span>
+        <div class="xui-combobox-control">
+          <button type="button" class="xui-select-trigger is-invalid" aria-haspopup="listbox" aria-expanded="false" aria-controls="comboboxContohCabangList" aria-labelledby="comboboxContohCabangLabel comboboxContohCabangNilai" aria-invalid="true" aria-describedby="comboboxContohCabangError">
+            <span class="xui-select-value xui-select-placeholder" id="comboboxContohCabangNilai">Pilih kantor cabang</span>
+            <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="xui-combobox-panel" hidden><ul class="xui-combobox-list" role="listbox" id="comboboxContohCabangList" aria-labelledby="comboboxContohCabangLabel"></ul></div>
+        </div>
+        <div class="invalid-feedback d-block" id="comboboxContohCabangError">Pilih salah satu kantor cabang.</div>
+      </div>
+      <div class="form-field xui-field xui-combobox">
+        <span class="form-label" id="comboboxContohMatiLabel">Pelanggan</span>
+        <div class="xui-combobox-control">
+          <button type="button" class="xui-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="comboboxContohMatiList" aria-labelledby="comboboxContohMatiLabel comboboxContohMatiNilai" disabled>
+            <span class="xui-select-value" id="comboboxContohMatiNilai">Villa Senja Ubud</span>
+            <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="xui-combobox-panel" hidden><ul class="xui-combobox-list" role="listbox" id="comboboxContohMatiList" aria-labelledby="comboboxContohMatiLabel"></ul></div>
+        </div>
+      </div>
+      <div class="form-field xui-field xui-combobox xui-combobox-inline">
+        <span class="form-label" id="comboboxContohMuatLabel">Label</span>
+        <div class="xui-combobox-control">
+          <button type="button" class="xui-select-trigger" aria-haspopup="listbox" aria-expanded="true" aria-controls="comboboxContohMuatList" aria-labelledby="comboboxContohMuatLabel comboboxContohMuatNilai">
+            <span class="xui-select-value xui-select-placeholder" id="comboboxContohMuatNilai">Pilih label</span>
+            <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="xui-combobox-panel">
+            <div class="xui-combobox-search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="text" role="combobox" class="xui-combobox-input" value="bug" aria-label="Cari label" autocomplete="off" aria-expanded="true" aria-controls="comboboxContohMuatList" aria-autocomplete="list" aria-busy="true">
+            </div>
+            <ul class="xui-combobox-list" role="listbox" id="comboboxContohMuatList" aria-labelledby="comboboxContohMuatLabel">
+              <li class="xui-combobox-message" role="presentation"><span class="spinner-border spinner-sm" aria-hidden="true"></span><span role="status">Memuat pilihan</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
