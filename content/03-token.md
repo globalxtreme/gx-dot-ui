@@ -22,6 +22,6 @@ Kolom "Sumber" pada tabel berarti:
 
 - `PPT`: nilai dari dokumen merek.
 - `UI`: nilai diukur dari screenshot aplikasi.
-- `ASUMSI`: nilai tidak terlihat di referensi. Alasannya ada di kolom catatan.
+- `KETETAPAN`: nilai tidak terlihat di referensi dan ditetapkan sebagai standar DoT UI. Alasannya ada di kolom catatan.
 
 <!-- build:tokens -->

@@ -123,6 +123,7 @@ Isi `CalendarEvent`: `id: string`, `date: string`, `title: string`, `tone?: 'pri
 
 ## Aksesibilitas
 
+- Keyboard: Tab masuk ke tombol bulan sebelumnya, bulan berikutnya, lalu tanggal. Enter atau Spasi memilih tanggal.
 - Kalender adalah tabel sungguhan. Pembaca layar menyebut nama hari untuk setiap sel.
 - Nama hari disingkat dengan `abbr`, dan nama lengkapnya ada di atribut `title`.
 - Setiap angka tanggal punya `aria-label` lengkap, misalnya "13 Desember 2026, 4 acara".

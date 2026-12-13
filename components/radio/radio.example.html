@@ -1,25 +1,62 @@
-<fieldset class="form-group xui-field xui-radio">
-  <legend class="form-label">Status akun</legend>
-  <div class="vstack gap-3">
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohAktif" name="radioContohStatus" value="aktif" checked>
-      <div class="form-field-content">
-        <label for="radioContohAktif">Aktif</label>
-        <small class="form-text">Bisa masuk ke aplikasi.</small>
+<div class="vstack gap-5">
+  <fieldset class="form-group xui-field xui-radio">
+    <legend class="form-label">Status akun</legend>
+    <div class="vstack gap-3">
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohAktif" name="radioContohStatus" value="aktif" checked>
+        <div class="form-field-content">
+          <label for="radioContohAktif">Aktif</label>
+          <small class="form-text">Bisa masuk ke aplikasi.</small>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohNonaktif" name="radioContohStatus" value="nonaktif">
+        <div class="form-field-content">
+          <label for="radioContohNonaktif">Nonaktif</label>
+          <small class="form-text">Diblokir sampai diaktifkan lagi.</small>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohArsip" name="radioContohStatus" value="arsip" disabled>
+        <div class="form-field-content">
+          <label for="radioContohArsip">Diarsipkan</label>
+        </div>
       </div>
     </div>
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohNonaktif" name="radioContohStatus" value="nonaktif">
-      <div class="form-field-content">
-        <label for="radioContohNonaktif">Nonaktif</label>
-        <small class="form-text">Diblokir sampai diaktifkan lagi.</small>
+  </fieldset>
+  <fieldset class="form-group xui-field xui-radio" aria-busy="true">
+    <legend class="form-label">Bahasa laporan<span class="spinner-border spinner-sm ms-2" role="status" aria-label="Menyimpan"></span></legend>
+    <div class="vstack gap-3">
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohId" name="radioContohBahasa" value="id" checked disabled>
+        <div class="form-field-content">
+          <label for="radioContohId">Bahasa Indonesia</label>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohEn" name="radioContohBahasa" value="en" disabled>
+        <div class="form-field-content">
+          <label for="radioContohEn">English</label>
+        </div>
       </div>
     </div>
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohArsip" name="radioContohStatus" value="arsip" disabled>
-      <div class="form-field-content">
-        <label for="radioContohArsip">Diarsipkan</label>
+  </fieldset>
+  <fieldset class="form-group xui-field xui-radio" aria-describedby="radioContohPrioritasError">
+    <legend class="form-label">Prioritas tiket</legend>
+    <div class="hstack gap-5 flex-wrap">
+      <div class="form-field">
+        <input type="radio" class="radio is-invalid" id="radioContohRendah" name="radioContohPrioritas" value="rendah" aria-invalid="true">
+        <div class="form-field-content">
+          <label for="radioContohRendah">Rendah</label>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio is-invalid" id="radioContohTinggi" name="radioContohPrioritas" value="tinggi" aria-invalid="true">
+        <div class="form-field-content">
+          <label for="radioContohTinggi">Tinggi</label>
+        </div>
       </div>
     </div>
-  </div>
-</fieldset>
+    <div id="radioContohPrioritasError" class="invalid-feedback d-block">Pilih salah satu prioritas.</div>
+  </fieldset>
+</div>

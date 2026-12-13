@@ -1,0 +1,39 @@
+/* Breadcrumb. Jejak lokasi halaman di atas isi. Memakai class breadcrumb Bootstrap 6. */
+.xui-breadcrumb .breadcrumb {
+  --bs-breadcrumb-font-size: var(--xui-font-size-sm);
+  --bs-breadcrumb-divider-color: var(--xui-text-muted);
+  --bs-breadcrumb-link-padding-x: var(--xui-space-3);
+  --bs-breadcrumb-link-padding-y: var(--xui-space-1);
+  --bs-breadcrumb-link-color: var(--xui-text-secondary);
+  --bs-breadcrumb-link-hover-color: var(--xui-text);
+  --bs-breadcrumb-link-hover-bg: var(--xui-bg-muted);
+  --bs-breadcrumb-link-active-color: var(--xui-text);
+  --bs-breadcrumb-link-border-radius: var(--xui-radius-pill);
+  margin-inline-start: calc(var(--xui-space-3) * -1);
+}
+
+.xui-breadcrumb .breadcrumb-link {
+  gap: var(--xui-space-2);
+  min-height: var(--xui-size-control-sm);
+}
+
+.xui-breadcrumb .breadcrumb-link:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-border-width-none);
+}
+
+.xui-breadcrumb .breadcrumb-link.active {
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-breadcrumb .breadcrumb-link.disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+.xui-breadcrumb-placeholder {
+  display: block;
+  inline-size: calc(var(--xui-size-menu) * 0.75);
+  block-size: var(--xui-size-control-sm);
+  border-radius: var(--xui-radius-pill);
+}

@@ -105,6 +105,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Logo biasa tidak menerima fokus. Logo yang menjadi tautan ke beranda dicapai dengan Tab dan dibuka dengan Enter.
 - Logo punya `role="img"` dan `aria-label`, sehingga pembaca layar menyebut "GlobalXtreme".
 - Jika nama aplikasi sudah tertulis di sebelah logo, pakai `decorative` supaya nama tidak disebut dua kali.
 - Logo yang berupa tautan punya cincin fokus.

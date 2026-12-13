@@ -145,6 +145,7 @@ export function ContohPanel() {
 
 ## Aksesibilitas
 
+- Keyboard: Alert tidak menerima fokus. Tombol tutup dan tombol aksi di dalamnya dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian info dan success memakai `role="status"`. Pembaca layar membacakannya saat ada jeda.
 - Varian warning dan danger memakai `role="alert"`. Pembaca layar membacakannya segera.
 - Ikon diberi `aria-hidden="true"` karena maknanya sudah ada di teks.

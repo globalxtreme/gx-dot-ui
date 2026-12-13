@@ -102,6 +102,7 @@ Semua atribut `<input>` lain, misalnya `type`, `value`, `onChange`, `placeholder
 
 ## Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak, lalu ketik. Shift+Tab kembali ke kontrol sebelumnya.
 - Label terhubung ke kontrol lewat `for` dan `id`. Di React, `id` dibuat otomatis.
 - Teks bantuan dan pesan error terhubung lewat `aria-describedby`.
 - State error memakai `aria-invalid="true"`. Jangan hanya mengandalkan warna merah, selalu tulis pesannya.

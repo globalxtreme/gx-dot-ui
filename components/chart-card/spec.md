@@ -110,6 +110,7 @@ Isi `ChartItem`: `id: string`, `label: string`, `value: number`, `valueText?: st
 
 ## Aksesibilitas
 
+- Keyboard: Grafik tidak menerima fokus. Angka penting juga ditulis sebagai teks supaya terbaca tanpa melihat grafik. Kontrol di kepala kartu dicapai dengan Tab.
 - Grafik adalah daftar (`ul`). Pembaca layar menyebut label lalu angkanya, misalnya "Selesai, 24".
 - Batang diberi `aria-hidden="true"` karena angkanya sudah tertulis.
 - Warna bukan satu-satunya pembeda. Setiap batang punya label teks.

@@ -39,3 +39,5 @@ export * from '../components/timeline/Timeline';
 export * from '../components/logo/Logo';
 export * from '../components/profile-menu/ProfileMenu';
 export * from '../components/board-table/BoardTable';
+export * from '../components/breadcrumb/Breadcrumb';
+export * from '../components/admin-layout/AdminLayout';

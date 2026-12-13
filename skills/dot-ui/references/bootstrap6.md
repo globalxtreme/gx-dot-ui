@@ -1,7 +1,7 @@
 <!-- HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build -->
 # Referensi Bootstrap 6 untuk DoT UI
 
-DoT UI 0.7.0. Bootstrap 6.0.0-alpha.2.
+DoT UI 0.9.0. Bootstrap 6.0.0-alpha.2.
 
 ## Versi yang dipakai
 

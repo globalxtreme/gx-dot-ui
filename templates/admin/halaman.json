@@ -1,0 +1,17 @@
+{
+  "keterangan": "Halaman di src/pages dibangkitkan oleh npm run docs:build dari blok kode React pertama di content/pages/<nama>.md. Ubah file content-nya, bukan file di src/pages.",
+  "halaman": {
+    "activity-log": "LogAktivitas",
+    "analytics": "Analitik",
+    "board": "Board",
+    "form": "FormPengguna",
+    "guide": "Panduan",
+    "list": "Pengguna",
+    "login": "Login",
+    "notifications": "Notifikasi",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "tickets": "Tiket",
+    "whats-new": "YangBaru"
+  }
+}

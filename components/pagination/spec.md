@@ -96,6 +96,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Tab berpindah antar tombol halaman. Enter atau Spasi membuka halaman. Tombol sebelumnya dan berikutnya dilewati saat nonaktif.
 - Tombol dibungkus `<nav>` dengan `aria-label` yang menyebut daftar mana yang dipindahkan.
 - Halaman saat ini memakai `aria-current="page"`.
 - Tombol langkah punya teks yang terlihat, "Sebelumnya" dan "Berikutnya", jadi tidak perlu `aria-label`.

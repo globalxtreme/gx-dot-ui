@@ -111,6 +111,7 @@ Batang yang melewati batas rentang dipotong di tepi.
 
 ## Aksesibilitas
 
+- Keyboard: Butir timeline tidak menerima fokus. Tautan di dalam butir dicapai dengan Tab dan dibuka dengan Enter.
 - Setiap baris menulis rentang tanggal sebagai teks, misalnya "7 Des sampai 13 Des". Batang hanya gambar dan diberi `aria-hidden="true"`.
 - Baris kepala juga diberi `aria-hidden="true"`, karena tanggal sudah disebut di setiap baris.
 - Arti garis merah ditulis di bawah timeline.

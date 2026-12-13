@@ -11,7 +11,8 @@ npm install
 Ingat dua hal:
 
 - Yang diubah hanya sumber: `tokens/tokens.json`, `components/registry.json`, isi `components/<nama>/`, dan `content/`.
-- File di `docs/`, `skills/dot-ui/references/`, `dist/`, dan `src/index.ts` dibuat otomatis oleh `npm run docs:build`.
+- File di `docs/`, `skills/dot-ui/references/`, `dist/`, `src/index.ts`, dan `templates/admin/src/pages/` dibuat otomatis oleh `npm run docs:build`.
+- Template Admin ada di `templates/admin/`. Halaman contohnya diambil dari `content/pages/` (daftarnya di `templates/admin/halaman.json`). File lain di template, misalnya `src/App.tsx` dan `src/menu.tsx`, ditulis tangan.
 
 ## Alur 1: Menambah komponen baru
 
@@ -96,10 +97,10 @@ npm version major --no-git-tag-version
 3. Untuk menambah token, tambahkan satu entri baru di kelompok yang sesuai. Bentuknya:
 
 ```json
-"success-strong": { "value": "{color.green-700}", "dark": "{color.green-300}", "source": "ASUMSI", "note": "Dipakai untuk teks sukses yang ditebalkan. Tidak terlihat di referensi." }
+"success-strong": { "value": "{color.green-700}", "dark": "{color.green-300}", "source": "KETETAPAN", "note": "Dipakai untuk teks sukses yang ditebalkan. Tidak terlihat di referensi." }
 ```
 
-   Isi `source` dengan `PPT`, `UI`, atau `ASUMSI`. Jika `ASUMSI`, tulis alasannya di `note`.
+   Isi `source` dengan `PPT`, `UI`, atau `KETETAPAN`. Jika `KETETAPAN`, tulis alasannya di `note`.
 
 4. Jika token adalah pasangan teks dan latar, tambahkan pasangannya ke daftar `contrast` di file yang sama. Dengan begitu rasio kontrasnya ikut diperiksa.
 5. Jika token harus sampai ke Bootstrap, tambahkan pemetaannya ke daftar `bootstrap` di file yang sama.
@@ -200,6 +201,7 @@ Nilai `tokensFile` adalah lokasi file token, dihitung dari akar repo DoT UI. Sem
 ## Merilis versi baru
 
 1. Pastikan nomor `version` di `package.json` sudah dinaikkan dan `CHANGELOG.md` sudah diisi.
+   Judul setiap versi di `CHANGELOG.md` harus berbentuk `## X.Y.Z - YYYY-MM-DD`, dan versi teratas harus sama dengan `package.json`. Bagian "Yang Baru" di dokumen dibangkitkan dari file ini, jadi `docs:build` berhenti jika aturan ini dilanggar.
 2. Jalankan `npm run build`. Perintah ini menjalankan `ds:check`, `docs:build`, build Vite, dan pembuatan tipe TypeScript.
 3. Rilis dengan `npm publish`. Cara menyiapkan registry ada di dokumen, bagian "Panduan Implementasi", Panduan B.
 

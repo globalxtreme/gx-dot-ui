@@ -99,6 +99,7 @@ export function Contoh() {
 - Keyboard: Tab masuk ke kelompok, panah atas, bawah, kiri, kanan untuk berpindah pilihan.
 - Kelompok memakai `<fieldset>` dan `<legend>` supaya pembaca layar menyebut judul kelompok.
 - Semua radio dalam satu kelompok wajib punya `name` yang sama.
+- Radio yang salah diberi `aria-invalid="true"`. Pesan error dihubungkan ke `fieldset` lewat `aria-describedby`.
 
 ## Contoh benar dan salah
 

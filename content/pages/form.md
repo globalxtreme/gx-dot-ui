@@ -23,7 +23,7 @@ Kode HTML:
 <main class="xui-page xui-page-narrow">
   <header class="xui-page-hero">
     <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Management</p>
+      <p class="xui-eyebrow mb-0">Manajemen</p>
       <h1 class="xui-page-hero-title">Ubah pengguna</h1>
       <p class="xui-page-hero-text">Perubahan berlaku setelah Anda menekan "Simpan perubahan".</p>
     </div>
@@ -239,7 +239,7 @@ export function HalamanForm({ awal, onSimpan, onHapus, onBatal }: HalamanFormPro
 
   return (
     <main className="xui-page xui-page-narrow">
-      <PageHero eyebrow="Management" title="Ubah pengguna" description={'Perubahan berlaku setelah Anda menekan "Simpan perubahan".'} />
+      <PageHero eyebrow="Manajemen" title="Ubah pengguna" description={'Perubahan berlaku setelah Anda menekan "Simpan perubahan".'} />
       {galatForm ? <Alert tone="danger">{galatForm}</Alert> : null}
 
       <form className="vstack gap-5" noValidate onSubmit={kirim}>

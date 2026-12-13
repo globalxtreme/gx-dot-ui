@@ -42,6 +42,7 @@ export function Radio({ label, name, options, value, onChange, hint, error, disa
               <input
                 type="radio"
                 className={cx('radio', error ? 'is-invalid' : false)}
+                aria-invalid={error ? true : undefined}
                 id={optionId}
                 name={name}
                 value={option.value}

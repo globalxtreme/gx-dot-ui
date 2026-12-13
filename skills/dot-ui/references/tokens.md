@@ -1,7 +1,7 @@
 <!-- HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build -->
 # Referensi token DoT UI
 
-DoT UI 0.7.0. Bootstrap 6.0.0-alpha.2.
+DoT UI 0.9.0. Bootstrap 6.0.0-alpha.2.
 
 ### Warna primitive
 
@@ -13,8 +13,8 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-black` | `#000000` | PPT |  |
 | `--xui-color-yellow-500` | `#F9C900` | PPT | Kuning brand utama. |
 | `--xui-color-yellow-300` | `#FBD94D` | PPT | Tint resmi dari slide Tints & Shades. |
-| `--xui-color-yellow-600` | `#E0B500` | ASUMSI | Hover tombol utama. PPT tidak memberi shade gelap, jadi dibuat 10% lebih gelap dari yellow-500. |
-| `--xui-color-yellow-700` | `#C7A100` | ASUMSI | Active tombol utama. 20% lebih gelap dari yellow-500. |
+| `--xui-color-yellow-600` | `#E0B500` | KETETAPAN | Hover tombol utama. PPT tidak memberi shade gelap, jadi dibuat 10% lebih gelap dari yellow-500. |
+| `--xui-color-yellow-700` | `#C7A100` | KETETAPAN | Active tombol utama. 20% lebih gelap dari yellow-500. |
 | `--xui-color-yellow-200` | `#F8E7B5` | UI | Garis tepi banner judul. |
 | `--xui-color-yellow-100` | `#FFF8E7` | UI | Latar banner judul. |
 | `--xui-color-yellow-050` | `#FFFBEB` | UI | Latar kartu statistik kuning. |
@@ -30,44 +30,44 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-slate-200` | `#E2E8F0` | UI | Garis tepi kartu. |
 | `--xui-color-slate-300` | `#DBE2EA` | UI | Garis tepi input. |
 | `--xui-color-slate-400` | `#94A4B8` | UI |  |
-| `--xui-color-slate-450` | `#7E8EA2` | ASUMSI | Garis tepi kontrol form. Garis input di screenshot (slate-300) hanya 1.3:1, di bawah syarat 3:1 WCAG 1.4.11. |
+| `--xui-color-slate-450` | `#7E8EA2` | KETETAPAN | Garis tepi kontrol form. Garis input di screenshot (slate-300) hanya 1.3:1, di bawah syarat 3:1 WCAG 1.4.11. |
 | `--xui-color-slate-500` | `#64758B` | UI |  |
-| `--xui-color-slate-550` | `#5A6B82` | ASUMSI | Teks keterangan. slate-500 dari screenshot hanya 4.43:1 di atas latar halaman, jadi digelapkan sedikit agar lolos AA. |
+| `--xui-color-slate-550` | `#5A6B82` | KETETAPAN | Teks keterangan. slate-500 dari screenshot hanya 4.43:1 di atas latar halaman, jadi digelapkan sedikit agar lolos AA. |
 | `--xui-color-slate-600` | `#475569` | UI |  |
 | `--xui-color-slate-700` | `#334155` | UI |  |
 | `--xui-color-slate-900` | `#101827` | UI | Teks utama. |
 | `--xui-color-navy-700` | `#13192C` | UI | Panel gelap halaman login. |
-| `--xui-color-navy-750` | `#1B2238` | ASUMSI | Latar lembut mode gelap. Satu tingkat lebih terang dari navy-700. |
-| `--xui-color-navy-600` | `#2A3350` | ASUMSI | Garis tepi mode gelap. Tidak ada screenshot mode gelap penuh. |
+| `--xui-color-navy-750` | `#1B2238` | KETETAPAN | Latar lembut mode gelap. Satu tingkat lebih terang dari navy-700. |
+| `--xui-color-navy-600` | `#2A3350` | KETETAPAN | Garis tepi mode gelap. Tidak ada screenshot mode gelap penuh. |
 | `--xui-color-navy-800` | `#0E1324` | UI |  |
 | `--xui-color-navy-900` | `#0B1020` | UI |  |
 | `--xui-color-blue-050` | `#EFF6FF` | UI |  |
 | `--xui-color-blue-100` | `#E7F0FE` | UI | Latar input terisi otomatis. |
 | `--xui-color-blue-200` | `#BFDBFE` | UI |  |
-| `--xui-color-blue-300` | `#93B4F5` | ASUMSI | Teks info di mode gelap. Diturunkan dari blue-600. |
+| `--xui-color-blue-300` | `#93B4F5` | KETETAPAN | Teks info di mode gelap. Diturunkan dari blue-600. |
 | `--xui-color-blue-600` | `#2463EB` | UI |  |
 | `--xui-color-blue-700` | `#1C4ED8` | UI |  |
-| `--xui-color-blue-950` | `#14213F` | ASUMSI | Tint info mode gelap. |
+| `--xui-color-blue-950` | `#14213F` | KETETAPAN | Tint info mode gelap. |
 | `--xui-color-red-050` | `#FEF2F2` | UI |  |
 | `--xui-color-red-200` | `#FECACA` | UI |  |
-| `--xui-color-red-300` | `#F5A3A3` | ASUMSI | Teks bahaya di mode gelap. |
+| `--xui-color-red-300` | `#F5A3A3` | KETETAPAN | Teks bahaya di mode gelap. |
 | `--xui-color-red-600` | `#DC2625` | UI |  |
 | `--xui-color-red-700` | `#B91C1B` | UI |  |
-| `--xui-color-red-950` | `#3A1618` | ASUMSI | Tint bahaya mode gelap. |
+| `--xui-color-red-950` | `#3A1618` | KETETAPAN | Tint bahaya mode gelap. |
 | `--xui-color-green-050` | `#EFFDF4` | UI |  |
 | `--xui-color-green-200` | `#BBF7D0` | UI |  |
-| `--xui-color-green-300` | `#86E0A6` | ASUMSI | Teks sukses di mode gelap. |
+| `--xui-color-green-300` | `#86E0A6` | KETETAPAN | Teks sukses di mode gelap. |
 | `--xui-color-green-600` | `#16A34A` | UI |  |
-| `--xui-color-green-700` | `#15803D` | ASUMSI | Teks sukses. green-600 di atas tint hijau hanya 3:1, jadi dibuat lebih gelap agar lolos AA. |
-| `--xui-color-green-950` | `#11301F` | ASUMSI | Tint sukses mode gelap. |
+| `--xui-color-green-700` | `#15803D` | KETETAPAN | Teks sukses. green-600 di atas tint hijau hanya 3:1, jadi dibuat lebih gelap agar lolos AA. |
+| `--xui-color-green-950` | `#11301F` | KETETAPAN | Tint sukses mode gelap. |
 | `--xui-color-orange-050` | `#FFF7ED` | UI |  |
 | `--xui-color-orange-200` | `#FED7AA` | UI |  |
 | `--xui-color-orange-500` | `#F97315` | UI |  |
 | `--xui-color-orange-700` | `#C2410B` | UI |  |
-| `--xui-color-yellow-950` | `#352B05` | ASUMSI | Tint kuning mode gelap. |
+| `--xui-color-yellow-950` | `#352B05` | KETETAPAN | Tint kuning mode gelap. |
 | `--xui-color-gold-500` | `#EDC75B` | UI | Warna tombol utama di semua screenshot (Sign in, Save, New user, Search). |
-| `--xui-color-gold-600` | `#E3B947` | ASUMSI | Hover tombol utama. Tidak ada screenshot state hover, jadi dibuat sedikit lebih gelap dari gold-500. |
-| `--xui-color-gold-700` | `#D4A937` | ASUMSI | Active tombol utama. Tidak ada screenshot state ditekan. |
+| `--xui-color-gold-600` | `#E3B947` | KETETAPAN | Hover tombol utama. Tidak ada screenshot state hover, jadi dibuat sedikit lebih gelap dari gold-500. |
+| `--xui-color-gold-700` | `#D4A937` | KETETAPAN | Active tombol utama. Tidak ada screenshot state ditekan. |
 | `--xui-color-gold-400` | `#D0AC46` | UI | Garis tepi kartu pilihan yang terpilih. |
 | `--xui-color-gold-200` | `#FAEDC0` | UI | Latar pilihan terpilih di daftar Select. |
 | `--xui-color-gold-150` | `#F2E6AD` | UI | Latar avatar inisial. |
@@ -79,7 +79,7 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-slate-250` | `#E8EAF0` | UI | Garis tepi kartu, input, dan baris tabel di GX CS Connect. |
 | `--xui-color-rose-800` | `#92243B` | UI | Judul panel tindak lanjut. |
 | `--xui-color-gold-250` | `#F5ECD3` | UI | Garis tepi banner kepala halaman. |
-| `--xui-color-navy-650` | `#3A3418` | ASUMSI | Garis tepi banner di mode gelap. Tidak ada screenshot mode gelap. |
+| `--xui-color-navy-650` | `#3A3418` | KETETAPAN | Garis tepi banner di mode gelap. Tidak ada screenshot mode gelap. |
 
 ### Warna semantic
 
@@ -90,19 +90,19 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-bg-page` | `var(--xui-color-slate-050)` = `#F6F8FC` | `var(--xui-color-navy-900)` = `#0B1020` | UI | Latar halaman. |
 | `--xui-bg-surface` | `var(--xui-color-white)` = `#FFFFFF` | `var(--xui-color-navy-700)` = `#13192C` | UI | Latar kartu, dialog, menu. Nilai dark dari panel login. |
 | `--xui-bg-subtle` | `var(--xui-color-slate-025)` = `#F8FAFC` | `var(--xui-color-navy-800)` = `#0E1324` | UI | Latar kepala tabel. |
-| `--xui-bg-muted` | `var(--xui-color-slate-100)` = `#F1F5F9` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Latar chip netral, input nonaktif, hover baris. Nilai dark ASUMSI. |
+| `--xui-bg-muted` | `var(--xui-color-slate-100)` = `#F1F5F9` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Latar chip netral, input nonaktif, hover baris. Nilai dark ditetapkan DoT UI. |
 | `--xui-bg-inverse` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-100)` = `#F1F5F9` | UI | Latar tooltip dan segmen aktif gelap. |
 | `--xui-text` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-100)` = `#F1F5F9` | UI | Teks utama. |
 | `--xui-text-secondary` | `var(--xui-color-slate-600)` = `#475569` | `var(--xui-color-slate-200)` = `#E2E8F0` | UI | Teks pendukung. |
-| `--xui-text-muted` | `var(--xui-color-slate-550)` = `#5A6B82` | `var(--xui-color-slate-400)` = `#94A4B8` | ASUMSI | Teks keterangan dan placeholder. Lihat catatan slate-550. |
+| `--xui-text-muted` | `var(--xui-color-slate-550)` = `#5A6B82` | `var(--xui-color-slate-400)` = `#94A4B8` | KETETAPAN | Teks keterangan dan placeholder. Lihat catatan slate-550. |
 | `--xui-text-inverse` | `var(--xui-color-white)` = `#FFFFFF` | `var(--xui-color-slate-900)` = `#101827` | UI | Teks di atas bg-inverse. |
-| `--xui-border` | `var(--xui-color-slate-250)` = `#E8EAF0` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi umum. Nilai dark ASUMSI. |
+| `--xui-border` | `var(--xui-color-slate-250)` = `#E8EAF0` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi umum. Nilai dark ditetapkan DoT UI. |
 | `--xui-border-subtle` | `var(--xui-color-slate-150)` = `#EEF2F6` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Garis pemisah baris. |
 | `--xui-border-strong` | `var(--xui-color-slate-300)` = `#DBE2EA` | `var(--xui-color-slate-500)` = `#64758B` | UI | Garis tepi input. |
 | `--xui-border-control` | `var(--xui-color-slate-300)` = `#DBE2EA` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi kontrol form. Mengikuti screenshot. Kontrasnya di bawah 3:1, lihat Temuan Inkonsistensi. |
 | `--xui-primary` | `var(--xui-color-gold-500)` = `#EDC75B` | `var(--xui-color-gold-500)` = `#EDC75B` | UI | Warna tombol utama. Diukur dari screenshot. Kuning brand PPT tetap ada di color.yellow-500. |
-| `--xui-primary-hover` | `var(--xui-color-gold-600)` = `#E3B947` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | PPT tidak mendefinisikan state hover. |
-| `--xui-primary-active` | `var(--xui-color-gold-700)` = `#D4A937` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | PPT tidak mendefinisikan state active. |
+| `--xui-primary-hover` | `var(--xui-color-gold-600)` = `#E3B947` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | PPT tidak mendefinisikan state hover. |
+| `--xui-primary-active` | `var(--xui-color-gold-700)` = `#D4A937` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | PPT tidak mendefinisikan state active. |
 | `--xui-primary-contrast` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-900)` = `#101827` | UI | Teks di atas tombol utama. |
 | `--xui-primary-subtle` | `var(--xui-color-gold-100)` = `#FDF6DC` | `var(--xui-color-yellow-950)` = `#352B05` | UI | Latar banner dan item terpilih. |
 | `--xui-primary-muted` | `var(--xui-color-gold-200)` = `#FAEDC0` | `var(--xui-color-yellow-950)` = `#352B05` | UI | Latar pilihan terpilih di daftar Select dan Combobox. |
@@ -113,7 +113,7 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-success` | `var(--xui-color-green-600)` = `#16A34A` | `var(--xui-color-green-600)` = `#16A34A` | UI |  |
 | `--xui-success-subtle` | `var(--xui-color-green-050)` = `#EFFDF4` | `var(--xui-color-green-950)` = `#11301F` | UI |  |
 | `--xui-success-border` | `var(--xui-color-green-200)` = `#BBF7D0` | `var(--xui-color-green-700)` = `#15803D` | UI |  |
-| `--xui-success-text` | `var(--xui-color-green-700)` = `#15803D` | `var(--xui-color-green-300)` = `#86E0A6` | ASUMSI | Lihat catatan green-700. |
+| `--xui-success-text` | `var(--xui-color-green-700)` = `#15803D` | `var(--xui-color-green-300)` = `#86E0A6` | KETETAPAN | Lihat catatan green-700. |
 | `--xui-danger` | `var(--xui-color-red-600)` = `#DC2625` | `var(--xui-color-red-600)` = `#DC2625` | UI |  |
 | `--xui-danger-hover` | `var(--xui-color-red-700)` = `#B91C1B` | `var(--xui-color-red-700)` = `#B91C1B` | UI |  |
 | `--xui-danger-subtle` | `var(--xui-color-red-050)` = `#FEF2F2` | `var(--xui-color-red-950)` = `#3A1618` | UI |  |
@@ -129,7 +129,7 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-info-text` | `var(--xui-color-blue-700)` = `#1C4ED8` | `var(--xui-color-blue-300)` = `#93B4F5` | UI |  |
 | `--xui-accent-subtle` | `var(--xui-color-indigo-050)` = `#EFF2FE` | `var(--xui-color-blue-950)` = `#14213F` | UI | Latar chip filter dan tab pil yang aktif. |
 | `--xui-accent-text` | `var(--xui-color-indigo-600)` = `#4138C2` | `var(--xui-color-blue-300)` = `#93B4F5` | UI | Teks chip filter yang aktif. |
-| `--xui-focus-ring` | `var(--xui-color-amber-700)` = `#8A5A00` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | Cincin fokus harus kontras 3:1 dengan latar. Kuning brand di atas putih tidak cukup, jadi dipakai amber gelap. |
+| `--xui-focus-ring` | `var(--xui-color-amber-700)` = `#8A5A00` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | Cincin fokus harus kontras 3:1 dengan latar. Kuning brand di atas putih tidak cukup, jadi dipakai amber gelap. |
 | `--xui-backdrop` | `var(--xui-color-navy-900)` = `#0B1020` | `var(--xui-color-black)` = `#000000` | UI | Lapisan gelap di belakang dialog. Dipakai dengan opacity. |
 
 ### Gradien brand
@@ -138,7 +138,7 @@ Tiga gradien resmi dari PPT. Hanya untuk ilustrasi dan banner pemasaran, bukan u
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-gradient-brand-1` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-1))` | PPT | Arah 135deg ASUMSI. PPT hanya menulis dua warna ujung. |
+| `--xui-gradient-brand-1` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-1))` | PPT | Arah 135deg ditetapkan DoT UI. PPT hanya menulis dua warna ujung. |
 | `--xui-gradient-brand-2` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-2))` | PPT |  |
 | `--xui-gradient-brand-3` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-3))` | PPT |  |
 | `--xui-gradient-hero` | `linear-gradient(100deg, var(--xui-bg-surface), var(--xui-primary-subtle))` | UI | Banner judul halaman: putih ke kuning muda. |
@@ -149,9 +149,9 @@ Font PPT ada di urutan pertama. Keduanya berlisensi komersial, jadi browser mema
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-font-display` | `'Neue Haas Grotesk Display', 'Manrope', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope ASUMSI: tampak dipakai di screenshot Project Connect. |
-| `--xui-font-body` | `'Nimbus Sans', 'Manrope', 'Inter', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope dan Inter ASUMSI dari screenshot. |
-| `--xui-font-mono` | `ui-monospace, 'SF Mono', Menlo, Consolas, monospace` | ASUMSI | Kode tiket di screenshot memakai font monospace. Namanya tidak terbaca. |
+| `--xui-font-display` | `'Neue Haas Grotesk Display', 'Manrope', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope ditetapkan DoT UI: tampak dipakai di screenshot Project Connect. |
+| `--xui-font-body` | `'Nimbus Sans', 'Manrope', 'Inter', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope dan Inter ditetapkan dari screenshot. |
+| `--xui-font-mono` | `ui-monospace, 'SF Mono', Menlo, Consolas, monospace` | KETETAPAN | Kode tiket di screenshot memakai font monospace. Namanya tidak terbaca. |
 
 ### Tipografi: skala ukuran
 
@@ -186,9 +186,9 @@ Jarak antar baris teks.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-line-height-tight` | `1.2` | ASUMSI | Untuk judul. Tidak bisa diukur pasti dari screenshot. |
-| `--xui-line-height-snug` | `1.4` | ASUMSI | Untuk teks kecil. |
-| `--xui-line-height-normal` | `1.5` | ASUMSI | Untuk teks isi. Sama dengan bawaan Bootstrap 6. |
+| `--xui-line-height-tight` | `1.2` | KETETAPAN | Untuk judul. Tidak bisa diukur pasti dari screenshot. |
+| `--xui-line-height-snug` | `1.4` | KETETAPAN | Untuk teks kecil. |
+| `--xui-line-height-normal` | `1.5` | KETETAPAN | Untuk teks isi. Sama dengan bawaan Bootstrap 6. |
 
 ### Tipografi: letter-spacing
 
@@ -197,7 +197,7 @@ Jarak antar huruf.
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
 | `--xui-letter-spacing-normal` | `0` | UI |  |
-| `--xui-letter-spacing-wide` | `0.08em` | ASUMSI | Label kecil huruf besar di screenshot tampak renggang. Nilai persisnya tidak terukur. |
+| `--xui-letter-spacing-wide` | `0.08em` | KETETAPAN | Label kecil huruf besar di screenshot tampak renggang. Nilai persisnya tidak terukur. |
 
 ### Spacing
 
@@ -214,9 +214,9 @@ Jarak antar elemen. Kelipatan 4px.
 | `--xui-space-6` | `1.25rem` | UI | 20px |
 | `--xui-space-7` | `1.5rem` | UI | 24px. Padding halaman dan kartu. |
 | `--xui-space-8` | `2rem` | UI | 32px |
-| `--xui-space-9` | `2.5rem` | ASUMSI | 40px. Melengkapi skala. |
-| `--xui-space-10` | `3rem` | ASUMSI | 48px. Melengkapi skala. |
-| `--xui-space-11` | `4rem` | ASUMSI | 64px. Melengkapi skala. |
+| `--xui-space-9` | `2.5rem` | KETETAPAN | 40px. Melengkapi skala. |
+| `--xui-space-10` | `3rem` | KETETAPAN | 48px. Melengkapi skala. |
+| `--xui-space-11` | `4rem` | KETETAPAN | 64px. Melengkapi skala. |
 
 ### Ukuran kontrol dan layout
 
@@ -279,7 +279,7 @@ Tebal garis tepi.
 | `--xui-border-width-none` | `0` | UI |  |
 | `--xui-border-width-thin` | `1px` | UI | Semua garis tepi di screenshot 1px. |
 | `--xui-border-width-thick` | `2px` | UI | Garis aksen kiri grup dan kartu kanban. |
-| `--xui-border-width-focus` | `3px` | ASUMSI | Tebal cincin fokus. Sama dengan bawaan Bootstrap 6. |
+| `--xui-border-width-focus` | `3px` | KETETAPAN | Tebal cincin fokus. Sama dengan bawaan Bootstrap 6. |
 
 ### Z-index
 
@@ -287,15 +287,15 @@ Urutan tumpukan. Nilainya sama dengan Bootstrap 6 supaya tidak bentrok.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-z-base` | `0` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-menu` | `1000` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-sticky` | `1010` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-fixed` | `1020` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-drawer` | `1030` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-dialog` | `1040` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-popover` | `1050` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-tooltip` | `1060` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-toast` | `1070` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-z-base` | `0` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-menu` | `1000` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-sticky` | `1010` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-fixed` | `1020` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-drawer` | `1030` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-dialog` | `1040` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-popover` | `1050` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-tooltip` | `1060` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-toast` | `1070` | KETETAPAN | Mengikuti Bootstrap 6. |
 
 ### Breakpoint dan grid
 
@@ -303,11 +303,11 @@ Lebar layar tempat layout berubah. Sama dengan Bootstrap 6. Variabel CSS tidak b
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-breakpoint-sm` | `576px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-md` | `768px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-lg` | `1024px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-xl` | `1280px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-2xl` | `1536px` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-sm` | `576px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-md` | `768px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-lg` | `1024px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-xl` | `1280px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-2xl` | `1536px` | KETETAPAN | Mengikuti Bootstrap 6. |
 
 ### Grid
 
@@ -315,22 +315,22 @@ Grid 12 kolom milik Bootstrap 6.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-grid-columns` | `12` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-grid-columns` | `12` | KETETAPAN | Mengikuti Bootstrap 6. |
 | `--xui-grid-gutter` | `1.5rem` | UI | 24px. Jarak antar kartu di dashboard sekitar 16 sampai 24px. |
 | `--xui-grid-page-padding` | `1.5rem` | UI | 24px. Terukur sekitar 22px. |
 
 ### Motion
 
-Durasi dan easing animasi. Screenshot tidak menunjukkan gerak, jadi semuanya ASUMSI.
+Durasi dan easing animasi. Screenshot tidak menunjukkan gerak, jadi semuanya ditetapkan sebagai standar DoT UI.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-motion-duration-none` | `1ms` | ASUMSI | Dipakai saat pengguna meminta gerak dikurangi (prefers-reduced-motion). |
-| `--xui-motion-duration-fast` | `100ms` | ASUMSI | Hover dan focus. |
-| `--xui-motion-duration-base` | `150ms` | ASUMSI | Sama dengan transisi kontrol Bootstrap 6. |
-| `--xui-motion-duration-slow` | `250ms` | ASUMSI | Dialog, drawer, toast. |
-| `--xui-motion-ease-standard` | `cubic-bezier(0.2, 0, 0, 1)` | ASUMSI | Gerak umum. |
-| `--xui-motion-ease-overlay` | `cubic-bezier(0.22, 1, 0.36, 1)` | ASUMSI | Sama dengan overlay Bootstrap 6. |
+| `--xui-motion-duration-none` | `1ms` | KETETAPAN | Dipakai saat pengguna meminta gerak dikurangi (prefers-reduced-motion). |
+| `--xui-motion-duration-fast` | `100ms` | KETETAPAN | Hover dan focus. |
+| `--xui-motion-duration-base` | `150ms` | KETETAPAN | Sama dengan transisi kontrol Bootstrap 6. |
+| `--xui-motion-duration-slow` | `250ms` | KETETAPAN | Dialog, drawer, toast. |
+| `--xui-motion-ease-standard` | `cubic-bezier(0.2, 0, 0, 1)` | KETETAPAN | Gerak umum. |
+| `--xui-motion-ease-overlay` | `cubic-bezier(0.22, 1, 0.36, 1)` | KETETAPAN | Sama dengan overlay Bootstrap 6. |
 
 ### Opacity
 

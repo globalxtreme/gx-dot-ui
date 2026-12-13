@@ -93,6 +93,7 @@ Atribut `<input>` lain, misalnya `value`, `onChange`, `required`, dan `disabled`
 
 ## Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak, lalu Tab sekali lagi ke tombol lihat sandi. Enter atau Spasi menampilkan atau menyembunyikan sandi.
 - Tombol mata punya `aria-label` yang berganti: "Tampilkan password" atau "Sembunyikan password".
 - `aria-pressed` memberi tahu apakah password sedang terlihat.
 - Atribut `autocomplete` membantu pengelola password mengisi otomatis.

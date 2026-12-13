@@ -11,6 +11,66 @@ Format setiap versi:
 - **Diperbaiki**: perbaikan bug.
 - **Catatan migrasi**: wajib ada jika versi MAJOR naik. Berisi langkah mengubah kode pemakai.
 
+## 0.9.0 - 2026-12-13
+
+### Ditambah
+
+- Bagian "Yang Baru" di design-system.html dan DESIGN_SYSTEM.md (bagian 13). Isinya semua versi dari 0.1.0 sampai sekarang, yang terbaru di atas. Setiap versi tampil sebagai kartu dengan tanggal, ringkasan jumlah perubahan, daftar Ditambah, Diubah, Diperbaiki, dan Catatan migrasi. Versi terbaru diberi badge "Terbaru". Versi yang punya catatan migrasi diberi badge "Perlu migrasi".
+- Tautan "Yang baru" di bilah atas design-system.html. Badge versi di sebelah nama DoT UI juga membuka bagian ini.
+- `npm run docs:build` membaca `CHANGELOG.md` dan membangkitkan bagian Yang Baru. Build berhenti dengan pesan jelas jika judul versi tidak berbentuk `## X.Y.Z - YYYY-MM-DD`, atau jika versi teratas berbeda dengan `package.json`.
+
+### Diubah
+
+- Template Admin memakai `@globalxtreme/dot-ui` versi 0.9.0.
+
+## 0.8.1 - 2026-12-13
+
+### Diubah
+
+- Template Admin sekarang punya bagian sendiri di dokumentasi (bagian 7), bukan lagi subbagian Pola Layout. Isinya pratinjau hidup kerangka admin dengan dasbor, tab kode HTML dan React, susunan folder, langkah membuat proyek, cara menambah halaman, dan aturan template. Nomor bagian sesudahnya bergeser satu.
+- File content bisa memakai blok `<!-- tabs:mulai -->` dan `<!-- tabs:selesai -->` berisi satu kode html dan satu kode tsx. Di design-system.html, blok ini menjadi pratinjau hidup dengan tab HTML dan React.
+
+### Diperbaiki
+
+- Admin Layout versi HTML: tombol menu dengan atribut `data-xui-admin-toggle` meringkas dan melebarkan menu. Di mode ringkas, submenu Sidebar disembunyikan.
+
+## 0.8.0 - 2026-12-13
+
+### Ditambah
+
+- Template Admin di `templates/admin/`: aplikasi admin siap jalan mirip AdminLTE, dibangun dari komponen DoT UI. Isinya login, dasbor, 11 halaman contoh, halaman "tidak ditemukan", menu bertingkat yang bisa diringkas, Drawer di layar kecil, mode gelap, dan router hash.
+- Perintah `npm run admin:dev`, `npm run admin:build`, dan `npm run admin:new <folder>`. Perintah `dot-ui-admin` untuk membuat proyek admin dari paket yang sudah terpasang.
+- Komponen Admin Layout: kerangka aplikasi admin dengan menu samping setinggi layar, bilah atas, Breadcrumb, dan kaki halaman.
+- Komponen Breadcrumb: jejak lokasi halaman memakai class `breadcrumb` Bootstrap 6.
+- Sidebar: submenu satu tingkat lewat `children` pada butir menu, dan `defaultOpen`. Prop `href` sekarang boleh kosong untuk butir induk.
+- Bagian "Template Admin" di Pola Layout.
+
+### Diperbaiki
+
+- `IconButton` sekarang menerima nama ikon berupa teks, misalnya `icon="pencil"`. Sebelumnya teks itu tampil apa adanya, bukan sebagai ikon. Contoh halaman tiket, pengguna, pengaturan, board, dan login memakai bentuk ini.
+- Contoh halaman form memakai label "Manajemen", bukan "Management".
+
+## 0.7.1 - 2026-12-13
+
+Hasil audit menyeluruh terhadap brief dan screenshot.
+
+### Ditambah
+
+- Class `xui-toolbar-search`: kotak cari selebar 416px di bilah alat, seperti di halaman pengguna.
+- Bagian "Kerangka setiap halaman" di Pola Layout. Contoh halaman notifikasi, log aktivitas, panduan, dan yang baru sekarang menampilkan Navbar judul di atasnya.
+- Contoh HTML untuk state loading dan error yang belum ada: Input (loading), Checkbox (loading), Radio (loading dan error), Switch (loading dan error), dan Choice Card (loading).
+- Tabel "Selisih contoh halaman dengan screenshot" di Temuan Inkonsistensi.
+
+### Diubah
+
+- Nilai yang tidak terlihat di referensi sekarang berlabel `KETETAPAN` dan berlaku sebagai standar DoT UI. Bagian daftarnya di Temuan Inkonsistensi bernama "Daftar Ketetapan". Di `tokens.json`, token seperti ini memakai `"source": "KETETAPAN"`.
+
+### Diperbaiki
+
+- Radio dan Switch memberi `aria-invalid="true"` saat ada error.
+- 21 spec komponen sekarang punya poin "Keyboard" di bagian Aksesibilitas.
+- Versi komponen di `registry.json` dinaikkan sesuai perubahan 0.6.0 dan 0.7.0: Accordion, Activity Feed, Alert, Card, Checkbox, dan Password Input ke 1.1.0. Date Range ke 2.0.0. Radio ke 1.0.1. Switch ke 1.1.1.
+
 ## 0.7.0 - 2026-12-13
 
 ### Ditambah

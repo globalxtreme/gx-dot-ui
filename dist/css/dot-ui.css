@@ -1,4 +1,4 @@
-/* DoT UI 0.7.0. HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build */
+/* DoT UI 0.9.0. HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build */
 /* HASIL BUILD dari tokens/tokens.json. Jangan diedit manual. Jalankan: npm run docs:build */
 :root, :host {
   /* Warna primitive */
@@ -640,6 +640,12 @@ h1, h2, h3, h4, h5, h6 {
   min-width: 0;
 }
 
+/* Kotak cari dengan lebar tetap, seperti di halaman pengguna. */
+.xui-toolbar > .xui-toolbar-search {
+  flex: 0 1 var(--xui-size-form);
+  min-width: 0;
+}
+
 .xui-toolbar > .xui-toolbar-end {
   display: flex;
   flex-wrap: wrap;
@@ -770,7 +776,7 @@ h1, h2, h3, h4, h5, h6 {
   align-self: flex-start;
 }
 
-/* Komponen: button (stable, 1.1.0) */
+/* Komponen: button (stable, 1.1.1) */
 /* Button. Warna datang dari class theme-* Bootstrap 6 yang sudah dijembatani ke token --xui-. */
 .xui-button {
   --bs-btn-font-weight: var(--xui-font-weight-semibold);
@@ -1129,7 +1135,7 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--xui-text-muted);
 }
 
-/* Komponen: checkbox (stable, 1.0.0) */
+/* Komponen: checkbox (stable, 1.1.0) */
 /* Checkbox. Warna centang dan latar terpilih datang dari --bs-control-checked-bg yang dijembatani ke --xui-primary. */
 .xui-checkbox .check {
   --bs-check-border-color: var(--xui-border-control);
@@ -1154,7 +1160,7 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--xui-text);
 }
 
-/* Komponen: radio (stable, 1.0.0) */
+/* Komponen: radio (stable, 1.0.1) */
 /* Radio. Titik terpilih memakai --bs-control-checked-bg yang dijembatani ke --xui-primary. */
 .xui-radio {
   border: var(--xui-border-width-none);
@@ -1185,7 +1191,7 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--xui-text);
 }
 
-/* Komponen: switch (stable, 1.1.0) */
+/* Komponen: switch (stable, 1.1.1) */
 /* Switch. Latar aktif memakai --bs-control-checked-bg yang dijembatani ke --xui-primary. */
 .xui-switch .switch {
   --bs-switch-bg: var(--xui-bg-muted);
@@ -1206,7 +1212,7 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--xui-text);
 }
 
-/* Komponen: card (stable, 1.0.0) */
+/* Komponen: card (stable, 1.1.0) */
 /* Card. Wadah putih bergaris tepi untuk mengelompokkan isi. */
 .xui-card {
   --bs-card-bg: var(--xui-bg-surface);
@@ -1603,7 +1609,7 @@ h1, h2, h3, h4, h5, h6 {
   opacity: var(--xui-opacity-disabled);
 }
 
-/* Komponen: alert (stable, 1.0.0) */
+/* Komponen: alert (stable, 1.1.0) */
 /* Alert. Pesan penting di dalam alur halaman. Warna datang dari class theme-*. */
 .xui-alert {
   --bs-alert-padding-x: var(--xui-space-5);
@@ -2153,7 +2159,7 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-/* Komponen: sidebar (stable, 1.0.0) */
+/* Komponen: sidebar (stable, 1.1.1) */
 /* Sidebar. Navigasi tegak di sisi kiri. Lebar 320px seperti di screenshot. */
 .xui-sidebar {
   display: flex;
@@ -2282,6 +2288,63 @@ h1, h2, h3, h4, h5, h6 {
   inline-size: 100%;
   block-size: 100%;
   border-inline-end-width: var(--xui-border-width-none);
+}
+
+/* Submenu. Memakai details dan summary supaya bisa dibuka tanpa JavaScript. */
+.xui-sidebar-sub > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.xui-sidebar-sub > summary::-webkit-details-marker {
+  display: none;
+}
+
+.xui-sidebar-caret {
+  flex-shrink: 0;
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+  transition: transform var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-sidebar-sub[open] > summary .xui-sidebar-caret {
+  transform: rotate(180deg);
+}
+
+.xui-sidebar-link-parent {
+  color: var(--xui-text);
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-sidebar-link-parent > .bi:first-child {
+  color: var(--xui-primary-text);
+}
+
+.xui-sidebar-sublist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-1);
+  margin: var(--xui-space-1) var(--xui-space-0) var(--xui-space-0) var(--xui-space-6);
+  padding: var(--xui-space-0) var(--xui-space-0) var(--xui-space-0) var(--xui-space-3);
+  list-style: none;
+  border-inline-start: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-sidebar-sublist .xui-sidebar-link {
+  min-block-size: var(--xui-size-control-sm);
+  padding-block: var(--xui-space-2);
+  font-size: var(--xui-font-size-sm);
+}
+
+.xui-sidebar-sub > summary:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+/* Mode rail: submenu dan panahnya disembunyikan, hanya ikon induk yang tampil. */
+.xui-sidebar-rail .xui-sidebar-sublist,
+.xui-sidebar-rail .xui-sidebar-caret {
+  display: none;
 }
 
 /* Komponen: pagination (stable, 2.0.0) */
@@ -2753,7 +2816,7 @@ button.xui-avatar {
   outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
 }
 
-/* Komponen: password-input (stable, 1.0.0) */
+/* Komponen: password-input (stable, 1.1.0) */
 /* Password Input. Input password dengan tombol mata untuk menampilkan isinya. */
 .xui-password {
   position: relative;
@@ -3274,7 +3337,7 @@ button.xui-avatar {
   color: var(--xui-danger-text);
 }
 
-/* Komponen: accordion (stable, 1.0.0) */
+/* Komponen: accordion (stable, 1.1.0) */
 /* Accordion. Daftar bagian yang bisa dibuka dan ditutup. Memakai elemen <details> lewat class Bootstrap 6. */
 .xui-accordion {
   --bs-accordion-padding-x: var(--xui-space-6);
@@ -3436,7 +3499,7 @@ button.xui-avatar {
   padding-inline-end: var(--xui-space-6);
 }
 
-/* Komponen: activity-feed (stable, 1.0.0) */
+/* Komponen: activity-feed (stable, 1.1.0) */
 /* Activity Feed. Daftar kejadian urut waktu. Dua bentuk dari screenshot: daftar notifikasi dan kartu log aktivitas. */
 .xui-activity {
   display: flex;
@@ -3777,7 +3840,7 @@ a.xui-activity-item:focus-visible {
   color: var(--xui-text-muted);
 }
 
-/* Komponen: date-range (stable, 1.0.0) */
+/* Komponen: date-range (stable, 2.0.0) */
 /* Date Range. Dua kotak tanggal (awal dan akhir) dengan kalender sendiri, bukan kalender bawaan browser. */
 .xui-date-range {
   min-inline-size: 0;
@@ -5290,4 +5353,178 @@ a.xui-logo:focus-visible {
 .xui-board-table-disabled {
   opacity: var(--xui-opacity-disabled);
   pointer-events: none;
+}
+
+/* Komponen: breadcrumb (stable, 1.0.0) */
+/* Breadcrumb. Jejak lokasi halaman di atas isi. Memakai class breadcrumb Bootstrap 6. */
+.xui-breadcrumb .breadcrumb {
+  --bs-breadcrumb-font-size: var(--xui-font-size-sm);
+  --bs-breadcrumb-divider-color: var(--xui-text-muted);
+  --bs-breadcrumb-link-padding-x: var(--xui-space-3);
+  --bs-breadcrumb-link-padding-y: var(--xui-space-1);
+  --bs-breadcrumb-link-color: var(--xui-text-secondary);
+  --bs-breadcrumb-link-hover-color: var(--xui-text);
+  --bs-breadcrumb-link-hover-bg: var(--xui-bg-muted);
+  --bs-breadcrumb-link-active-color: var(--xui-text);
+  --bs-breadcrumb-link-border-radius: var(--xui-radius-pill);
+  margin-inline-start: calc(var(--xui-space-3) * -1);
+}
+
+.xui-breadcrumb .breadcrumb-link {
+  gap: var(--xui-space-2);
+  min-height: var(--xui-size-control-sm);
+}
+
+.xui-breadcrumb .breadcrumb-link:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: var(--xui-border-width-none);
+}
+
+.xui-breadcrumb .breadcrumb-link.active {
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-breadcrumb .breadcrumb-link.disabled {
+  opacity: var(--xui-opacity-disabled);
+  pointer-events: none;
+}
+
+.xui-breadcrumb-placeholder {
+  display: block;
+  inline-size: calc(var(--xui-size-menu) * 0.75);
+  block-size: var(--xui-size-control-sm);
+  border-radius: var(--xui-radius-pill);
+}
+
+/* Komponen: admin-layout (stable, 1.0.1) */
+/* Admin Layout. Kerangka aplikasi admin: menu samping setinggi layar, bilah atas, jejak lokasi, isi, dan kaki. */
+.xui-admin {
+  display: flex;
+  min-block-size: 100dvh;
+  background-color: var(--xui-bg-page);
+}
+
+.xui-admin-aside {
+  position: sticky;
+  inset-block-start: var(--xui-space-0);
+  display: none;
+  flex-direction: column;
+  flex-shrink: 0;
+  block-size: 100dvh;
+  background-color: var(--xui-bg-surface);
+  border-inline-end: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+@media (min-width: 1024px) {
+  .xui-admin-aside {
+    display: flex;
+  }
+}
+
+.xui-admin-aside > .xui-sidebar {
+  flex-grow: 1;
+  min-block-size: 0;
+  border-inline-end-width: var(--xui-border-width-none);
+}
+
+.xui-admin-brand {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--xui-space-4);
+  block-size: var(--xui-size-topbar);
+  padding-inline: var(--xui-space-7);
+  font-family: var(--xui-font-display);
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-extrabold);
+  color: var(--xui-text);
+  text-decoration: none;
+  border-block-end: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-admin-brand:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-admin-brand .xui-logo {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-lg);
+}
+
+.xui-admin-brand-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Menu ringkas: hanya ikon, nama aplikasi disembunyikan. */
+.xui-admin-collapsed .xui-admin-brand {
+  justify-content: center;
+  padding-inline: var(--xui-space-0);
+}
+
+.xui-admin-collapsed .xui-admin-brand-name {
+  position: absolute;
+  inline-size: var(--xui-border-width-thin);
+  block-size: var(--xui-border-width-thin);
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.xui-admin-main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-inline-size: 0;
+}
+
+.xui-admin-topbar {
+  position: sticky;
+  inset-block-start: var(--xui-space-0);
+  z-index: var(--xui-z-sticky);
+}
+
+.xui-admin-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.xui-admin-crumbs {
+  padding: var(--xui-space-5) var(--xui-grid-page-padding) var(--xui-space-0);
+}
+
+.xui-admin-crumbs + .xui-page {
+  padding-block-start: var(--xui-space-4);
+}
+
+.xui-admin-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-5) var(--xui-grid-page-padding);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+  background-color: var(--xui-bg-surface);
+  border-block-start: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-admin-footer-end {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contoh di dokumen: tidak setinggi layar. */
+.xui-admin.xui-preview-short,
+.xui-admin.xui-preview-short .xui-admin-aside {
+  min-block-size: 0;
+  block-size: auto;
+}
+
+.xui-admin-drawer .xui-sidebar {
+  inline-size: 100%;
+  padding: var(--xui-space-0);
+  border-inline-end-width: var(--xui-border-width-none);
 }

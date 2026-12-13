@@ -101,6 +101,7 @@ Isi `StatCardTrend`: `direction: 'up' | 'down' | 'flat'`, `text: string`, `tone?
 
 ## Aksesibilitas
 
+- Keyboard: Stat card biasa tidak menerima fokus. Jika punya tautan, tautan dicapai dengan Tab dan dibuka dengan Enter.
 - Arah perubahan punya teks tersembunyi "naik", "turun", atau "tetap". Panah dan warna saja tidak cukup.
 - Ikon hiasan diberi `aria-hidden="true"`.
 - Label ditulis sebelum nilai, sehingga pembaca layar menyebut "Tiket terbuka, 128".

@@ -82,6 +82,7 @@ Atribut `<input>` lain, misalnya `placeholder` dan `disabled`, diteruskan apa ad
 
 ## Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak cari, lalu ketik. Tombol hapus dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Label wajib ada walaupun disembunyikan. Placeholder bukan pengganti label.
 - Kontrol memakai `type="search"`. Pembaca layar menyebutnya kotak cari.
 - Tombol hapus punya `aria-label="Hapus pencarian"`.

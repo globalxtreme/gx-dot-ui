@@ -39,13 +39,27 @@ PREVIEW
 
 Class `xui-preview-short` hanya dipakai di dokumen ini supaya contoh tidak setinggi layar. Jangan dipakai di aplikasi.
 
+# Kerangka setiap halaman
+
+Screenshot "header setiap page" menunjukkan bilah atas yang sama di semua halaman. Bilah ini adalah Navbar bentuk judul: tombol menu, judul halaman, lalu di kanan kotak cari, tombol muat ulang, pilihan bahasa, tombol mode gelap, notifikasi, dan tombol profil. Susunan lengkapnya ada di spec Navbar.
+
+Aturan:
+
+1. Pasang Navbar satu kali di kerangka aplikasi, bukan di setiap halaman. Halaman cukup mengirim judulnya ke Navbar.
+2. Judul di Navbar sama dengan nama menu yang sedang dibuka, misalnya "Kotak masuk" atau "Log aktivitas".
+3. Contoh halaman di bagian ini menampilkan Navbar di kode HTML supaya terlihat utuh. Kode React-nya hanya berisi `main`, karena Navbar sudah dipasang di kerangka.
+
+# Aplikasi admin siap pakai
+
+Untuk memulai aplikasi admin baru, pakai Template Admin. Penjelasan lengkap, pratinjau hidup, dan langkah pemasangannya ada di bagian "Template Admin".
+
 # Class tata letak tambahan
 
 Class berikut ada di `src/base.css`. Semuanya dipakai di contoh halaman.
 
 | Class | Kegunaan | Dipakai di |
 | --- | --- | --- |
-| `xui-toolbar` | Bilah alat di atas tabel. Anak dengan `xui-toolbar-grow` melebar. Anak dengan `xui-toolbar-end` menempel di kanan. | Daftar pengguna, tiket, log aktivitas, board. |
+| `xui-toolbar` | Bilah alat di atas tabel. Anak dengan `xui-toolbar-grow` melebar. Anak dengan `xui-toolbar-search` selebar 416px. Anak dengan `xui-toolbar-end` menempel di kanan. | Daftar pengguna, tiket, log aktivitas, board. |
 | `xui-split` | Judul dan keterangan di kiri, isi di kanan. Menumpuk di bawah 1024px. | Profil (bagian "Sesi browser"). |
 | `xui-definition` | Daftar pasangan nama dan nilai memakai `dl`, `dt`, `dd`. | Profil (rincian akun). |
 | `xui-doc` | Daftar isi di kiri, isi dokumen di kanan. Pakai bersama `xui-doc-nav`, `xui-doc-nav-label`, `xui-doc-link`, dan `xui-doc-content`. | Panduan pengguna. |

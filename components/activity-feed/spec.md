@@ -156,6 +156,7 @@ Isi `ActivityItem`:
 
 ## Aksesibilitas
 
+- Keyboard: Butir aktivitas tidak menerima fokus. Tautan di dalam butir dicapai dengan Tab dan dibuka dengan Enter.
 - Daftar memakai `<ol>` karena urutan waktunya bermakna.
 - Waktu memakai elemen `<time>` dengan atribut `datetime`.
 - Butir belum dibaca punya teks tersembunyi "Belum dibaca", bukan hanya warna latar.

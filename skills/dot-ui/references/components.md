@@ -1,27 +1,27 @@
 <!-- HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build -->
 # Indeks komponen DoT UI
 
-DoT UI 0.7.0. Bootstrap 6.0.0-alpha.2.
+DoT UI 0.9.0. Bootstrap 6.0.0-alpha.2.
 
 Baca tabel ini dulu. Untuk detail satu komponen, buka `spec.md` di path komponen itu.
 
 | Komponen | React | Status | Versi | Kategori | Kegunaan | Path |
 | --- | --- | --- | --- | --- | --- | --- |
-| Button | `<Button>` | stable | 1.1.0 | Aksi | Button memicu satu aksi, misalnya menyimpan form atau membuka dialog. Satu layar sebaiknya hanya punya satu tombol primary. | `components/button` |
+| Button | `<Button>` | stable | 1.1.1 | Aksi | Button memicu satu aksi, misalnya menyimpan form atau membuka dialog. Satu layar sebaiknya hanya punya satu tombol primary. | `components/button` |
 | Input | `<Input>` | stable | 1.1.0 | Form | Input menerima satu baris teks dari pengguna, misalnya nama, email, atau password. Label, teks bantuan, dan pesan error sudah menjadi satu paket. | `components/input` |
 | Select | `<Select>` | stable | 2.0.0 | Form | Select membiarkan pengguna memilih satu nilai dari daftar. Tampilannya mengikuti screenshot "50 rows": tombol pemicu dengan panah, lalu daftar pilihan dengan centang pada pilihan aktif. Daftarnya dibuka oleh Menu Bootstrap 6. | `components/select` |
-| Checkbox | `<Checkbox>` | stable | 1.0.0 | Form | Checkbox dipakai untuk memilih nol, satu, atau beberapa pilihan sekaligus. Ia juga dipakai untuk satu persetujuan, misalnya "Saya setuju". | `components/checkbox` |
-| Radio | `<Radio>` | stable | 1.0.0 | Form | Radio dipakai untuk memilih tepat satu dari beberapa pilihan. Semua pilihan terlihat sekaligus, jadi pengguna mudah membandingkan. | `components/radio` |
-| Switch | `<Switch>` | stable | 1.1.0 | Form | Switch menyalakan atau mematikan satu pengaturan. Perubahannya langsung berlaku, tanpa tombol simpan. | `components/switch` |
-| Card | `<Card>` | stable | 1.0.0 | Tampilan data | Card adalah wadah putih bergaris tepi. Card mengelompokkan isi yang saling berhubungan, misalnya satu bagian form atau satu ringkasan data. | `components/card` |
+| Checkbox | `<Checkbox>` | stable | 1.1.0 | Form | Checkbox dipakai untuk memilih nol, satu, atau beberapa pilihan sekaligus. Ia juga dipakai untuk satu persetujuan, misalnya "Saya setuju". | `components/checkbox` |
+| Radio | `<Radio>` | stable | 1.0.1 | Form | Radio dipakai untuk memilih tepat satu dari beberapa pilihan. Semua pilihan terlihat sekaligus, jadi pengguna mudah membandingkan. | `components/radio` |
+| Switch | `<Switch>` | stable | 1.1.1 | Form | Switch menyalakan atau mematikan satu pengaturan. Perubahannya langsung berlaku, tanpa tombol simpan. | `components/switch` |
+| Card | `<Card>` | stable | 1.1.0 | Tampilan data | Card adalah wadah putih bergaris tepi. Card mengelompokkan isi yang saling berhubungan, misalnya satu bagian form atau satu ringkasan data. | `components/card` |
 | Modal | `<Modal>` | stable | 1.0.0 | Overlay | Modal adalah jendela kecil yang muncul di atas halaman. Halaman di belakangnya digelapkan dan tidak bisa diklik sampai Modal ditutup. Di Bootstrap 6 komponen ini bernama Dialog dan memakai elemen HTML `<dialog>`. | `components/modal` |
 | Table | `<Table>` | stable | 1.1.0 | Tampilan data | Table menampilkan banyak data dalam baris dan kolom supaya mudah dibandingkan. Contohnya daftar pengguna, daftar tiket, dan daftar tugas. | `components/table` |
 | Badge | `<Badge>` | stable | 1.1.0 | Tampilan data | Badge adalah label kecil. Badge memberi tahu status sebuah data, misalnya "Selesai" atau "Terlambat", atau menampilkan jumlah, misalnya jumlah notifikasi. | `components/badge` |
-| Alert | `<Alert>` | stable | 1.0.0 | Umpan balik | Alert adalah kotak pesan berwarna di dalam halaman. Alert memberi tahu hal penting yang berhubungan dengan isi di dekatnya, misalnya form gagal disimpan. | `components/alert` |
+| Alert | `<Alert>` | stable | 1.1.0 | Umpan balik | Alert adalah kotak pesan berwarna di dalam halaman. Alert memberi tahu hal penting yang berhubungan dengan isi di dekatnya, misalnya form gagal disimpan. | `components/alert` |
 | Toast | `<Toast>` | stable | 1.0.0 | Umpan balik | Toast adalah pemberitahuan kecil yang muncul di sudut kanan bawah layar lalu hilang sendiri. Toast memberi tahu hasil sebuah aksi tanpa mengganggu pekerjaan pengguna. | `components/toast` |
 | Tabs | `<Tabs>` | stable | 1.1.0 | Navigasi | Tabs membagi isi satu halaman menjadi beberapa panel. Hanya satu panel yang terlihat. Pengguna berpindah panel dengan mengklik nama tab. | `components/tabs` |
 | Navbar | `<Navbar>` | stable | 1.1.0 | Navigasi | Navbar adalah bilah di bagian paling atas halaman. Navbar menampilkan nama aplikasi, tautan ke bagian utama, dan aksi umum seperti notifikasi dan profil. | `components/navbar` |
-| Sidebar | `<Sidebar>` | stable | 1.0.0 | Navigasi | Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu terlalu banyak untuk Navbar, atau saat menu dikelompokkan. | `components/sidebar` |
+| Sidebar | `<Sidebar>` | stable | 1.1.1 | Navigasi | Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu terlalu banyak untuk Navbar, atau saat menu dikelompokkan. | `components/sidebar` |
 | Pagination | `<Pagination>` | stable | 2.0.0 | Navigasi | Pagination membagi daftar panjang menjadi beberapa halaman. Pengguna berpindah halaman dengan tombol nomor atau tombol panah. | `components/pagination` |
 | Tooltip | `<Tooltip>` | stable | 1.0.0 | Overlay | Tooltip adalah keterangan kecil berlatar gelap. Tooltip muncul saat kursor diam di atas sebuah elemen atau saat elemen itu mendapat fokus keyboard. | `components/tooltip` |
 | Empty State | `<EmptyState>` | stable | 1.0.0 | Umpan balik | Empty State mengisi ruang yang seharusnya berisi data, saat datanya belum ada. Empty State menjelaskan mengapa kosong dan apa yang bisa dilakukan berikutnya. | `components/empty-state` |
@@ -30,16 +30,16 @@ Baca tabel ini dulu. Untuk detail satu komponen, buka `spec.md` di path komponen
 | Menu | `<Menu>` | stable | 1.0.0 | Overlay | Menu adalah daftar aksi yang muncul saat sebuah tombol diklik. Di Bootstrap 5 komponen ini bernama Dropdown. Di Bootstrap 6 namanya Menu. | `components/menu` |
 | Drawer | `<Drawer>` | stable | 1.0.0 | Overlay | Drawer adalah panel yang masuk dari sisi layar dan menutupi sebagian halaman. Di Bootstrap 5 komponen ini bernama Offcanvas. Di Bootstrap 6 namanya Drawer dan memakai elemen HTML `<dialog>`. | `components/drawer` |
 | Search Input | `<SearchInput>` | stable | 1.0.0 | Form | Search Input adalah kotak cari. Ada ikon kaca pembesar di kiri dan tombol hapus di kanan yang muncul setelah pengguna mengetik. | `components/search-input` |
-| Password Input | `<PasswordInput>` | stable | 1.0.0 | Form | Password Input menerima password. Isinya tersembunyi, dan ada tombol bergambar mata untuk menampilkannya sebentar. | `components/password-input` |
+| Password Input | `<PasswordInput>` | stable | 1.1.0 | Form | Password Input menerima password. Isinya tersembunyi, dan ada tombol bergambar mata untuk menampilkannya sebentar. | `components/password-input` |
 | Chip Filter | `<ChipFilter>` | stable | 1.1.0 | Form | Chip Filter adalah deretan pil kecil yang bisa ditekan. Setiap pil menyalakan atau mematikan satu saringan data, misalnya status tiket. | `components/chip-filter` |
 | Segmented Control | `<SegmentedControl>` | stable | 1.1.0 | Form | Segmented Control adalah bilah berisi dua sampai lima pilihan. Hanya satu pilihan yang aktif. Contohnya pengganti bahasa ID dan EN, atau rentang waktu 7 hari, 30 hari, dan 90 hari. | `components/segmented-control` |
 | Stat Card | `<StatCard>` | stable | 2.0.0 | Tampilan data | Stat Card menampilkan satu angka penting dengan labelnya, misalnya "Tiket terbuka: 128". Stat Card juga bisa menunjukkan apakah angka itu naik atau turun. | `components/stat-card` |
 | Page Hero | `<PageHero>` | stable | 2.0.0 | Navigasi | Page Hero adalah banner kepala halaman. Isinya label kecil, judul halaman, keterangan singkat, lalu tombol aksi di bawahnya. Bentuknya sama di setiap halaman pada screenshot: latar krem bergradasi, garis tepi tipis, dan ikon samar di pojok kanan bawah. | `components/page-hero` |
 | Choice Card | `<ChoiceCard>` | stable | 1.1.0 | Form | Choice Card adalah pilihan tunggal berbentuk kartu. Setiap kartu punya ikon, judul, dan penjelasan. Contohnya memilih jenis board di dialog "Board baru". | `components/choice-card` |
-| Accordion | `<Accordion>` | stable | 1.0.0 | Tampilan data | Accordion adalah daftar bagian yang bisa dibuka dan ditutup. Setiap bagian punya judul. Isi baru terlihat setelah judulnya diklik. Contohnya daftar pengaturan di System Settings. | `components/accordion` |
-| Activity Feed | `<ActivityFeed>` | stable | 1.0.0 | Tampilan data | Activity Feed adalah daftar kejadian yang diurutkan menurut waktu, dari yang terbaru. Dipakai untuk log aktivitas dan daftar notifikasi. | `components/activity-feed` |
+| Accordion | `<Accordion>` | stable | 1.1.0 | Tampilan data | Accordion adalah daftar bagian yang bisa dibuka dan ditutup. Setiap bagian punya judul. Isi baru terlihat setelah judulnya diklik. Contohnya daftar pengaturan di System Settings. | `components/accordion` |
+| Activity Feed | `<ActivityFeed>` | stable | 1.1.0 | Tampilan data | Activity Feed adalah daftar kejadian yang diurutkan menurut waktu, dari yang terbaru. Dipakai untuk log aktivitas dan daftar notifikasi. | `components/activity-feed` |
 | Combobox | `<Combobox>` | stable | 2.0.0 | Form | Combobox adalah kotak pilih yang bisa diketik. Pengguna mengetik beberapa huruf, lalu daftar pilihan menyempit. Combobox memudahkan memilih satu dari banyak pilihan. | `components/combobox` |
-| Date Range | `<DateRange>` | stable | 1.0.0 | Form | Date Range dipakai untuk memilih rentang tanggal: tanggal awal dan tanggal akhir. Contoh: periode laporan atau filter tanggal tiket. Kalendernya dibuat sendiri, bukan kalender bawaan browser, supaya tampilannya sama di semua browser dan sama dengan screenshot referensi. | `components/date-range` |
+| Date Range | `<DateRange>` | stable | 2.0.0 | Form | Date Range dipakai untuk memilih rentang tanggal: tanggal awal dan tanggal akhir. Contoh: periode laporan atau filter tanggal tiket. Kalendernya dibuat sendiri, bukan kalender bawaan browser, supaya tampilannya sama di semua browser dan sama dengan screenshot referensi. | `components/date-range` |
 | Chart Card | `<ChartCard>` | stable | 1.0.0 | Tampilan data | Chart Card menampilkan grafik batang sederhana di dalam Card. Grafik dibuat dengan CSS, tanpa pustaka grafik. Setiap batang punya label dan angka yang bisa dibaca. | `components/chart-card` |
 | Kanban | `<Kanban>` | stable | 1.0.0 | Tampilan data | Kanban adalah papan berisi beberapa kolom status, misalnya "Belum mulai", "Dikerjakan", dan "Selesai". Setiap tugas tampil sebagai kartu. Kartu dipindah ke kolom lain saat statusnya berubah. | `components/kanban` |
 | Calendar | `<Calendar>` | stable | 1.0.0 | Tampilan data | Calendar menampilkan satu bulan dalam bentuk kotak-kotak tanggal. Acara atau tugas ditaruh di tanggalnya. Pengguna bisa pindah bulan, memilih tanggal, dan membuka acara. | `components/calendar` |
@@ -47,6 +47,8 @@ Baca tabel ini dulu. Untuk detail satu komponen, buka `spec.md` di path komponen
 | Logo | `<Logo>` | stable | 1.0.0 | Brand | Logo menampilkan logo resmi GlobalXtreme. Ada dua bentuk: wordmark (tulisan "globalxtreme" lengkap dengan slogan) dan ikon (bulatan saja). Logo otomatis memakai versi gelap di mode terang dan versi terang di mode gelap. | `components/logo` |
 | Profile Menu | `<ProfileMenu>` | stable | 1.0.0 | Navigasi | Profile Menu adalah tombol profil di ujung kanan Navbar beserta panel akun yang muncul saat tombol itu ditekan. Panelnya berisi identitas pengguna, dua ubin pintasan, daftar aksi akun, dan tombol keluar. Susunannya mengikuti screenshot menu profil. | `components/profile-menu` |
 | Board Table | `<BoardTable>` | stable | 1.0.0 | Tampilan data | Board Table adalah tabel tugas yang dibagi per grup, misalnya "Hari ini" dan "Minggu ini". Setiap baris bisa digeser (drag and drop, artinya tekan, tahan, lalu pindahkan) ke urutan lain atau ke grup lain. Susunannya mengikuti screenshot board "Daily Task". | `components/board-table` |
+| Breadcrumb | `<Breadcrumb>` | stable | 1.0.0 | Navigasi | Breadcrumb adalah jejak lokasi halaman. Isinya urutan halaman dari yang paling atas sampai halaman yang sedang dibuka, misalnya "Beranda > Manajemen > Pengguna". Pengguna bisa kembali ke halaman di atasnya dengan satu klik. | `components/breadcrumb` |
+| Admin Layout | `<AdminLayout>` | stable | 1.0.1 | Navigasi | Admin Layout adalah kerangka siap pakai untuk aplikasi admin. Isinya menu samping setinggi layar dengan nama aplikasi di atasnya, bilah atas berisi judul halaman, jejak lokasi (Breadcrumb), isi halaman, dan kaki halaman. Pola ini mirip template admin populer seperti AdminLTE, tetapi seluruh tampilannya memakai komponen dan token DoT UI. | `components/admin-layout` |
 
 ## Ringkasan props
 
@@ -71,7 +73,7 @@ Props `IconButton`:
 | Prop | Tipe | Default | Keterangan |
 | --- | --- | --- | --- |
 | `label` | `string` | wajib | Nama tombol untuk pembaca layar. |
-| `icon` | `ReactNode` | wajib | Elemen ikon. |
+| `icon` | `ReactNode` | wajib | Nama ikon Bootstrap Icons tanpa awalan `bi-`, misalnya `"pencil"`. Boleh juga elemen ikon sendiri. |
 | `tone` | `'neutral' \| 'danger' \| 'primary'` | `'neutral'` | Warna. |
 | `shape` | `'circle' \| 'square'` | `'circle'` | Bentuk. |
 | `size` | `'sm' \| 'md'` | `'sm'` | 32px atau 38px. |
@@ -380,7 +382,9 @@ Isi `NavbarItem`: `id: string`, `label: ReactNode`, `href: string`, `active?: bo
 
 Isi `SidebarGroup`: `id: string`, `heading?: string`, `items: SidebarItem[]`.
 
-Isi `SidebarItem`: `id: string`, `label: string`, `href: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`.
+Isi `SidebarItem`: `id: string`, `label: string`, `href?: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`, `children?: SidebarItem[]`, `defaultOpen?: boolean`.
+
+Butir yang punya `children` menjadi submenu. Submenu terbuka sendiri jika salah satu anaknya `active`. Di mode rail, butir induk menjadi tautan ke anak yang aktif atau anak pertama.
 
 ### Pagination (`<Pagination>`, stable)
 
@@ -864,3 +868,44 @@ Ekspor tambahan dari file yang sama:
 | `moveBoardRow(groups, rowId, toGroupId, toIndex)` | Fungsi yang mengembalikan daftar grup baru sesudah satu baris dipindah. Pakai di dalam `onMove`. |
 | `BoardPerson` | Lingkaran inisial. Prop: `name: string`. |
 | `BoardDue` | Tanggal tenggat. Prop: `late?: boolean`, `children: ReactNode`. |
+
+### Breadcrumb (`<Breadcrumb>`, stable)
+
+| Prop | Tipe | Default | Keterangan |
+| --- | --- | --- | --- |
+| `items` | `BreadcrumbItem[]` | wajib | Urutan halaman. Butir terakhir adalah halaman sekarang. |
+| `label` | `string` | `'Lokasi halaman'` | Nama navigasi untuk pembaca layar. |
+| `loading` | `boolean` | `false` | Menampilkan kerangka. |
+| `onNavigate` | `(item: BreadcrumbItem, event: MouseEvent<HTMLAnchorElement>) => void` | tidak ada | Dipanggil saat tautan diklik. Pakai untuk router sisi klien. |
+| `className` | `string` | tidak ada | Class tambahan. |
+
+Tipe `BreadcrumbItem`:
+
+| Kunci | Tipe | Keterangan |
+| --- | --- | --- |
+| `label` | `string` | Teks butir. Wajib. |
+| `href` | `string` | Tujuan tautan. Tidak perlu untuk butir terakhir. |
+| `icon` | `string` | Nama ikon Bootstrap Icons tanpa awalan `bi-`. |
+| `disabled` | `boolean` | Butir tidak bisa diklik. |
+
+### Admin Layout (`<AdminLayout>`, stable)
+
+| Prop | Tipe | Default | Keterangan |
+| --- | --- | --- | --- |
+| `brand` | `ReactNode` | wajib | Nama aplikasi di atas menu. |
+| `logo` | `ReactNode` | tidak ada | Logo di depan nama aplikasi. |
+| `brandHref` | `string` | `'#/'` | Tujuan saat nama aplikasi diklik. |
+| `title` | `ReactNode` | wajib | Judul halaman di bilah atas. |
+| `breadcrumb` | `BreadcrumbItem[]` | tidak ada | Jejak lokasi. Kosongkan untuk menyembunyikan. |
+| `menu` | `SidebarGroup[]` | wajib | Kelompok menu. Butir boleh punya `children`. |
+| `menuLabel` | `string` | `'Menu utama'` | Nama menu untuk pembaca layar. |
+| `actions` | `ReactNode` | tidak ada | Isi kanan bilah atas. |
+| `footer` | `ReactNode` | tidak ada | Isi kiri kaki halaman. |
+| `footerEnd` | `ReactNode` | tidak ada | Isi kanan kaki halaman. |
+| `defaultCollapsed` | `boolean` | `false` | Menu ringkas saat pertama tampil. |
+| `onCollapsedChange` | `(collapsed: boolean) => void` | tidak ada | Dipanggil saat menu diringkas atau dilebarkan. |
+| `loading` | `boolean` | `false` | Menu dan jejak lokasi menampilkan kerangka. |
+| `menuError` | `ReactNode` | tidak ada | Pesan kesalahan menu. |
+| `onNavigate` | `(href: string, event: MouseEvent<HTMLAnchorElement>) => void` | tidak ada | Dipanggil saat tautan menu atau jejak lokasi diklik. |
+| `className` | `string` | tidak ada | Class tambahan. |
+| `children` | `ReactNode` | wajib | Isi halaman, biasanya `main.xui-page`. |

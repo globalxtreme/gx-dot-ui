@@ -97,6 +97,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Page hero tidak menerima fokus. Tombol dan tautan di dalamnya dicapai dengan Tab sesuai urutan tampilan.
 - Judul memakai `<h1>`. Satu halaman hanya punya satu `<h1>`.
 - Wadah memakai elemen `<header>`.
 - Ikon hiasan diberi `aria-hidden="true"` supaya tidak dibaca.

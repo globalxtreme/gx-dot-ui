@@ -9,7 +9,7 @@
       "title": "Button",
       "category": "Aksi",
       "status": "stable",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "components/button"
     },
     {
@@ -36,7 +36,7 @@
       "title": "Checkbox",
       "category": "Form",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/checkbox"
     },
     {
@@ -45,7 +45,7 @@
       "title": "Radio",
       "category": "Form",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "components/radio"
     },
     {
@@ -54,7 +54,7 @@
       "title": "Switch",
       "category": "Form",
       "status": "stable",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "components/switch"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Card",
       "category": "Tampilan data",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/card"
     },
     {
@@ -99,7 +99,7 @@
       "title": "Alert",
       "category": "Umpan balik",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/alert"
     },
     {
@@ -135,7 +135,7 @@
       "title": "Sidebar",
       "category": "Navigasi",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.1",
       "path": "components/sidebar"
     },
     {
@@ -216,7 +216,7 @@
       "title": "Password Input",
       "category": "Form",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/password-input"
     },
     {
@@ -270,7 +270,7 @@
       "title": "Accordion",
       "category": "Tampilan data",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/accordion"
     },
     {
@@ -279,7 +279,7 @@
       "title": "Activity Feed",
       "category": "Tampilan data",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "components/activity-feed"
     },
     {
@@ -297,7 +297,7 @@
       "title": "Date Range",
       "category": "Form",
       "status": "stable",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "path": "components/date-range"
     },
     {
@@ -362,6 +362,24 @@
       "status": "stable",
       "version": "1.0.0",
       "path": "components/board-table"
+    },
+    {
+      "name": "breadcrumb",
+      "component": "Breadcrumb",
+      "title": "Breadcrumb",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/breadcrumb"
+    },
+    {
+      "name": "admin-layout",
+      "component": "AdminLayout",
+      "title": "Admin Layout",
+      "category": "Navigasi",
+      "status": "stable",
+      "version": "1.0.1",
+      "path": "components/admin-layout"
     }
   ]
 }

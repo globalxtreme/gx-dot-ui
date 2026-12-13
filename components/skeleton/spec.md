@@ -89,6 +89,7 @@ export function Contoh({ memuat }: { memuat: boolean }) {
 
 ## Aksesibilitas
 
+- Keyboard: Skeleton tidak menerima fokus dan dilewati oleh Tab.
 - Kelompok memakai `role="status"` dan teks tersembunyi, sehingga pembaca layar mengucapkan "Memuat".
 - Wadah isi yang sedang dimuat sebaiknya diberi `aria-busy="true"`.
 - Animasi berhenti otomatis jika pengguna mengaktifkan pengaturan "kurangi gerakan" di perangkatnya.

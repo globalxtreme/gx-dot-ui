@@ -127,3 +127,60 @@
   block-size: 100%;
   border-inline-end-width: var(--xui-border-width-none);
 }
+
+/* Submenu. Memakai details dan summary supaya bisa dibuka tanpa JavaScript. */
+.xui-sidebar-sub > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.xui-sidebar-sub > summary::-webkit-details-marker {
+  display: none;
+}
+
+.xui-sidebar-caret {
+  flex-shrink: 0;
+  font-size: var(--xui-font-size-xs);
+  color: var(--xui-text-muted);
+  transition: transform var(--xui-motion-duration-fast) var(--xui-motion-ease-standard);
+}
+
+.xui-sidebar-sub[open] > summary .xui-sidebar-caret {
+  transform: rotate(180deg);
+}
+
+.xui-sidebar-link-parent {
+  color: var(--xui-text);
+  font-weight: var(--xui-font-weight-semibold);
+}
+
+.xui-sidebar-link-parent > .bi:first-child {
+  color: var(--xui-primary-text);
+}
+
+.xui-sidebar-sublist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--xui-space-1);
+  margin: var(--xui-space-1) var(--xui-space-0) var(--xui-space-0) var(--xui-space-6);
+  padding: var(--xui-space-0) var(--xui-space-0) var(--xui-space-0) var(--xui-space-3);
+  list-style: none;
+  border-inline-start: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-sidebar-sublist .xui-sidebar-link {
+  min-block-size: var(--xui-size-control-sm);
+  padding-block: var(--xui-space-2);
+  font-size: var(--xui-font-size-sm);
+}
+
+.xui-sidebar-sub > summary:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+/* Mode rail: submenu dan panahnya disembunyikan, hanya ikon induk yang tampil. */
+.xui-sidebar-rail .xui-sidebar-sublist,
+.xui-sidebar-rail .xui-sidebar-caret {
+  display: none;
+}

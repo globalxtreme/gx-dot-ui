@@ -35,6 +35,28 @@
     </label>
   </fieldset>
 
+  <fieldset class="xui-choice-group xui-field xui-choice-group-2" aria-busy="true">
+    <legend>Tampilan default</legend>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohTampil" value="list" checked disabled>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">List</span>
+        <span class="xui-choice-card-text">Baris rapat, cocok untuk banyak tiket.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohTampil" value="board" disabled>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Board</span>
+        <span class="xui-choice-card-text">Kolom per status.</span>
+      </span>
+    </label>
+    <div class="xui-field-busy" role="status">
+      <span class="spinner-border spinner-sm" aria-hidden="true"></span>
+      <span>Menyimpan pilihan</span>
+    </div>
+  </fieldset>
+
   <fieldset class="xui-choice-group xui-field xui-choice-group-2 xui-choice-group-invalid" aria-describedby="choiceContohAksesError">
     <legend>Siapa yang boleh melihat<span class="xui-field-required" aria-hidden="true"> *</span></legend>
     <label class="xui-choice-card">

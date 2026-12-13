@@ -96,6 +96,7 @@ Atribut HTML lain, misalnya `id` dan `aria-label`, diteruskan ke elemen `<sectio
 
 ## Aksesibilitas
 
+- Keyboard: kartu biasa tidak menerima fokus. Card interactive menerima fokus dengan Tab dan dibuka dengan Enter. Tombol lipat di kepala kartu dibuka dan ditutup dengan Enter atau Spasi.
 - Judul memakai `<h3>`. Sesuaikan tingkat judul dengan urutan judul halaman jika menulis HTML sendiri.
 - Card interactive harus berupa satu `<a>` atau `<button>`. Jangan menaruh tombol lain di dalamnya.
 - Saat loading, wadah diberi `aria-busy="true"` dan ada teks tersembunyi "Memuat".

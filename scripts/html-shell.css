@@ -62,3 +62,12 @@
   .doc-brand { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .doc-sidebar { transition: none; } }
+
+/* Tautan "Yang baru" di bilah atas dan kartu rilis di bagian Yang Baru. */
+.doc-version { text-decoration: none; }
+.doc-whatsnew { display: inline-flex; align-items: center; gap: var(--xui-space-2); font-size: var(--xui-font-size-sm); font-weight: var(--xui-font-weight-semibold); color: var(--xui-text); text-decoration: none; }
+.doc-whatsnew i { color: var(--xui-accent-text); }
+.doc-whatsnew:hover { text-decoration: underline; }
+.doc-release { scroll-margin-top: 5rem; }
+.doc-main .doc-release .xui-card-title { margin: var(--xui-space-0); font-size: var(--xui-font-size-lg); }
+.doc-release .xui-release-list { margin-block-end: var(--xui-space-0); }

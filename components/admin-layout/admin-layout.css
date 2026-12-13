@@ -1,0 +1,131 @@
+/* Admin Layout. Kerangka aplikasi admin: menu samping setinggi layar, bilah atas, jejak lokasi, isi, dan kaki. */
+.xui-admin {
+  display: flex;
+  min-block-size: 100dvh;
+  background-color: var(--xui-bg-page);
+}
+
+.xui-admin-aside {
+  position: sticky;
+  inset-block-start: var(--xui-space-0);
+  display: none;
+  flex-direction: column;
+  flex-shrink: 0;
+  block-size: 100dvh;
+  background-color: var(--xui-bg-surface);
+  border-inline-end: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+@media (min-width: 1024px) {
+  .xui-admin-aside {
+    display: flex;
+  }
+}
+
+.xui-admin-aside > .xui-sidebar {
+  flex-grow: 1;
+  min-block-size: 0;
+  border-inline-end-width: var(--xui-border-width-none);
+}
+
+.xui-admin-brand {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--xui-space-4);
+  block-size: var(--xui-size-topbar);
+  padding-inline: var(--xui-space-7);
+  font-family: var(--xui-font-display);
+  font-size: var(--xui-font-size-lg);
+  font-weight: var(--xui-font-weight-extrabold);
+  color: var(--xui-text);
+  text-decoration: none;
+  border-block-end: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-admin-brand:focus-visible {
+  outline: var(--xui-border-width-focus) solid var(--xui-focus-ring);
+  outline-offset: calc(var(--xui-border-width-focus) * -1);
+}
+
+.xui-admin-brand .xui-logo {
+  flex-shrink: 0;
+  font-size: var(--xui-size-icon-lg);
+}
+
+.xui-admin-brand-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Menu ringkas: hanya ikon, nama aplikasi disembunyikan. */
+.xui-admin-collapsed .xui-admin-brand {
+  justify-content: center;
+  padding-inline: var(--xui-space-0);
+}
+
+.xui-admin-collapsed .xui-admin-brand-name {
+  position: absolute;
+  inline-size: var(--xui-border-width-thin);
+  block-size: var(--xui-border-width-thin);
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.xui-admin-main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-inline-size: 0;
+}
+
+.xui-admin-topbar {
+  position: sticky;
+  inset-block-start: var(--xui-space-0);
+  z-index: var(--xui-z-sticky);
+}
+
+.xui-admin-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.xui-admin-crumbs {
+  padding: var(--xui-space-5) var(--xui-grid-page-padding) var(--xui-space-0);
+}
+
+.xui-admin-crumbs + .xui-page {
+  padding-block-start: var(--xui-space-4);
+}
+
+.xui-admin-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xui-space-4);
+  padding: var(--xui-space-5) var(--xui-grid-page-padding);
+  font-size: var(--xui-font-size-sm);
+  color: var(--xui-text-muted);
+  background-color: var(--xui-bg-surface);
+  border-block-start: var(--xui-border-width-thin) solid var(--xui-border);
+}
+
+.xui-admin-footer-end {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contoh di dokumen: tidak setinggi layar. */
+.xui-admin.xui-preview-short,
+.xui-admin.xui-preview-short .xui-admin-aside {
+  min-block-size: 0;
+  block-size: auto;
+}
+
+.xui-admin-drawer .xui-sidebar {
+  inline-size: 100%;
+  padding: var(--xui-space-0);
+  border-inline-end-width: var(--xui-border-width-none);
+}

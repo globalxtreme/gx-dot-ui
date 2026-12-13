@@ -69,7 +69,7 @@ export type IconButtonShape = 'circle' | 'square';
 export type IconButtonProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children' | 'aria-label'> & {
   /** Nama tombol untuk pembaca layar, misalnya "Ubah Abdillah Azmi". Wajib karena tombol tidak punya teks. */
   label: string;
-  /** Elemen ikon. */
+  /** Nama ikon Bootstrap Icons tanpa awalan "bi-" (misalnya "pencil"), atau elemen ikon sendiri. */
   icon: ReactNode;
   /** Warna. Default: neutral. */
   tone?: IconButtonTone;
@@ -103,7 +103,7 @@ export function IconButton({ label, icon, tone = 'neutral', shape = 'circle', si
       disabled={disabled || loading}
       {...rest}
     >
-      {loading ? <span className="spinner-border spinner-sm" aria-hidden="true" /> : icon}
+      {loading ? <span className="spinner-border spinner-sm" aria-hidden="true" /> : typeof icon === 'string' ? <i className={`bi bi-${icon}`} aria-hidden="true" /> : icon}
     </button>
   );
 }

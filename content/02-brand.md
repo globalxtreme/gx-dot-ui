@@ -53,7 +53,7 @@ Aturan pemakaian:
 5. Di Navbar, pakai ikon diikuti nama aplikasi. Di halaman login, pakai wordmark.
 6. Tinggi wordmark paling besar 51px, karena file PNG-nya setinggi 103 piksel. Untuk ukuran lebih besar, minta file vektor ke tim merek.
 
-> ASUMSI: aturan nomor 2 sampai 5 adalah praktik umum pemakaian logo. Dokumen merek hanya menunjukkan variasi logonya. Wordmark hanya tersedia sebagai PNG, belum sebagai vektor.
+> Ketetapan: aturan nomor 2 sampai 5 adalah praktik umum pemakaian logo. Dokumen merek hanya menunjukkan variasi logonya. Wordmark hanya tersedia sebagai PNG, belum sebagai vektor.
 
 # Warna merek
 

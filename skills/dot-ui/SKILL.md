@@ -13,7 +13,8 @@ Skill ini berisi cara kerja untuk menulis antarmuka dengan DoT UI. Ikuti urutann
 2. Pilih komponen yang sudah ada untuk setiap bagian antarmuka yang diminta. Hanya pakai komponen berstatus `stable`. Untuk detail satu komponen, baca `spec.md` di path yang tertulis di indeks.
 3. Untuk jarak, warna, dan ukuran di luar komponen, pakai token. Daftar token ada di `references/tokens.md`.
 4. Susun halaman dengan utilitas tata letak Bootstrap 6 (`vstack`, `hstack`, `row`, `gap-*`, awalan breakpoint seperti `md:`). Sintaks yang benar ada di `references/bootstrap6.md`. Contoh halaman utuh ada di `references/recipes.md`.
-5. Jalankan checklist akhir di bagian bawah file ini sebelum menyerahkan hasil.
+5. Jika diminta membuat aplikasi admin baru dari nol, jangan menyusun kerangka sendiri. Pakai Template Admin. Caranya ada di `references/recipes.md`, mulai dari judul "Apa itu Template Admin" sampai "Aturan template".
+6. Jalankan checklist akhir di bagian bawah file ini sebelum menyerahkan hasil.
 
 ## Aturan wajib
 

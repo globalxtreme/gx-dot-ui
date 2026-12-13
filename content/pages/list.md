@@ -6,7 +6,7 @@ Susunan dari atas ke bawah:
 
 1. Page Hero berisi label kecil, judul, keterangan, dan tombol pil. Tombol utama hanya satu, yaitu "Pengguna baru".
 2. Card dengan judul "Anggota tim" dan jumlah data.
-3. Bilah alat `div.xui-toolbar`: kotak cari di kiri (`xui-toolbar-grow`), Select di kanan (`xui-toolbar-end`).
+3. Bilah alat `div.xui-toolbar`: kotak cari di kiri selebar 416px (`xui-toolbar-search`), Select di kanan (`xui-toolbar-end`).
 4. Table. Kolom pertama memakai `div.xui-table-user` (Avatar, nama, email). Kolom terakhir memakai `div.xui-table-actions` berisi IconButton.
 5. Pagination.
 
@@ -41,7 +41,7 @@ Kode HTML:
     </header>
     <div class="card-body vstack gap-4">
       <div class="xui-toolbar">
-        <div class="form-field xui-field xui-toolbar-grow">
+        <div class="form-field xui-field xui-toolbar-search">
           <label for="penggunaCari" class="form-label visually-hidden">Cari pengguna</label>
           <div class="xui-search">
             <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
@@ -216,7 +216,7 @@ export function HalamanPengguna({ onUbah, onHapus, onBaru }: { onUbah: (id: stri
       <Card title="Anggota tim" subtitle={`${hasil.length} pengguna · ${role === 'semua' ? 'Semua role' : role}`}>
         <div className="vstack gap-4">
           <div className="xui-toolbar">
-            <SearchInput className="xui-toolbar-grow" label="Cari pengguna" placeholder="Cari nama, email, atau username" value={cari} onChange={(nilai) => { setCari(nilai); setHalaman(1); }} />
+            <SearchInput className="xui-toolbar-search" label="Cari pengguna" placeholder="Cari nama, email, atau username" value={cari} onChange={(nilai) => { setCari(nilai); setHalaman(1); }} />
             <div className="xui-toolbar-end">
               <Select label="Role" hideLabel options={PILIHAN_ROLE} value={role} onChange={(nilai) => { setRole(nilai); setHalaman(1); }} />
               <Select label="Baris per halaman" hideLabel options={PILIHAN_BARIS} value={baris} onChange={(nilai) => { setBaris(nilai); setHalaman(1); }} />

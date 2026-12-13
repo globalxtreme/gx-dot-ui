@@ -119,6 +119,7 @@ Komponen `Toast` (satu kotak, tanpa pewaktu) menerima `tone`, `title`, `children
 
 ## Aksesibilitas
 
+- Keyboard: Toast tidak merebut fokus. Tombol tutup dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian info dan success memakai `role="status"`. Varian warning dan danger memakai `role="alert"`.
 - `aria-atomic="true"` membuat pembaca layar membacakan seluruh isi toast.
 - Toast tidak boleh menjadi satu-satunya tempat informasi penting, karena bisa hilang sebelum terbaca.

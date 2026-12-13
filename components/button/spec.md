@@ -120,7 +120,7 @@ Props `IconButton`:
 | Prop | Tipe | Default | Keterangan |
 | --- | --- | --- | --- |
 | `label` | `string` | wajib | Nama tombol untuk pembaca layar. |
-| `icon` | `ReactNode` | wajib | Elemen ikon. |
+| `icon` | `ReactNode` | wajib | Nama ikon Bootstrap Icons tanpa awalan `bi-`, misalnya `"pencil"`. Boleh juga elemen ikon sendiri. |
 | `tone` | `'neutral' \| 'danger' \| 'primary'` | `'neutral'` | Warna. |
 | `shape` | `'circle' \| 'square'` | `'circle'` | Bentuk. |
 | `size` | `'sm' \| 'md'` | `'sm'` | 32px atau 38px. |

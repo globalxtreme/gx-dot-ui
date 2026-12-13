@@ -65,13 +65,29 @@ Batas komponen yang sudah dibuat:
 
 Untuk menambah komponen, ikuti alur "Menambah komponen baru" di `CONTRIBUTING.md`.
 
-# Daftar ASUMSI
+# Selisih contoh halaman dengan screenshot
 
-ASUMSI adalah nilai yang tidak terlihat di PPT maupun screenshot. Nilainya dipilih dengan alasan tertulis. Setiap asumsi perlu dikonfirmasi oleh tim desain.
+Hasil audit 0.7.1. Contoh halaman sengaja lebih pendek dari screenshot supaya mudah dibaca. Susunan, warna, dan ukurannya sama. Selisih yang masih ada:
 
-Asumsi umum:
+| Halaman | Selisih | Alasan |
+| --- | --- | --- |
+| Semua halaman | Jumlah baris, kartu, dan butir lebih sedikit. | Contoh cukup menunjukkan pola. Data asli datang dari API. |
+| Semua halaman | Teks Bahasa Indonesia. | Ketetapan 20. |
+| Analitik | Screenshot punya 6 kartu angka dan tombol mata serta perbesar di kepala kartu. Contoh punya 3 kartu dan tombol lipat. | Pola kartunya sama. Tambah kartu dan tombol lewat prop `actions` di Card. |
+| Analitik | Spanduk di screenshot punya cahaya emas bulat di kanan atas. Contoh memakai gradasi lurus. | Cahaya bulat butuh nilai posisi dan ukuran yang tidak bisa diukur pasti dari screenshot. |
+| Kotak masuk tiket | Di screenshot, pilihan rentang tanggal dan kotak cari ada di dua kartu terpisah. Contoh menggabungkannya di satu kartu. | Satu kartu lebih ringkas. Pisahkan jika halaman butuh. |
+| Kotak masuk tiket | Kolom tiket di screenshot berisi banyak label (wilayah, bahasa, VIP). Contoh hanya berisi kode tiket dan pelanggan. | Label tambahan memakai Badge, polanya sama. |
+| Notifikasi | Contoh memberi latar krem pada butir yang belum dibaca. Screenshot tidak menunjukkan butir belum dibaca. | Ketetapan DoT UI. Latar mengikuti warna `--xui-primary-subtle`. |
+| Profil | Rincian akun di screenshot ditulis bertumpuk (label di atas nilai). Contoh memakai dua kolom (`xui-definition`). | Dua kolom lebih mudah dipindai. Bisa diganti dengan susunan bertumpuk. |
+| Login | Hiasan orbit di panel kanan disederhanakan. | Butuh file ilustrasi asli dari tim desain. |
 
-| No | Asumsi | Alasan |
+# Daftar Ketetapan
+
+Ketetapan adalah nilai yang tidak terlihat di PPT maupun screenshot, lalu ditetapkan sebagai standar DoT UI. Alasan setiap ketetapan ditulis di tabel. Untuk mengubahnya, ikuti alur di `CONTRIBUTING.md`.
+
+Ketetapan umum:
+
+| No | Ketetapan | Alasan |
 | --- | --- | --- |
 | 1 | Seluruh mode gelap | Referensi hanya menunjukkan mode terang, kecuali panel gelap di halaman login. Warna gelap diturunkan dari warna panel login (`#0B1020` sampai `#13192C`). |
 | 2 | Set ikon Bootstrap Icons | Nama set ikon di screenshot tidak bisa dipastikan. |
@@ -96,6 +112,6 @@ Asumsi umum:
 | 21 | Tampilan tanggal terpilih dan pita rentang di kalender Date Range | Screenshot kalender hanya menunjukkan kalender kosong dengan hari ini. Tanggal terpilih dibuat lingkaran emas penuh dan tanggal di antaranya diberi pita krem, mengikuti warna tombol utama dan latar hari ini. |
 | 22 | Kalender dibuka untuk kotak awal dulu, lalu pindah sendiri ke kotak akhir | Screenshot tidak menunjukkan urutan. Pola ini mengurangi satu klik. |
 
-Asumsi per token, dibangkitkan otomatis dari `tokens/tokens.json`:
+Ketetapan per token, dibangkitkan otomatis dari `tokens/tokens.json`:
 
-<!-- build:asumsi -->
+<!-- build:ketetapan -->

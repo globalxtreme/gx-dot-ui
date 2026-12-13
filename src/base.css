@@ -331,6 +331,12 @@ h1, h2, h3, h4, h5, h6 {
   min-width: 0;
 }
 
+/* Kotak cari dengan lebar tetap, seperti di halaman pengguna. */
+.xui-toolbar > .xui-toolbar-search {
+  flex: 0 1 var(--xui-size-form);
+  min-width: 0;
+}
+
 .xui-toolbar > .xui-toolbar-end {
   display: flex;
   flex-wrap: wrap;

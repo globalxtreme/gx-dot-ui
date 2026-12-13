@@ -96,6 +96,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Badge hanya teks, jadi tidak menerima fokus. Jika Badge berada di dalam tombol, ikuti aturan keyboard tombol.
 - Arti status harus ada di teks, bukan hanya di warna. Tulis "Terlambat", jangan hanya kotak merah.
 - Badge berisi angka perlu konteks untuk pembaca layar. Tambahkan teks tersembunyi, misalnya `<span class="visually-hidden">pesan baru</span>`.
 - Pasangan warna teks dan latar varian subtle sudah lolos kontras 4,5:1.

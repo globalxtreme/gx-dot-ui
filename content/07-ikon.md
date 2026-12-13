@@ -2,7 +2,7 @@
 
 DoT UI memakai Bootstrap Icons versi {{icons}}. Ikon dimuat sebagai font. Setiap ikon ditulis sebagai elemen `<i>` dengan dua class: `bi` dan `bi-<nama>`.
 
-> ASUMSI: screenshot menunjukkan ikon bergaya garis tipis, tetapi nama set ikonnya tidak bisa dipastikan. Bootstrap Icons dipilih karena gayanya mirip, resmi dari tim Bootstrap, dan berlisensi MIT.
+> Ketetapan: screenshot menunjukkan ikon bergaya garis tipis, tetapi nama set ikonnya tidak bisa dipastikan. Bootstrap Icons dipilih karena gayanya mirip, resmi dari tim Bootstrap, dan berlisensi MIT.
 
 ```html
 <div class="hstack gap-4 fs-xl">

@@ -1,7 +1,7 @@
 <!-- HASIL BUILD. Jangan diedit manual. Ubah sumbernya lalu jalankan: npm run docs:build -->
 # DoT UI Design System
 
-Versi DoT UI: 0.7.0. Bootstrap: 6.0.0-alpha.2. React: 19.3.1. Vite: 8.4.2. TypeScript: 7.0.2.
+Versi DoT UI: 0.9.0. Bootstrap: 6.0.0-alpha.2. React: 19.3.1. Vite: 8.4.2. TypeScript: 7.0.2.
 
 ## Daftar isi
 
@@ -11,11 +11,13 @@ Versi DoT UI: 0.7.0. Bootstrap: 6.0.0-alpha.2. React: 19.3.1. Vite: 8.4.2. TypeS
 4. [Aturan Penamaan](#4-aturan-penamaan)
 5. [Komponen](#5-komponen)
 6. [Pola Layout dan Contoh Halaman](#6-pola-layout-dan-contoh-halaman)
-7. [Ikon dan Ilustrasi](#7-ikon-dan-ilustrasi)
-8. [Temuan Inkonsistensi dan Daftar ASUMSI](#8-temuan-inkonsistensi-dan-daftar-asumsi)
-9. [Risiko Alpha dan Cara Upgrade](#9-risiko-alpha-dan-cara-upgrade)
-10. [Panduan Implementasi](#10-panduan-implementasi)
-11. [Glosarium](#11-glosarium)
+7. [Template Admin](#7-template-admin)
+8. [Ikon dan Ilustrasi](#8-ikon-dan-ilustrasi)
+9. [Temuan Inkonsistensi dan Daftar Ketetapan](#9-temuan-inkonsistensi-dan-daftar-ketetapan)
+10. [Risiko Alpha dan Cara Upgrade](#10-risiko-alpha-dan-cara-upgrade)
+11. [Panduan Implementasi](#11-panduan-implementasi)
+12. [Glosarium](#12-glosarium)
+13. [Yang Baru](#13-yang-baru)
 
 ## 1. Pendahuluan
 
@@ -194,7 +196,7 @@ Aturan pemakaian:
 5. Di Navbar, pakai ikon diikuti nama aplikasi. Di halaman login, pakai wordmark.
 6. Tinggi wordmark paling besar 51px, karena file PNG-nya setinggi 103 piksel. Untuk ukuran lebih besar, minta file vektor ke tim merek.
 
-> ASUMSI: aturan nomor 2 sampai 5 adalah praktik umum pemakaian logo. Dokumen merek hanya menunjukkan variasi logonya. Wordmark hanya tersedia sebagai PNG, belum sebagai vektor.
+> Ketetapan: aturan nomor 2 sampai 5 adalah praktik umum pemakaian logo. Dokumen merek hanya menunjukkan variasi logonya. Wordmark hanya tersedia sebagai PNG, belum sebagai vektor.
 
 ### Warna merek
 
@@ -268,7 +270,7 @@ Kolom "Sumber" pada tabel berarti:
 
 - `PPT`: nilai dari dokumen merek.
 - `UI`: nilai diukur dari screenshot aplikasi.
-- `ASUMSI`: nilai tidak terlihat di referensi. Alasannya ada di kolom catatan.
+- `KETETAPAN`: nilai tidak terlihat di referensi dan ditetapkan sebagai standar DoT UI. Alasannya ada di kolom catatan.
 
 ### Warna primitive
 
@@ -280,8 +282,8 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-black` | `#000000` | PPT |  |
 | `--xui-color-yellow-500` | `#F9C900` | PPT | Kuning brand utama. |
 | `--xui-color-yellow-300` | `#FBD94D` | PPT | Tint resmi dari slide Tints & Shades. |
-| `--xui-color-yellow-600` | `#E0B500` | ASUMSI | Hover tombol utama. PPT tidak memberi shade gelap, jadi dibuat 10% lebih gelap dari yellow-500. |
-| `--xui-color-yellow-700` | `#C7A100` | ASUMSI | Active tombol utama. 20% lebih gelap dari yellow-500. |
+| `--xui-color-yellow-600` | `#E0B500` | KETETAPAN | Hover tombol utama. PPT tidak memberi shade gelap, jadi dibuat 10% lebih gelap dari yellow-500. |
+| `--xui-color-yellow-700` | `#C7A100` | KETETAPAN | Active tombol utama. 20% lebih gelap dari yellow-500. |
 | `--xui-color-yellow-200` | `#F8E7B5` | UI | Garis tepi banner judul. |
 | `--xui-color-yellow-100` | `#FFF8E7` | UI | Latar banner judul. |
 | `--xui-color-yellow-050` | `#FFFBEB` | UI | Latar kartu statistik kuning. |
@@ -297,44 +299,44 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-slate-200` | `#E2E8F0` | UI | Garis tepi kartu. |
 | `--xui-color-slate-300` | `#DBE2EA` | UI | Garis tepi input. |
 | `--xui-color-slate-400` | `#94A4B8` | UI |  |
-| `--xui-color-slate-450` | `#7E8EA2` | ASUMSI | Garis tepi kontrol form. Garis input di screenshot (slate-300) hanya 1.3:1, di bawah syarat 3:1 WCAG 1.4.11. |
+| `--xui-color-slate-450` | `#7E8EA2` | KETETAPAN | Garis tepi kontrol form. Garis input di screenshot (slate-300) hanya 1.3:1, di bawah syarat 3:1 WCAG 1.4.11. |
 | `--xui-color-slate-500` | `#64758B` | UI |  |
-| `--xui-color-slate-550` | `#5A6B82` | ASUMSI | Teks keterangan. slate-500 dari screenshot hanya 4.43:1 di atas latar halaman, jadi digelapkan sedikit agar lolos AA. |
+| `--xui-color-slate-550` | `#5A6B82` | KETETAPAN | Teks keterangan. slate-500 dari screenshot hanya 4.43:1 di atas latar halaman, jadi digelapkan sedikit agar lolos AA. |
 | `--xui-color-slate-600` | `#475569` | UI |  |
 | `--xui-color-slate-700` | `#334155` | UI |  |
 | `--xui-color-slate-900` | `#101827` | UI | Teks utama. |
 | `--xui-color-navy-700` | `#13192C` | UI | Panel gelap halaman login. |
-| `--xui-color-navy-750` | `#1B2238` | ASUMSI | Latar lembut mode gelap. Satu tingkat lebih terang dari navy-700. |
-| `--xui-color-navy-600` | `#2A3350` | ASUMSI | Garis tepi mode gelap. Tidak ada screenshot mode gelap penuh. |
+| `--xui-color-navy-750` | `#1B2238` | KETETAPAN | Latar lembut mode gelap. Satu tingkat lebih terang dari navy-700. |
+| `--xui-color-navy-600` | `#2A3350` | KETETAPAN | Garis tepi mode gelap. Tidak ada screenshot mode gelap penuh. |
 | `--xui-color-navy-800` | `#0E1324` | UI |  |
 | `--xui-color-navy-900` | `#0B1020` | UI |  |
 | `--xui-color-blue-050` | `#EFF6FF` | UI |  |
 | `--xui-color-blue-100` | `#E7F0FE` | UI | Latar input terisi otomatis. |
 | `--xui-color-blue-200` | `#BFDBFE` | UI |  |
-| `--xui-color-blue-300` | `#93B4F5` | ASUMSI | Teks info di mode gelap. Diturunkan dari blue-600. |
+| `--xui-color-blue-300` | `#93B4F5` | KETETAPAN | Teks info di mode gelap. Diturunkan dari blue-600. |
 | `--xui-color-blue-600` | `#2463EB` | UI |  |
 | `--xui-color-blue-700` | `#1C4ED8` | UI |  |
-| `--xui-color-blue-950` | `#14213F` | ASUMSI | Tint info mode gelap. |
+| `--xui-color-blue-950` | `#14213F` | KETETAPAN | Tint info mode gelap. |
 | `--xui-color-red-050` | `#FEF2F2` | UI |  |
 | `--xui-color-red-200` | `#FECACA` | UI |  |
-| `--xui-color-red-300` | `#F5A3A3` | ASUMSI | Teks bahaya di mode gelap. |
+| `--xui-color-red-300` | `#F5A3A3` | KETETAPAN | Teks bahaya di mode gelap. |
 | `--xui-color-red-600` | `#DC2625` | UI |  |
 | `--xui-color-red-700` | `#B91C1B` | UI |  |
-| `--xui-color-red-950` | `#3A1618` | ASUMSI | Tint bahaya mode gelap. |
+| `--xui-color-red-950` | `#3A1618` | KETETAPAN | Tint bahaya mode gelap. |
 | `--xui-color-green-050` | `#EFFDF4` | UI |  |
 | `--xui-color-green-200` | `#BBF7D0` | UI |  |
-| `--xui-color-green-300` | `#86E0A6` | ASUMSI | Teks sukses di mode gelap. |
+| `--xui-color-green-300` | `#86E0A6` | KETETAPAN | Teks sukses di mode gelap. |
 | `--xui-color-green-600` | `#16A34A` | UI |  |
-| `--xui-color-green-700` | `#15803D` | ASUMSI | Teks sukses. green-600 di atas tint hijau hanya 3:1, jadi dibuat lebih gelap agar lolos AA. |
-| `--xui-color-green-950` | `#11301F` | ASUMSI | Tint sukses mode gelap. |
+| `--xui-color-green-700` | `#15803D` | KETETAPAN | Teks sukses. green-600 di atas tint hijau hanya 3:1, jadi dibuat lebih gelap agar lolos AA. |
+| `--xui-color-green-950` | `#11301F` | KETETAPAN | Tint sukses mode gelap. |
 | `--xui-color-orange-050` | `#FFF7ED` | UI |  |
 | `--xui-color-orange-200` | `#FED7AA` | UI |  |
 | `--xui-color-orange-500` | `#F97315` | UI |  |
 | `--xui-color-orange-700` | `#C2410B` | UI |  |
-| `--xui-color-yellow-950` | `#352B05` | ASUMSI | Tint kuning mode gelap. |
+| `--xui-color-yellow-950` | `#352B05` | KETETAPAN | Tint kuning mode gelap. |
 | `--xui-color-gold-500` | `#EDC75B` | UI | Warna tombol utama di semua screenshot (Sign in, Save, New user, Search). |
-| `--xui-color-gold-600` | `#E3B947` | ASUMSI | Hover tombol utama. Tidak ada screenshot state hover, jadi dibuat sedikit lebih gelap dari gold-500. |
-| `--xui-color-gold-700` | `#D4A937` | ASUMSI | Active tombol utama. Tidak ada screenshot state ditekan. |
+| `--xui-color-gold-600` | `#E3B947` | KETETAPAN | Hover tombol utama. Tidak ada screenshot state hover, jadi dibuat sedikit lebih gelap dari gold-500. |
+| `--xui-color-gold-700` | `#D4A937` | KETETAPAN | Active tombol utama. Tidak ada screenshot state ditekan. |
 | `--xui-color-gold-400` | `#D0AC46` | UI | Garis tepi kartu pilihan yang terpilih. |
 | `--xui-color-gold-200` | `#FAEDC0` | UI | Latar pilihan terpilih di daftar Select. |
 | `--xui-color-gold-150` | `#F2E6AD` | UI | Latar avatar inisial. |
@@ -346,7 +348,7 @@ Warna mentah. Jangan dipakai langsung di komponen. Pakai warna semantic.
 | `--xui-color-slate-250` | `#E8EAF0` | UI | Garis tepi kartu, input, dan baris tabel di GX CS Connect. |
 | `--xui-color-rose-800` | `#92243B` | UI | Judul panel tindak lanjut. |
 | `--xui-color-gold-250` | `#F5ECD3` | UI | Garis tepi banner kepala halaman. |
-| `--xui-color-navy-650` | `#3A3418` | ASUMSI | Garis tepi banner di mode gelap. Tidak ada screenshot mode gelap. |
+| `--xui-color-navy-650` | `#3A3418` | KETETAPAN | Garis tepi banner di mode gelap. Tidak ada screenshot mode gelap. |
 
 ### Warna semantic
 
@@ -357,19 +359,19 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-bg-page` | `var(--xui-color-slate-050)` = `#F6F8FC` | `var(--xui-color-navy-900)` = `#0B1020` | UI | Latar halaman. |
 | `--xui-bg-surface` | `var(--xui-color-white)` = `#FFFFFF` | `var(--xui-color-navy-700)` = `#13192C` | UI | Latar kartu, dialog, menu. Nilai dark dari panel login. |
 | `--xui-bg-subtle` | `var(--xui-color-slate-025)` = `#F8FAFC` | `var(--xui-color-navy-800)` = `#0E1324` | UI | Latar kepala tabel. |
-| `--xui-bg-muted` | `var(--xui-color-slate-100)` = `#F1F5F9` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Latar chip netral, input nonaktif, hover baris. Nilai dark ASUMSI. |
+| `--xui-bg-muted` | `var(--xui-color-slate-100)` = `#F1F5F9` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Latar chip netral, input nonaktif, hover baris. Nilai dark ditetapkan DoT UI. |
 | `--xui-bg-inverse` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-100)` = `#F1F5F9` | UI | Latar tooltip dan segmen aktif gelap. |
 | `--xui-text` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-100)` = `#F1F5F9` | UI | Teks utama. |
 | `--xui-text-secondary` | `var(--xui-color-slate-600)` = `#475569` | `var(--xui-color-slate-200)` = `#E2E8F0` | UI | Teks pendukung. |
-| `--xui-text-muted` | `var(--xui-color-slate-550)` = `#5A6B82` | `var(--xui-color-slate-400)` = `#94A4B8` | ASUMSI | Teks keterangan dan placeholder. Lihat catatan slate-550. |
+| `--xui-text-muted` | `var(--xui-color-slate-550)` = `#5A6B82` | `var(--xui-color-slate-400)` = `#94A4B8` | KETETAPAN | Teks keterangan dan placeholder. Lihat catatan slate-550. |
 | `--xui-text-inverse` | `var(--xui-color-white)` = `#FFFFFF` | `var(--xui-color-slate-900)` = `#101827` | UI | Teks di atas bg-inverse. |
-| `--xui-border` | `var(--xui-color-slate-250)` = `#E8EAF0` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi umum. Nilai dark ASUMSI. |
+| `--xui-border` | `var(--xui-color-slate-250)` = `#E8EAF0` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi umum. Nilai dark ditetapkan DoT UI. |
 | `--xui-border-subtle` | `var(--xui-color-slate-150)` = `#EEF2F6` | `var(--xui-color-navy-750)` = `#1B2238` | UI | Garis pemisah baris. |
 | `--xui-border-strong` | `var(--xui-color-slate-300)` = `#DBE2EA` | `var(--xui-color-slate-500)` = `#64758B` | UI | Garis tepi input. |
 | `--xui-border-control` | `var(--xui-color-slate-300)` = `#DBE2EA` | `var(--xui-color-navy-600)` = `#2A3350` | UI | Garis tepi kontrol form. Mengikuti screenshot. Kontrasnya di bawah 3:1, lihat Temuan Inkonsistensi. |
 | `--xui-primary` | `var(--xui-color-gold-500)` = `#EDC75B` | `var(--xui-color-gold-500)` = `#EDC75B` | UI | Warna tombol utama. Diukur dari screenshot. Kuning brand PPT tetap ada di color.yellow-500. |
-| `--xui-primary-hover` | `var(--xui-color-gold-600)` = `#E3B947` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | PPT tidak mendefinisikan state hover. |
-| `--xui-primary-active` | `var(--xui-color-gold-700)` = `#D4A937` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | PPT tidak mendefinisikan state active. |
+| `--xui-primary-hover` | `var(--xui-color-gold-600)` = `#E3B947` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | PPT tidak mendefinisikan state hover. |
+| `--xui-primary-active` | `var(--xui-color-gold-700)` = `#D4A937` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | PPT tidak mendefinisikan state active. |
 | `--xui-primary-contrast` | `var(--xui-color-slate-900)` = `#101827` | `var(--xui-color-slate-900)` = `#101827` | UI | Teks di atas tombol utama. |
 | `--xui-primary-subtle` | `var(--xui-color-gold-100)` = `#FDF6DC` | `var(--xui-color-yellow-950)` = `#352B05` | UI | Latar banner dan item terpilih. |
 | `--xui-primary-muted` | `var(--xui-color-gold-200)` = `#FAEDC0` | `var(--xui-color-yellow-950)` = `#352B05` | UI | Latar pilihan terpilih di daftar Select dan Combobox. |
@@ -380,7 +382,7 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-success` | `var(--xui-color-green-600)` = `#16A34A` | `var(--xui-color-green-600)` = `#16A34A` | UI |  |
 | `--xui-success-subtle` | `var(--xui-color-green-050)` = `#EFFDF4` | `var(--xui-color-green-950)` = `#11301F` | UI |  |
 | `--xui-success-border` | `var(--xui-color-green-200)` = `#BBF7D0` | `var(--xui-color-green-700)` = `#15803D` | UI |  |
-| `--xui-success-text` | `var(--xui-color-green-700)` = `#15803D` | `var(--xui-color-green-300)` = `#86E0A6` | ASUMSI | Lihat catatan green-700. |
+| `--xui-success-text` | `var(--xui-color-green-700)` = `#15803D` | `var(--xui-color-green-300)` = `#86E0A6` | KETETAPAN | Lihat catatan green-700. |
 | `--xui-danger` | `var(--xui-color-red-600)` = `#DC2625` | `var(--xui-color-red-600)` = `#DC2625` | UI |  |
 | `--xui-danger-hover` | `var(--xui-color-red-700)` = `#B91C1B` | `var(--xui-color-red-700)` = `#B91C1B` | UI |  |
 | `--xui-danger-subtle` | `var(--xui-color-red-050)` = `#FEF2F2` | `var(--xui-color-red-950)` = `#3A1618` | UI |  |
@@ -396,7 +398,7 @@ Warna berdasarkan fungsi. Setiap token punya nilai light dan dark. Inilah yang d
 | `--xui-info-text` | `var(--xui-color-blue-700)` = `#1C4ED8` | `var(--xui-color-blue-300)` = `#93B4F5` | UI |  |
 | `--xui-accent-subtle` | `var(--xui-color-indigo-050)` = `#EFF2FE` | `var(--xui-color-blue-950)` = `#14213F` | UI | Latar chip filter dan tab pil yang aktif. |
 | `--xui-accent-text` | `var(--xui-color-indigo-600)` = `#4138C2` | `var(--xui-color-blue-300)` = `#93B4F5` | UI | Teks chip filter yang aktif. |
-| `--xui-focus-ring` | `var(--xui-color-amber-700)` = `#8A5A00` | `var(--xui-color-yellow-300)` = `#FBD94D` | ASUMSI | Cincin fokus harus kontras 3:1 dengan latar. Kuning brand di atas putih tidak cukup, jadi dipakai amber gelap. |
+| `--xui-focus-ring` | `var(--xui-color-amber-700)` = `#8A5A00` | `var(--xui-color-yellow-300)` = `#FBD94D` | KETETAPAN | Cincin fokus harus kontras 3:1 dengan latar. Kuning brand di atas putih tidak cukup, jadi dipakai amber gelap. |
 | `--xui-backdrop` | `var(--xui-color-navy-900)` = `#0B1020` | `var(--xui-color-black)` = `#000000` | UI | Lapisan gelap di belakang dialog. Dipakai dengan opacity. |
 
 ### Gradien brand
@@ -405,7 +407,7 @@ Tiga gradien resmi dari PPT. Hanya untuk ilustrasi dan banner pemasaran, bukan u
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-gradient-brand-1` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-1))` | PPT | Arah 135deg ASUMSI. PPT hanya menulis dua warna ujung. |
+| `--xui-gradient-brand-1` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-1))` | PPT | Arah 135deg ditetapkan DoT UI. PPT hanya menulis dua warna ujung. |
 | `--xui-gradient-brand-2` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-2))` | PPT |  |
 | `--xui-gradient-brand-3` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-3))` | PPT |  |
 | `--xui-gradient-hero` | `linear-gradient(100deg, var(--xui-bg-surface), var(--xui-primary-subtle))` | UI | Banner judul halaman: putih ke kuning muda. |
@@ -416,9 +418,9 @@ Font PPT ada di urutan pertama. Keduanya berlisensi komersial, jadi browser mema
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-font-display` | `'Neue Haas Grotesk Display', 'Manrope', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope ASUMSI: tampak dipakai di screenshot Project Connect. |
-| `--xui-font-body` | `'Nimbus Sans', 'Manrope', 'Inter', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope dan Inter ASUMSI dari screenshot. |
-| `--xui-font-mono` | `ui-monospace, 'SF Mono', Menlo, Consolas, monospace` | ASUMSI | Kode tiket di screenshot memakai font monospace. Namanya tidak terbaca. |
+| `--xui-font-display` | `'Neue Haas Grotesk Display', 'Manrope', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope ditetapkan DoT UI: tampak dipakai di screenshot Project Connect. |
+| `--xui-font-body` | `'Nimbus Sans', 'Manrope', 'Inter', 'Helvetica Neue', Arial, sans-serif` | PPT | Fallback Manrope dan Inter ditetapkan dari screenshot. |
+| `--xui-font-mono` | `ui-monospace, 'SF Mono', Menlo, Consolas, monospace` | KETETAPAN | Kode tiket di screenshot memakai font monospace. Namanya tidak terbaca. |
 
 ### Tipografi: skala ukuran
 
@@ -453,9 +455,9 @@ Jarak antar baris teks.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-line-height-tight` | `1.2` | ASUMSI | Untuk judul. Tidak bisa diukur pasti dari screenshot. |
-| `--xui-line-height-snug` | `1.4` | ASUMSI | Untuk teks kecil. |
-| `--xui-line-height-normal` | `1.5` | ASUMSI | Untuk teks isi. Sama dengan bawaan Bootstrap 6. |
+| `--xui-line-height-tight` | `1.2` | KETETAPAN | Untuk judul. Tidak bisa diukur pasti dari screenshot. |
+| `--xui-line-height-snug` | `1.4` | KETETAPAN | Untuk teks kecil. |
+| `--xui-line-height-normal` | `1.5` | KETETAPAN | Untuk teks isi. Sama dengan bawaan Bootstrap 6. |
 
 ### Tipografi: letter-spacing
 
@@ -464,7 +466,7 @@ Jarak antar huruf.
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
 | `--xui-letter-spacing-normal` | `0` | UI |  |
-| `--xui-letter-spacing-wide` | `0.08em` | ASUMSI | Label kecil huruf besar di screenshot tampak renggang. Nilai persisnya tidak terukur. |
+| `--xui-letter-spacing-wide` | `0.08em` | KETETAPAN | Label kecil huruf besar di screenshot tampak renggang. Nilai persisnya tidak terukur. |
 
 ### Spacing
 
@@ -481,9 +483,9 @@ Jarak antar elemen. Kelipatan 4px.
 | `--xui-space-6` | `1.25rem` | UI | 20px |
 | `--xui-space-7` | `1.5rem` | UI | 24px. Padding halaman dan kartu. |
 | `--xui-space-8` | `2rem` | UI | 32px |
-| `--xui-space-9` | `2.5rem` | ASUMSI | 40px. Melengkapi skala. |
-| `--xui-space-10` | `3rem` | ASUMSI | 48px. Melengkapi skala. |
-| `--xui-space-11` | `4rem` | ASUMSI | 64px. Melengkapi skala. |
+| `--xui-space-9` | `2.5rem` | KETETAPAN | 40px. Melengkapi skala. |
+| `--xui-space-10` | `3rem` | KETETAPAN | 48px. Melengkapi skala. |
+| `--xui-space-11` | `4rem` | KETETAPAN | 64px. Melengkapi skala. |
 
 ### Ukuran kontrol dan layout
 
@@ -546,7 +548,7 @@ Tebal garis tepi.
 | `--xui-border-width-none` | `0` | UI |  |
 | `--xui-border-width-thin` | `1px` | UI | Semua garis tepi di screenshot 1px. |
 | `--xui-border-width-thick` | `2px` | UI | Garis aksen kiri grup dan kartu kanban. |
-| `--xui-border-width-focus` | `3px` | ASUMSI | Tebal cincin fokus. Sama dengan bawaan Bootstrap 6. |
+| `--xui-border-width-focus` | `3px` | KETETAPAN | Tebal cincin fokus. Sama dengan bawaan Bootstrap 6. |
 
 ### Z-index
 
@@ -554,15 +556,15 @@ Urutan tumpukan. Nilainya sama dengan Bootstrap 6 supaya tidak bentrok.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-z-base` | `0` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-menu` | `1000` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-sticky` | `1010` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-fixed` | `1020` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-drawer` | `1030` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-dialog` | `1040` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-popover` | `1050` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-tooltip` | `1060` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-z-toast` | `1070` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-z-base` | `0` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-menu` | `1000` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-sticky` | `1010` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-fixed` | `1020` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-drawer` | `1030` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-dialog` | `1040` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-popover` | `1050` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-tooltip` | `1060` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-z-toast` | `1070` | KETETAPAN | Mengikuti Bootstrap 6. |
 
 ### Breakpoint dan grid
 
@@ -570,11 +572,11 @@ Lebar layar tempat layout berubah. Sama dengan Bootstrap 6. Variabel CSS tidak b
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-breakpoint-sm` | `576px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-md` | `768px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-lg` | `1024px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-xl` | `1280px` | ASUMSI | Mengikuti Bootstrap 6. |
-| `--xui-breakpoint-2xl` | `1536px` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-sm` | `576px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-md` | `768px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-lg` | `1024px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-xl` | `1280px` | KETETAPAN | Mengikuti Bootstrap 6. |
+| `--xui-breakpoint-2xl` | `1536px` | KETETAPAN | Mengikuti Bootstrap 6. |
 
 ### Grid
 
@@ -582,22 +584,22 @@ Grid 12 kolom milik Bootstrap 6.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-grid-columns` | `12` | ASUMSI | Mengikuti Bootstrap 6. |
+| `--xui-grid-columns` | `12` | KETETAPAN | Mengikuti Bootstrap 6. |
 | `--xui-grid-gutter` | `1.5rem` | UI | 24px. Jarak antar kartu di dashboard sekitar 16 sampai 24px. |
 | `--xui-grid-page-padding` | `1.5rem` | UI | 24px. Terukur sekitar 22px. |
 
 ### Motion
 
-Durasi dan easing animasi. Screenshot tidak menunjukkan gerak, jadi semuanya ASUMSI.
+Durasi dan easing animasi. Screenshot tidak menunjukkan gerak, jadi semuanya ditetapkan sebagai standar DoT UI.
 
 | Variabel CSS | Nilai | Sumber | Catatan |
 | --- | --- | --- | --- |
-| `--xui-motion-duration-none` | `1ms` | ASUMSI | Dipakai saat pengguna meminta gerak dikurangi (prefers-reduced-motion). |
-| `--xui-motion-duration-fast` | `100ms` | ASUMSI | Hover dan focus. |
-| `--xui-motion-duration-base` | `150ms` | ASUMSI | Sama dengan transisi kontrol Bootstrap 6. |
-| `--xui-motion-duration-slow` | `250ms` | ASUMSI | Dialog, drawer, toast. |
-| `--xui-motion-ease-standard` | `cubic-bezier(0.2, 0, 0, 1)` | ASUMSI | Gerak umum. |
-| `--xui-motion-ease-overlay` | `cubic-bezier(0.22, 1, 0.36, 1)` | ASUMSI | Sama dengan overlay Bootstrap 6. |
+| `--xui-motion-duration-none` | `1ms` | KETETAPAN | Dipakai saat pengguna meminta gerak dikurangi (prefers-reduced-motion). |
+| `--xui-motion-duration-fast` | `100ms` | KETETAPAN | Hover dan focus. |
+| `--xui-motion-duration-base` | `150ms` | KETETAPAN | Sama dengan transisi kontrol Bootstrap 6. |
+| `--xui-motion-duration-slow` | `250ms` | KETETAPAN | Dialog, drawer, toast. |
+| `--xui-motion-ease-standard` | `cubic-bezier(0.2, 0, 0, 1)` | KETETAPAN | Gerak umum. |
+| `--xui-motion-ease-overlay` | `cubic-bezier(0.22, 1, 0.36, 1)` | KETETAPAN | Sama dengan overlay Bootstrap 6. |
 
 ### Opacity
 
@@ -809,21 +811,21 @@ Daftar komponen:
 
 | Komponen | React | Status | Versi | Kategori | Kegunaan | Path |
 | --- | --- | --- | --- | --- | --- | --- |
-| Button | `<Button>` | stable | 1.1.0 | Aksi | Button memicu satu aksi, misalnya menyimpan form atau membuka dialog. Satu layar sebaiknya hanya punya satu tombol primary. | `components/button` |
+| Button | `<Button>` | stable | 1.1.1 | Aksi | Button memicu satu aksi, misalnya menyimpan form atau membuka dialog. Satu layar sebaiknya hanya punya satu tombol primary. | `components/button` |
 | Input | `<Input>` | stable | 1.1.0 | Form | Input menerima satu baris teks dari pengguna, misalnya nama, email, atau password. Label, teks bantuan, dan pesan error sudah menjadi satu paket. | `components/input` |
 | Select | `<Select>` | stable | 2.0.0 | Form | Select membiarkan pengguna memilih satu nilai dari daftar. Tampilannya mengikuti screenshot "50 rows": tombol pemicu dengan panah, lalu daftar pilihan dengan centang pada pilihan aktif. Daftarnya dibuka oleh Menu Bootstrap 6. | `components/select` |
-| Checkbox | `<Checkbox>` | stable | 1.0.0 | Form | Checkbox dipakai untuk memilih nol, satu, atau beberapa pilihan sekaligus. Ia juga dipakai untuk satu persetujuan, misalnya "Saya setuju". | `components/checkbox` |
-| Radio | `<Radio>` | stable | 1.0.0 | Form | Radio dipakai untuk memilih tepat satu dari beberapa pilihan. Semua pilihan terlihat sekaligus, jadi pengguna mudah membandingkan. | `components/radio` |
-| Switch | `<Switch>` | stable | 1.1.0 | Form | Switch menyalakan atau mematikan satu pengaturan. Perubahannya langsung berlaku, tanpa tombol simpan. | `components/switch` |
-| Card | `<Card>` | stable | 1.0.0 | Tampilan data | Card adalah wadah putih bergaris tepi. Card mengelompokkan isi yang saling berhubungan, misalnya satu bagian form atau satu ringkasan data. | `components/card` |
+| Checkbox | `<Checkbox>` | stable | 1.1.0 | Form | Checkbox dipakai untuk memilih nol, satu, atau beberapa pilihan sekaligus. Ia juga dipakai untuk satu persetujuan, misalnya "Saya setuju". | `components/checkbox` |
+| Radio | `<Radio>` | stable | 1.0.1 | Form | Radio dipakai untuk memilih tepat satu dari beberapa pilihan. Semua pilihan terlihat sekaligus, jadi pengguna mudah membandingkan. | `components/radio` |
+| Switch | `<Switch>` | stable | 1.1.1 | Form | Switch menyalakan atau mematikan satu pengaturan. Perubahannya langsung berlaku, tanpa tombol simpan. | `components/switch` |
+| Card | `<Card>` | stable | 1.1.0 | Tampilan data | Card adalah wadah putih bergaris tepi. Card mengelompokkan isi yang saling berhubungan, misalnya satu bagian form atau satu ringkasan data. | `components/card` |
 | Modal | `<Modal>` | stable | 1.0.0 | Overlay | Modal adalah jendela kecil yang muncul di atas halaman. Halaman di belakangnya digelapkan dan tidak bisa diklik sampai Modal ditutup. Di Bootstrap 6 komponen ini bernama Dialog dan memakai elemen HTML `<dialog>`. | `components/modal` |
 | Table | `<Table>` | stable | 1.1.0 | Tampilan data | Table menampilkan banyak data dalam baris dan kolom supaya mudah dibandingkan. Contohnya daftar pengguna, daftar tiket, dan daftar tugas. | `components/table` |
 | Badge | `<Badge>` | stable | 1.1.0 | Tampilan data | Badge adalah label kecil. Badge memberi tahu status sebuah data, misalnya "Selesai" atau "Terlambat", atau menampilkan jumlah, misalnya jumlah notifikasi. | `components/badge` |
-| Alert | `<Alert>` | stable | 1.0.0 | Umpan balik | Alert adalah kotak pesan berwarna di dalam halaman. Alert memberi tahu hal penting yang berhubungan dengan isi di dekatnya, misalnya form gagal disimpan. | `components/alert` |
+| Alert | `<Alert>` | stable | 1.1.0 | Umpan balik | Alert adalah kotak pesan berwarna di dalam halaman. Alert memberi tahu hal penting yang berhubungan dengan isi di dekatnya, misalnya form gagal disimpan. | `components/alert` |
 | Toast | `<Toast>` | stable | 1.0.0 | Umpan balik | Toast adalah pemberitahuan kecil yang muncul di sudut kanan bawah layar lalu hilang sendiri. Toast memberi tahu hasil sebuah aksi tanpa mengganggu pekerjaan pengguna. | `components/toast` |
 | Tabs | `<Tabs>` | stable | 1.1.0 | Navigasi | Tabs membagi isi satu halaman menjadi beberapa panel. Hanya satu panel yang terlihat. Pengguna berpindah panel dengan mengklik nama tab. | `components/tabs` |
 | Navbar | `<Navbar>` | stable | 1.1.0 | Navigasi | Navbar adalah bilah di bagian paling atas halaman. Navbar menampilkan nama aplikasi, tautan ke bagian utama, dan aksi umum seperti notifikasi dan profil. | `components/navbar` |
-| Sidebar | `<Sidebar>` | stable | 1.0.0 | Navigasi | Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu terlalu banyak untuk Navbar, atau saat menu dikelompokkan. | `components/sidebar` |
+| Sidebar | `<Sidebar>` | stable | 1.1.1 | Navigasi | Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu terlalu banyak untuk Navbar, atau saat menu dikelompokkan. | `components/sidebar` |
 | Pagination | `<Pagination>` | stable | 2.0.0 | Navigasi | Pagination membagi daftar panjang menjadi beberapa halaman. Pengguna berpindah halaman dengan tombol nomor atau tombol panah. | `components/pagination` |
 | Tooltip | `<Tooltip>` | stable | 1.0.0 | Overlay | Tooltip adalah keterangan kecil berlatar gelap. Tooltip muncul saat kursor diam di atas sebuah elemen atau saat elemen itu mendapat fokus keyboard. | `components/tooltip` |
 | Empty State | `<EmptyState>` | stable | 1.0.0 | Umpan balik | Empty State mengisi ruang yang seharusnya berisi data, saat datanya belum ada. Empty State menjelaskan mengapa kosong dan apa yang bisa dilakukan berikutnya. | `components/empty-state` |
@@ -832,16 +834,16 @@ Daftar komponen:
 | Menu | `<Menu>` | stable | 1.0.0 | Overlay | Menu adalah daftar aksi yang muncul saat sebuah tombol diklik. Di Bootstrap 5 komponen ini bernama Dropdown. Di Bootstrap 6 namanya Menu. | `components/menu` |
 | Drawer | `<Drawer>` | stable | 1.0.0 | Overlay | Drawer adalah panel yang masuk dari sisi layar dan menutupi sebagian halaman. Di Bootstrap 5 komponen ini bernama Offcanvas. Di Bootstrap 6 namanya Drawer dan memakai elemen HTML `<dialog>`. | `components/drawer` |
 | Search Input | `<SearchInput>` | stable | 1.0.0 | Form | Search Input adalah kotak cari. Ada ikon kaca pembesar di kiri dan tombol hapus di kanan yang muncul setelah pengguna mengetik. | `components/search-input` |
-| Password Input | `<PasswordInput>` | stable | 1.0.0 | Form | Password Input menerima password. Isinya tersembunyi, dan ada tombol bergambar mata untuk menampilkannya sebentar. | `components/password-input` |
+| Password Input | `<PasswordInput>` | stable | 1.1.0 | Form | Password Input menerima password. Isinya tersembunyi, dan ada tombol bergambar mata untuk menampilkannya sebentar. | `components/password-input` |
 | Chip Filter | `<ChipFilter>` | stable | 1.1.0 | Form | Chip Filter adalah deretan pil kecil yang bisa ditekan. Setiap pil menyalakan atau mematikan satu saringan data, misalnya status tiket. | `components/chip-filter` |
 | Segmented Control | `<SegmentedControl>` | stable | 1.1.0 | Form | Segmented Control adalah bilah berisi dua sampai lima pilihan. Hanya satu pilihan yang aktif. Contohnya pengganti bahasa ID dan EN, atau rentang waktu 7 hari, 30 hari, dan 90 hari. | `components/segmented-control` |
 | Stat Card | `<StatCard>` | stable | 2.0.0 | Tampilan data | Stat Card menampilkan satu angka penting dengan labelnya, misalnya "Tiket terbuka: 128". Stat Card juga bisa menunjukkan apakah angka itu naik atau turun. | `components/stat-card` |
 | Page Hero | `<PageHero>` | stable | 2.0.0 | Navigasi | Page Hero adalah banner kepala halaman. Isinya label kecil, judul halaman, keterangan singkat, lalu tombol aksi di bawahnya. Bentuknya sama di setiap halaman pada screenshot: latar krem bergradasi, garis tepi tipis, dan ikon samar di pojok kanan bawah. | `components/page-hero` |
 | Choice Card | `<ChoiceCard>` | stable | 1.1.0 | Form | Choice Card adalah pilihan tunggal berbentuk kartu. Setiap kartu punya ikon, judul, dan penjelasan. Contohnya memilih jenis board di dialog "Board baru". | `components/choice-card` |
-| Accordion | `<Accordion>` | stable | 1.0.0 | Tampilan data | Accordion adalah daftar bagian yang bisa dibuka dan ditutup. Setiap bagian punya judul. Isi baru terlihat setelah judulnya diklik. Contohnya daftar pengaturan di System Settings. | `components/accordion` |
-| Activity Feed | `<ActivityFeed>` | stable | 1.0.0 | Tampilan data | Activity Feed adalah daftar kejadian yang diurutkan menurut waktu, dari yang terbaru. Dipakai untuk log aktivitas dan daftar notifikasi. | `components/activity-feed` |
+| Accordion | `<Accordion>` | stable | 1.1.0 | Tampilan data | Accordion adalah daftar bagian yang bisa dibuka dan ditutup. Setiap bagian punya judul. Isi baru terlihat setelah judulnya diklik. Contohnya daftar pengaturan di System Settings. | `components/accordion` |
+| Activity Feed | `<ActivityFeed>` | stable | 1.1.0 | Tampilan data | Activity Feed adalah daftar kejadian yang diurutkan menurut waktu, dari yang terbaru. Dipakai untuk log aktivitas dan daftar notifikasi. | `components/activity-feed` |
 | Combobox | `<Combobox>` | stable | 2.0.0 | Form | Combobox adalah kotak pilih yang bisa diketik. Pengguna mengetik beberapa huruf, lalu daftar pilihan menyempit. Combobox memudahkan memilih satu dari banyak pilihan. | `components/combobox` |
-| Date Range | `<DateRange>` | stable | 1.0.0 | Form | Date Range dipakai untuk memilih rentang tanggal: tanggal awal dan tanggal akhir. Contoh: periode laporan atau filter tanggal tiket. Kalendernya dibuat sendiri, bukan kalender bawaan browser, supaya tampilannya sama di semua browser dan sama dengan screenshot referensi. | `components/date-range` |
+| Date Range | `<DateRange>` | stable | 2.0.0 | Form | Date Range dipakai untuk memilih rentang tanggal: tanggal awal dan tanggal akhir. Contoh: periode laporan atau filter tanggal tiket. Kalendernya dibuat sendiri, bukan kalender bawaan browser, supaya tampilannya sama di semua browser dan sama dengan screenshot referensi. | `components/date-range` |
 | Chart Card | `<ChartCard>` | stable | 1.0.0 | Tampilan data | Chart Card menampilkan grafik batang sederhana di dalam Card. Grafik dibuat dengan CSS, tanpa pustaka grafik. Setiap batang punya label dan angka yang bisa dibaca. | `components/chart-card` |
 | Kanban | `<Kanban>` | stable | 1.0.0 | Tampilan data | Kanban adalah papan berisi beberapa kolom status, misalnya "Belum mulai", "Dikerjakan", dan "Selesai". Setiap tugas tampil sebagai kartu. Kartu dipindah ke kolom lain saat statusnya berubah. | `components/kanban` |
 | Calendar | `<Calendar>` | stable | 1.0.0 | Tampilan data | Calendar menampilkan satu bulan dalam bentuk kotak-kotak tanggal. Acara atau tugas ditaruh di tanggalnya. Pengguna bisa pindah bulan, memilih tanggal, dan membuka acara. | `components/calendar` |
@@ -849,11 +851,13 @@ Daftar komponen:
 | Logo | `<Logo>` | stable | 1.0.0 | Brand | Logo menampilkan logo resmi GlobalXtreme. Ada dua bentuk: wordmark (tulisan "globalxtreme" lengkap dengan slogan) dan ikon (bulatan saja). Logo otomatis memakai versi gelap di mode terang dan versi terang di mode gelap. | `components/logo` |
 | Profile Menu | `<ProfileMenu>` | stable | 1.0.0 | Navigasi | Profile Menu adalah tombol profil di ujung kanan Navbar beserta panel akun yang muncul saat tombol itu ditekan. Panelnya berisi identitas pengguna, dua ubin pintasan, daftar aksi akun, dan tombol keluar. Susunannya mengikuti screenshot menu profil. | `components/profile-menu` |
 | Board Table | `<BoardTable>` | stable | 1.0.0 | Tampilan data | Board Table adalah tabel tugas yang dibagi per grup, misalnya "Hari ini" dan "Minggu ini". Setiap baris bisa digeser (drag and drop, artinya tekan, tahan, lalu pindahkan) ke urutan lain atau ke grup lain. Susunannya mengikuti screenshot board "Daily Task". | `components/board-table` |
+| Breadcrumb | `<Breadcrumb>` | stable | 1.0.0 | Navigasi | Breadcrumb adalah jejak lokasi halaman. Isinya urutan halaman dari yang paling atas sampai halaman yang sedang dibuka, misalnya "Beranda > Manajemen > Pengguna". Pengguna bisa kembali ke halaman di atasnya dengan satu klik. | `components/breadcrumb` |
+| Admin Layout | `<AdminLayout>` | stable | 1.0.1 | Navigasi | Admin Layout adalah kerangka siap pakai untuk aplikasi admin. Isinya menu samping setinggi layar dengan nama aplikasi di atasnya, bilah atas berisi judul halaman, jejak lokasi (Breadcrumb), isi halaman, dan kaki halaman. Pola ini mirip template admin populer seperti AdminLTE, tetapi seluruh tampilannya memakai komponen dan token DoT UI. | `components/admin-layout` |
 
 
 ### Button
 
-Status: stable. Versi: 1.1.0. React: `<Button>`. Sumber: `components/button`.
+Status: stable. Versi: 1.1.1. React: `<Button>`. Sumber: `components/button`.
 
 #### Kegunaan
 
@@ -1009,7 +1013,7 @@ Props `IconButton`:
 | Prop | Tipe | Default | Keterangan |
 | --- | --- | --- | --- |
 | `label` | `string` | wajib | Nama tombol untuk pembaca layar. |
-| `icon` | `ReactNode` | wajib | Elemen ikon. |
+| `icon` | `ReactNode` | wajib | Nama ikon Bootstrap Icons tanpa awalan `bi-`, misalnya `"pencil"`. Boleh juga elemen ikon sendiri. |
 | `tone` | `'neutral' \| 'danger' \| 'primary'` | `'neutral'` | Warna. |
 | `shape` | `'circle' \| 'square'` | `'circle'` | Bentuk. |
 | `size` | `'sm' \| 'md'` | `'sm'` | 32px atau 38px. |
@@ -1131,6 +1135,14 @@ Input menerima satu baris teks dari pengguna, misalnya nama, email, atau passwor
     <div class="invalid-feedback d-block" id="inputContohUserError">Username sudah dipakai. Coba yang lain.</div>
   </div>
   <div class="form-field xui-field">
+    <label for="inputContohDomain" class="form-label">Subdomain</label>
+    <input type="text" class="form-control xui-input" id="inputContohDomain" value="tim-support" aria-busy="true">
+    <div class="xui-field-busy" role="status">
+      <span class="spinner-border spinner-sm" aria-hidden="true"></span>
+      <span>Memeriksa</span>
+    </div>
+  </div>
+  <div class="form-field xui-field">
     <label for="inputContohRole" class="form-label">Role</label>
     <input type="text" class="form-control xui-input" id="inputContohRole" value="Super Admin" disabled>
   </div>
@@ -1180,6 +1192,7 @@ Semua atribut `<input>` lain, misalnya `type`, `value`, `onChange`, `placeholder
 
 #### Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak, lalu ketik. Shift+Tab kembali ke kontrol sebelumnya.
 - Label terhubung ke kontrol lewat `for` dan `id`. Di React, `id` dibuat otomatis.
 - Teks bantuan dan pesan error terhubung lewat `aria-describedby`.
 - State error memakai `aria-invalid="true"`. Jangan hanya mengandalkan warna merah, selalu tulis pesannya.
@@ -1415,7 +1428,7 @@ Salah: class Bootstrap 5.
 
 ### Checkbox
 
-Status: stable. Versi: 1.0.0. React: `<Checkbox>`. Sumber: `components/checkbox`.
+Status: stable. Versi: 1.1.0. React: `<Checkbox>`. Sumber: `components/checkbox`.
 
 #### Kegunaan
 
@@ -1491,6 +1504,12 @@ Checkbox dipakai untuk memilih nol, satu, atau beberapa pilihan sekaligus. Ia ju
     </div>
   </div>
   <div class="form-field xui-field xui-checkbox">
+    <input type="checkbox" id="checkboxContohSimpan" class="check" checked disabled aria-busy="true">
+    <div class="form-field-content">
+      <label for="checkboxContohSimpan">Tampilkan di dashboard<span class="spinner-border spinner-sm ms-2" role="status" aria-label="Menyimpan"></span></label>
+    </div>
+  </div>
+  <div class="form-field xui-field xui-checkbox">
     <input type="checkbox" id="checkboxContohMati" class="check" disabled>
     <label for="checkboxContohMati">Pilihan nonaktif</label>
   </div>
@@ -1560,7 +1579,7 @@ Salah: struktur Bootstrap 5.
 
 ### Radio
 
-Status: stable. Versi: 1.0.0. React: `<Radio>`. Sumber: `components/radio`.
+Status: stable. Versi: 1.0.1. React: `<Radio>`. Sumber: `components/radio`.
 
 #### Kegunaan
 
@@ -1616,31 +1635,68 @@ Radio dipakai untuk memilih tepat satu dari beberapa pilihan. Semua pilihan terl
 #### Kode HTML
 
 ```html
-<fieldset class="form-group xui-field xui-radio">
-  <legend class="form-label">Status akun</legend>
-  <div class="vstack gap-3">
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohAktif" name="radioContohStatus" value="aktif" checked>
-      <div class="form-field-content">
-        <label for="radioContohAktif">Aktif</label>
-        <small class="form-text">Bisa masuk ke aplikasi.</small>
+<div class="vstack gap-5">
+  <fieldset class="form-group xui-field xui-radio">
+    <legend class="form-label">Status akun</legend>
+    <div class="vstack gap-3">
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohAktif" name="radioContohStatus" value="aktif" checked>
+        <div class="form-field-content">
+          <label for="radioContohAktif">Aktif</label>
+          <small class="form-text">Bisa masuk ke aplikasi.</small>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohNonaktif" name="radioContohStatus" value="nonaktif">
+        <div class="form-field-content">
+          <label for="radioContohNonaktif">Nonaktif</label>
+          <small class="form-text">Diblokir sampai diaktifkan lagi.</small>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohArsip" name="radioContohStatus" value="arsip" disabled>
+        <div class="form-field-content">
+          <label for="radioContohArsip">Diarsipkan</label>
+        </div>
       </div>
     </div>
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohNonaktif" name="radioContohStatus" value="nonaktif">
-      <div class="form-field-content">
-        <label for="radioContohNonaktif">Nonaktif</label>
-        <small class="form-text">Diblokir sampai diaktifkan lagi.</small>
+  </fieldset>
+  <fieldset class="form-group xui-field xui-radio" aria-busy="true">
+    <legend class="form-label">Bahasa laporan<span class="spinner-border spinner-sm ms-2" role="status" aria-label="Menyimpan"></span></legend>
+    <div class="vstack gap-3">
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohId" name="radioContohBahasa" value="id" checked disabled>
+        <div class="form-field-content">
+          <label for="radioContohId">Bahasa Indonesia</label>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio" id="radioContohEn" name="radioContohBahasa" value="en" disabled>
+        <div class="form-field-content">
+          <label for="radioContohEn">English</label>
+        </div>
       </div>
     </div>
-    <div class="form-field">
-      <input type="radio" class="radio" id="radioContohArsip" name="radioContohStatus" value="arsip" disabled>
-      <div class="form-field-content">
-        <label for="radioContohArsip">Diarsipkan</label>
+  </fieldset>
+  <fieldset class="form-group xui-field xui-radio" aria-describedby="radioContohPrioritasError">
+    <legend class="form-label">Prioritas tiket</legend>
+    <div class="hstack gap-5 flex-wrap">
+      <div class="form-field">
+        <input type="radio" class="radio is-invalid" id="radioContohRendah" name="radioContohPrioritas" value="rendah" aria-invalid="true">
+        <div class="form-field-content">
+          <label for="radioContohRendah">Rendah</label>
+        </div>
+      </div>
+      <div class="form-field">
+        <input type="radio" class="radio is-invalid" id="radioContohTinggi" name="radioContohPrioritas" value="tinggi" aria-invalid="true">
+        <div class="form-field-content">
+          <label for="radioContohTinggi">Tinggi</label>
+        </div>
       </div>
     </div>
-  </div>
-</fieldset>
+    <div id="radioContohPrioritasError" class="invalid-feedback d-block">Pilih salah satu prioritas.</div>
+  </fieldset>
+</div>
 ```
 
 #### Kode React
@@ -1687,6 +1743,7 @@ export function Contoh() {
 - Keyboard: Tab masuk ke kelompok, panah atas, bawah, kiri, kanan untuk berpindah pilihan.
 - Kelompok memakai `<fieldset>` dan `<legend>` supaya pembaca layar menyebut judul kelompok.
 - Semua radio dalam satu kelompok wajib punya `name` yang sama.
+- Radio yang salah diberi `aria-invalid="true"`. Pesan error dihubungkan ke `fieldset` lewat `aria-describedby`.
 
 #### Contoh benar dan salah
 
@@ -1707,7 +1764,7 @@ Salah: radio tanpa judul kelompok dan dengan `name` berbeda.
 
 ### Switch
 
-Status: stable. Versi: 1.1.0. React: `<Switch>`. Sumber: `components/switch`.
+Status: stable. Versi: 1.1.1. React: `<Switch>`. Sumber: `components/switch`.
 
 #### Kegunaan
 
@@ -1778,6 +1835,23 @@ Switch menyalakan atau mematikan satu pengaturan. Perubahannya langsung berlaku,
   </div>
   <div class="form-field xui-field xui-switch">
     <div class="switch">
+      <input type="checkbox" role="switch" id="switchContohEmail" checked disabled aria-busy="true">
+    </div>
+    <div class="form-field-content">
+      <label for="switchContohEmail">Notifikasi email<span class="spinner-border spinner-sm ms-2" role="status" aria-label="Menyimpan"></span></label>
+    </div>
+  </div>
+  <div class="form-field xui-field xui-switch">
+    <div class="switch">
+      <input type="checkbox" role="switch" id="switchContohWa" class="is-invalid" aria-invalid="true" aria-describedby="switchContohWa-error">
+    </div>
+    <div class="form-field-content">
+      <label for="switchContohWa">Notifikasi WhatsApp</label>
+      <div id="switchContohWa-error" class="invalid-feedback d-block">Nomor WhatsApp belum diisi di profil.</div>
+    </div>
+  </div>
+  <div class="form-field xui-field xui-switch">
+    <div class="switch">
       <input type="checkbox" role="switch" id="switchContohMati" disabled>
     </div>
     <label for="switchContohMati">Pengaturan terkunci oleh admin</label>
@@ -1843,7 +1917,7 @@ Salah: struktur Bootstrap 5.
 
 ### Card
 
-Status: stable. Versi: 1.0.0. React: `<Card>`. Sumber: `components/card`.
+Status: stable. Versi: 1.1.0. React: `<Card>`. Sumber: `components/card`.
 
 #### Kegunaan
 
@@ -2003,6 +2077,7 @@ Atribut HTML lain, misalnya `id` dan `aria-label`, diteruskan ke elemen `<sectio
 
 #### Aksesibilitas
 
+- Keyboard: kartu biasa tidak menerima fokus. Card interactive menerima fokus dengan Tab dan dibuka dengan Enter. Tombol lipat di kepala kartu dibuka dan ditutup dengan Enter atau Spasi.
 - Judul memakai `<h3>`. Sesuaikan tingkat judul dengan urutan judul halaman jika menulis HTML sendiri.
 - Card interactive harus berupa satu `<a>` atau `<button>`. Jangan menaruh tombol lain di dalamnya.
 - Saat loading, wadah diberi `aria-busy="true"` dan ada teks tersembunyi "Memuat".
@@ -2608,6 +2683,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Badge hanya teks, jadi tidak menerima fokus. Jika Badge berada di dalam tombol, ikuti aturan keyboard tombol.
 - Arti status harus ada di teks, bukan hanya di warna. Tulis "Terlambat", jangan hanya kotak merah.
 - Badge berisi angka perlu konteks untuk pembaca layar. Tambahkan teks tersembunyi, misalnya `<span class="visually-hidden">pesan baru</span>`.
 - Pasangan warna teks dan latar varian subtle sudah lolos kontras 4,5:1.
@@ -2630,7 +2706,7 @@ Salah: class warna Bootstrap 5 dan badge tanpa teks.
 
 ### Alert
 
-Status: stable. Versi: 1.0.0. React: `<Alert>`. Sumber: `components/alert`.
+Status: stable. Versi: 1.1.0. React: `<Alert>`. Sumber: `components/alert`.
 
 #### Kegunaan
 
@@ -2868,6 +2944,7 @@ export function ContohPanel() {
 
 #### Aksesibilitas
 
+- Keyboard: Alert tidak menerima fokus. Tombol tutup dan tombol aksi di dalamnya dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian info dan success memakai `role="status"`. Pembaca layar membacakannya saat ada jeda.
 - Varian warning dan danger memakai `role="alert"`. Pembaca layar membacakannya segera.
 - Ikon diberi `aria-hidden="true"` karena maknanya sudah ada di teks.
@@ -3065,6 +3142,7 @@ Komponen `Toast` (satu kotak, tanpa pewaktu) menerima `tone`, `title`, `children
 
 #### Aksesibilitas
 
+- Keyboard: Toast tidak merebut fokus. Tombol tutup dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian info dan success memakai `role="status"`. Varian warning dan danger memakai `role="alert"`.
 - `aria-atomic="true"` membuat pembaca layar membacakan seluruh isi toast.
 - Toast tidak boleh menjadi satu-satunya tempat informasi penting, karena bisa hilang sebelum terbaca.
@@ -3467,7 +3545,7 @@ Salah: class Bootstrap 5 untuk warna dan breakpoint.
 
 ### Sidebar
 
-Status: stable. Versi: 1.0.0. React: `<Sidebar>`. Sumber: `components/sidebar`.
+Status: stable. Versi: 1.1.1. React: `<Sidebar>`. Sumber: `components/sidebar`.
 
 #### Kegunaan
 
@@ -3491,13 +3569,15 @@ Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu
 3. Navigasi: `nav` dengan `aria-label`.
 4. Kelompok: `div.xui-sidebar-group` berisi judul `p.xui-sidebar-heading` (opsional) dan daftar `ul.xui-sidebar-list`.
 5. Butir: `a.xui-sidebar-link` berisi ikon `i.bi`, teks `span.xui-sidebar-label`, dan Badge (opsional).
-6. Kaki (opsional): `div.xui-sidebar-footer`.
+6. Submenu (opsional): `details.xui-sidebar-sub`. Kepalanya `summary.xui-sidebar-link` dengan panah `i.xui-sidebar-caret`. Isinya `ul.xui-sidebar-sublist`. Induk yang anaknya aktif diberi `xui-sidebar-link-parent`.
+7. Kaki (opsional): `div.xui-sidebar-footer`.
 
 #### Varian
 
 | Varian | Class | Kapan dipakai |
 | --- | --- | --- |
 | default | `xui-sidebar` | Layar lebar, mulai breakpoint `lg` (1024px). |
+| dengan submenu | butir berisi `details.xui-sidebar-sub` | Menu bertingkat, misalnya di Admin Layout. Hanya satu tingkat. |
 | rail | tambah `xui-sidebar-rail` | Hanya ikon. Menghemat ruang untuk tabel lebar. |
 | di dalam Drawer | taruh `aside.xui-sidebar` di dalam `dialog.drawer.drawer-start` | Layar kecil. Dibuka lewat tombol menu di Navbar. |
 
@@ -3532,7 +3612,7 @@ Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu
     <nav aria-label="Menu Spaces">
       <div class="xui-sidebar-group">
         <ul class="xui-sidebar-list">
-          <li><a class="xui-sidebar-link active" href="#sidebarContohKerja" aria-current="page"><i class="bi bi-house" aria-hidden="true"></i><span class="xui-sidebar-label">My Work</span></a></li>
+          <li><a class="xui-sidebar-link" href="#sidebarContohKerja"><i class="bi bi-house" aria-hidden="true"></i><span class="xui-sidebar-label">My Work</span></a></li>
           <li><a class="xui-sidebar-link" href="#sidebarContohKotak"><i class="bi bi-inbox" aria-hidden="true"></i><span class="xui-sidebar-label">Notifikasi</span><span class="badge xui-badge theme-danger">3</span></a></li>
         </ul>
       </div>
@@ -3541,6 +3621,15 @@ Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu
         <ul class="xui-sidebar-list">
           <li><a class="xui-sidebar-link" href="#sidebarContohHarian"><i class="bi bi-kanban" aria-hidden="true"></i><span class="xui-sidebar-label">Daily Task</span></a></li>
           <li><a class="xui-sidebar-link" href="#sidebarContohRilis"><i class="bi bi-rocket-takeoff" aria-hidden="true"></i><span class="xui-sidebar-label">Rilis Desember</span></a></li>
+          <li>
+            <details class="xui-sidebar-sub" open>
+              <summary class="xui-sidebar-link xui-sidebar-link-parent"><i class="bi bi-people" aria-hidden="true"></i><span class="xui-sidebar-label">Manajemen</span><i class="bi bi-chevron-down xui-sidebar-caret" aria-hidden="true"></i></summary>
+              <ul class="xui-sidebar-sublist">
+                <li><a class="xui-sidebar-link active" href="#sidebarContohPengguna" aria-current="page"><span class="xui-sidebar-label">Pengguna</span></a></li>
+                <li><a class="xui-sidebar-link" href="#sidebarContohPeran"><span class="xui-sidebar-label">Role dan akses</span></a></li>
+              </ul>
+            </details>
+          </li>
           <li><a class="xui-sidebar-link disabled" href="#sidebarContohArsip" aria-disabled="true" tabindex="-1"><i class="bi bi-archive" aria-hidden="true"></i><span class="xui-sidebar-label">Arsip</span></a></li>
         </ul>
       </div>
@@ -3590,7 +3679,7 @@ export function Contoh() {
         {
           id: 'utama',
           items: [
-            { id: 'kerja', label: 'My Work', href: '/my-work', icon: 'house', active: true },
+            { id: 'kerja', label: 'My Work', href: '/my-work', icon: 'house' },
             { id: 'notif', label: 'Notifikasi', href: '/notifikasi', icon: 'inbox', badge: <Badge tone="danger" appearance="solid">3</Badge> },
           ],
         },
@@ -3599,6 +3688,15 @@ export function Contoh() {
           heading: 'Spaces',
           items: [
             { id: 'harian', label: 'Daily Task', href: '/spaces/daily-task', icon: 'kanban' },
+            {
+              id: 'manajemen',
+              label: 'Manajemen',
+              icon: 'people',
+              children: [
+                { id: 'pengguna', label: 'Pengguna', href: '/pengguna', active: true },
+                { id: 'role', label: 'Role dan akses', href: '/role' },
+              ],
+            },
             { id: 'arsip', label: 'Arsip', href: '/spaces/arsip', icon: 'archive', disabled: true },
           ],
         },
@@ -3624,10 +3722,14 @@ export function Contoh() {
 
 Isi `SidebarGroup`: `id: string`, `heading?: string`, `items: SidebarItem[]`.
 
-Isi `SidebarItem`: `id: string`, `label: string`, `href: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`.
+Isi `SidebarItem`: `id: string`, `label: string`, `href?: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`, `children?: SidebarItem[]`, `defaultOpen?: boolean`.
+
+Butir yang punya `children` menjadi submenu. Submenu terbuka sendiri jika salah satu anaknya `active`. Di mode rail, butir induk menjadi tautan ke anak yang aktif atau anak pertama.
 
 #### Aksesibilitas
 
+- Keyboard: Tab berpindah antar tautan dari atas ke bawah. Enter membuka halaman. Enter atau Spasi pada kepala submenu membuka dan menutup submenu. Tautan nonaktif dilewati.
+- Submenu memakai `details` dan `summary` bawaan browser, sehingga pembaca layar menyebut keadaan terbuka atau tertutup.
 - Wadah memakai `<aside>` dan daftar dibungkus `<nav>` dengan `aria-label` yang berbeda dari Navbar.
 - Butir halaman saat ini memakai `aria-current="page"`.
 - Pada varian rail, teks tetap ada untuk pembaca layar dan muncul sebagai `title` saat kursor diam di atas ikon.
@@ -3791,6 +3893,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Tab berpindah antar tombol halaman. Enter atau Spasi membuka halaman. Tombol sebelumnya dan berikutnya dilewati saat nonaktif.
 - Tombol dibungkus `<nav>` dengan `aria-label` yang menyebut daftar mana yang dipindahkan.
 - Halaman saat ini memakai `aria-current="page"`.
 - Tombol langkah punya teks yang terlihat, "Sebelumnya" dan "Berikutnya", jadi tidak perlu `aria-label`.
@@ -4094,6 +4197,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Empty state tidak menerima fokus. Tombol aksinya dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian neutral memakai `role="status"`. Varian error memakai `role="alert"`.
 - Ikon diberi `aria-hidden="true"` karena maknanya ada di judul.
 - Judul memakai `<h3>`. Sesuaikan tingkat judul dengan halaman jika menulis HTML sendiri.
@@ -4247,6 +4351,7 @@ export function Contoh({ memuat }: { memuat: boolean }) {
 
 #### Aksesibilitas
 
+- Keyboard: Skeleton tidak menerima fokus dan dilewati oleh Tab.
 - Kelompok memakai `role="status"` dan teks tersembunyi, sehingga pembaca layar mengucapkan "Memuat".
 - Wadah isi yang sedang dimuat sebaiknya diberi `aria-busy="true"`.
 - Animasi berhenti otomatis jika pengguna mengaktifkan pengaturan "kurangi gerakan" di perangkatnya.
@@ -4363,6 +4468,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Avatar tidak menerima fokus. Jika Avatar dibungkus tombol atau tautan, fokus ada di pembungkusnya.
 - Wadah memakai `role="img"` dan `aria-label` berisi nama. Status ikut disebut, misalnya "Dewi Lestari, daring".
 - Gambar di dalamnya memakai `alt=""` supaya nama tidak dibacakan dua kali.
 - Status tidak hanya dibedakan dengan warna. Teksnya ada di `aria-label`.
@@ -4697,6 +4803,7 @@ Komponen React memakai fungsi bawaan browser `showModal()` dan `close()`. Tidak 
 
 #### Aksesibilitas
 
+- Keyboard: Tab dan Shift+Tab berputar di dalam Drawer selama terbuka. Escape menutup Drawer dan mengembalikan fokus ke tombol pembuka.
 - Elemen `<dialog>` mengurung fokus dan mengembalikannya ke tombol pembuka saat ditutup.
 - Judul terhubung lewat `aria-labelledby`.
 - Esc menutup Drawer, kecuali saat loading atau `dismissible` bernilai `false`.
@@ -4852,6 +4959,7 @@ Atribut `<input>` lain, misalnya `placeholder` dan `disabled`, diteruskan apa ad
 
 #### Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak cari, lalu ketik. Tombol hapus dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Label wajib ada walaupun disembunyikan. Placeholder bukan pengganti label.
 - Kontrol memakai `type="search"`. Pembaca layar menyebutnya kotak cari.
 - Tombol hapus punya `aria-label="Hapus pencarian"`.
@@ -4875,7 +4983,7 @@ Salah: tanpa label dan ikon diberi warna langsung.
 
 ### Password Input
 
-Status: stable. Versi: 1.0.0. React: `<PasswordInput>`. Sumber: `components/password-input`.
+Status: stable. Versi: 1.1.0. React: `<PasswordInput>`. Sumber: `components/password-input`.
 
 #### Kegunaan
 
@@ -5004,6 +5112,7 @@ Atribut `<input>` lain, misalnya `value`, `onChange`, `required`, dan `disabled`
 
 #### Aksesibilitas
 
+- Keyboard: Tab untuk fokus ke kotak, lalu Tab sekali lagi ke tombol lihat sandi. Enter atau Spasi menampilkan atau menyembunyikan sandi.
 - Tombol mata punya `aria-label` yang berganti: "Tampilkan password" atau "Sembunyikan password".
 - `aria-pressed` memberi tahu apakah password sedang terlihat.
 - Atribut `autocomplete` membantu pengelola password mengisi otomatis.
@@ -5149,6 +5258,7 @@ Isi `ChipFilterOption`: `value: string`, `label: ReactNode`, `count?: number`, `
 
 #### Aksesibilitas
 
+- Keyboard: Tab berpindah antar chip. Enter atau Spasi menyalakan atau mematikan chip.
 - Setiap chip adalah `<button>` dengan `aria-pressed`, sehingga pembaca layar menyebut "ditekan" atau "tidak ditekan".
 - Kelompok memakai `role="group"` dan `aria-label`.
 - Chip terpilih dibedakan dengan garis dan latar, bukan warna teks saja.
@@ -5485,6 +5595,7 @@ Isi `StatCardTrend`: `direction: 'up' | 'down' | 'flat'`, `text: string`, `tone?
 
 #### Aksesibilitas
 
+- Keyboard: Stat card biasa tidak menerima fokus. Jika punya tautan, tautan dicapai dengan Tab dan dibuka dengan Enter.
 - Arah perubahan punya teks tersembunyi "naik", "turun", atau "tetap". Panah dan warna saja tidak cukup.
 - Ikon hiasan diberi `aria-hidden="true"`.
 - Label ditulis sebelum nilai, sehingga pembaca layar menyebut "Tiket terbuka, 128".
@@ -5665,6 +5776,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Page hero tidak menerima fokus. Tombol dan tautan di dalamnya dicapai dengan Tab sesuai urutan tampilan.
 - Judul memakai `<h1>`. Satu halaman hanya punya satu `<h1>`.
 - Wadah memakai elemen `<header>`.
 - Ikon hiasan diberi `aria-hidden="true"` supaya tidak dibaca.
@@ -5783,6 +5895,28 @@ Choice Card adalah pilihan tunggal berbentuk kartu. Setiap kartu punya ikon, jud
     </label>
   </fieldset>
 
+  <fieldset class="xui-choice-group xui-field xui-choice-group-2" aria-busy="true">
+    <legend>Tampilan default</legend>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohTampil" value="list" checked disabled>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">List</span>
+        <span class="xui-choice-card-text">Baris rapat, cocok untuk banyak tiket.</span>
+      </span>
+    </label>
+    <label class="xui-choice-card">
+      <input type="radio" name="choiceContohTampil" value="board" disabled>
+      <span class="xui-choice-card-body">
+        <span class="xui-choice-card-title">Board</span>
+        <span class="xui-choice-card-text">Kolom per status.</span>
+      </span>
+    </label>
+    <div class="xui-field-busy" role="status">
+      <span class="spinner-border spinner-sm" aria-hidden="true"></span>
+      <span>Menyimpan pilihan</span>
+    </div>
+  </fieldset>
+
   <fieldset class="xui-choice-group xui-field xui-choice-group-2 xui-choice-group-invalid" aria-describedby="choiceContohAksesError">
     <legend>Siapa yang boleh melihat<span class="xui-field-required" aria-hidden="true"> *</span></legend>
     <label class="xui-choice-card">
@@ -5869,7 +6003,7 @@ Salah: kartu dibuat dari `div` yang bisa diklik, tanpa radio dan tanpa `legend`.
 
 ### Accordion
 
-Status: stable. Versi: 1.0.0. React: `<Accordion>`. Sumber: `components/accordion`.
+Status: stable. Versi: 1.1.0. React: `<Accordion>`. Sumber: `components/accordion`.
 
 #### Kegunaan
 
@@ -6112,7 +6246,7 @@ Salah: accordion Bootstrap 5 dengan atribut collapse.
 
 ### Activity Feed
 
-Status: stable. Versi: 1.0.0. React: `<ActivityFeed>`. Sumber: `components/activity-feed`.
+Status: stable. Versi: 1.1.0. React: `<ActivityFeed>`. Sumber: `components/activity-feed`.
 
 #### Kegunaan
 
@@ -6379,6 +6513,7 @@ Isi `ActivityItem`:
 
 #### Aksesibilitas
 
+- Keyboard: Butir aktivitas tidak menerima fokus. Tautan di dalam butir dicapai dengan Tab dan dibuka dengan Enter.
 - Daftar memakai `<ol>` karena urutan waktunya bermakna.
 - Waktu memakai elemen `<time>` dengan atribut `datetime`.
 - Butir belum dibaca punya teks tersembunyi "Belum dibaca", bukan hanya warna latar.
@@ -6633,7 +6768,7 @@ Salah: memakai Select untuk ratusan pilihan, tanpa label.
 
 ### Date Range
 
-Status: stable. Versi: 1.0.0. React: `<DateRange>`. Sumber: `components/date-range`.
+Status: stable. Versi: 2.0.0. React: `<DateRange>`. Sumber: `components/date-range`.
 
 #### Kegunaan
 
@@ -7219,6 +7354,7 @@ Isi `ChartItem`: `id: string`, `label: string`, `value: number`, `valueText?: st
 
 #### Aksesibilitas
 
+- Keyboard: Grafik tidak menerima fokus. Angka penting juga ditulis sebagai teks supaya terbaca tanpa melihat grafik. Kontrol di kepala kartu dicapai dengan Tab.
 - Grafik adalah daftar (`ul`). Pembaca layar menyebut label lalu angkanya, misalnya "Selesai, 24".
 - Batang diberi `aria-hidden="true"` karena angkanya sudah tertulis.
 - Warna bukan satu-satunya pembeda. Setiap batang punya label teks.
@@ -7722,6 +7858,7 @@ Isi `CalendarEvent`: `id: string`, `date: string`, `title: string`, `tone?: 'pri
 
 #### Aksesibilitas
 
+- Keyboard: Tab masuk ke tombol bulan sebelumnya, bulan berikutnya, lalu tanggal. Enter atau Spasi memilih tanggal.
 - Kalender adalah tabel sungguhan. Pembaca layar menyebut nama hari untuk setiap sel.
 - Nama hari disingkat dengan `abbr`, dan nama lengkapnya ada di atribut `title`.
 - Setiap angka tanggal punya `aria-label` lengkap, misalnya "13 Desember 2026, 4 acara".
@@ -7912,6 +8049,7 @@ Batang yang melewati batas rentang dipotong di tepi.
 
 #### Aksesibilitas
 
+- Keyboard: Butir timeline tidak menerima fokus. Tautan di dalam butir dicapai dengan Tab dan dibuka dengan Enter.
 - Setiap baris menulis rentang tanggal sebagai teks, misalnya "7 Des sampai 13 Des". Batang hanya gambar dan diberi `aria-hidden="true"`.
 - Baris kepala juga diberi `aria-hidden="true"`, karena tanggal sudah disebut di setiap baris.
 - Arti garis merah ditulis di bawah timeline.
@@ -8078,6 +8216,7 @@ export function Contoh() {
 
 #### Aksesibilitas
 
+- Keyboard: Logo biasa tidak menerima fokus. Logo yang menjadi tautan ke beranda dicapai dengan Tab dan dibuka dengan Enter.
 - Logo punya `role="img"` dan `aria-label`, sehingga pembaca layar menyebut "GlobalXtreme".
 - Jika nama aplikasi sudah tertulis di sebelah logo, pakai `decorative` supaya nama tidak disebut dua kali.
 - Logo yang berupa tautan punya cincin fokus.
@@ -8689,6 +8828,459 @@ Salah: status hanya dibedakan dengan warna yang ditulis langsung, tanpa teks.
 ```
 <!-- salah:selesai -->
 
+### Breadcrumb
+
+Status: stable. Versi: 1.0.0. React: `<Breadcrumb>`. Sumber: `components/breadcrumb`.
+
+#### Kegunaan
+
+Breadcrumb adalah jejak lokasi halaman. Isinya urutan halaman dari yang paling atas sampai halaman yang sedang dibuka, misalnya "Beranda > Manajemen > Pengguna". Pengguna bisa kembali ke halaman di atasnya dengan satu klik.
+
+#### Kapan dipakai
+
+- Di atas isi halaman pada aplikasi yang menunya bertingkat, misalnya di Admin Layout.
+- Di halaman rincian, misalnya rincian satu tiket di bawah daftar tiket.
+
+#### Kapan tidak dipakai
+
+- Di aplikasi yang hanya punya satu tingkat menu. Judul di Navbar sudah cukup.
+- Untuk langkah-langkah form. Pakai Tabs atau penomoran langkah.
+- Untuk navigasi utama. Pakai Sidebar atau Navbar.
+
+#### Anatomi
+
+1. Wadah: `nav.xui-breadcrumb` dengan `aria-label`.
+2. Daftar: `ol.breadcrumb` dari Bootstrap 6.
+3. Butir: `li.breadcrumb-item` berisi `a.breadcrumb-link`. Ikon boleh ditaruh di depan teks.
+4. Pemisah: `li.breadcrumb-divider` yang kosong. Bootstrap 6 menggambar tanda panah kecil di dalamnya.
+5. Halaman sekarang: butir terakhir. Isinya `span.breadcrumb-link.active`, bukan tautan, dan `li`-nya diberi `aria-current="page"`.
+
+#### Varian
+
+| Varian | Class | Kapan dipakai |
+| --- | --- | --- |
+| default | `xui-breadcrumb` | Teks saja. |
+| dengan ikon | `i.bi` di dalam `breadcrumb-link` | Butir pertama, biasanya ikon rumah untuk beranda. |
+
+#### Ukuran
+
+| Ukuran | Class | Keterangan |
+| --- | --- | --- |
+| md | tanpa class tambahan | Teks `--xui-font-size-sm`, tinggi butir `--xui-size-control-sm` (32px). |
+
+#### State
+
+| State | Tampilan | Cara memicu |
+| --- | --- | --- |
+| default | Teks `--xui-text-secondary`. Halaman sekarang tebal dengan warna `--xui-text`. | Tidak perlu apa pun. |
+| hover | Latar pil `--xui-bg-muted`, teks `--xui-text`. | Arahkan kursor ke tautan. |
+| focus | Cincin fokus `--xui-focus-ring`. | Tekan Tab. |
+| active | Butir halaman sekarang ditebalkan dan tidak bisa diklik. | Butir terakhir di `items`. |
+| disabled | Opacity `--xui-opacity-disabled`, tidak bisa diklik. | Class `disabled` pada `breadcrumb-link`, atau `disabled: true` pada butir. |
+| loading | Satu pil kerangka berkedip. | Prop `loading`. |
+| error | Tidak berlaku. Jika lokasi gagal dimuat, tampilkan butir pertama saja dan tulis pesan di isi halaman. | Tidak ada. |
+
+#### Kode HTML
+
+```html
+<div class="vstack gap-5">
+  <nav aria-label="Lokasi halaman" class="xui-breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a class="breadcrumb-link" href="#breadcrumbContohBeranda"><i class="bi bi-house" aria-hidden="true"></i><span>Beranda</span></a></li>
+      <li class="breadcrumb-divider" aria-hidden="true"></li>
+      <li class="breadcrumb-item"><a class="breadcrumb-link" href="#breadcrumbContohManajemen"><span>Manajemen</span></a></li>
+      <li class="breadcrumb-divider" aria-hidden="true"></li>
+      <li class="breadcrumb-item" aria-current="page"><span class="breadcrumb-link active"><span>Pengguna</span></span></li>
+    </ol>
+  </nav>
+  <nav aria-label="Lokasi halaman dengan butir nonaktif" class="xui-breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a class="breadcrumb-link" href="#breadcrumbContohBeranda2"><i class="bi bi-house" aria-hidden="true"></i><span>Beranda</span></a></li>
+      <li class="breadcrumb-divider" aria-hidden="true"></li>
+      <li class="breadcrumb-item"><span class="breadcrumb-link disabled" aria-disabled="true"><span>Arsip</span></span></li>
+      <li class="breadcrumb-divider" aria-hidden="true"></li>
+      <li class="breadcrumb-item" aria-current="page"><span class="breadcrumb-link active"><span>Tiket 2025</span></span></li>
+    </ol>
+  </nav>
+  <nav aria-label="Lokasi halaman" aria-busy="true" class="xui-breadcrumb placeholder-glow">
+    <span class="visually-hidden">Memuat lokasi halaman</span>
+    <span class="placeholder xui-breadcrumb-placeholder" aria-hidden="true"></span>
+  </nav>
+</div>
+```
+
+#### Kode React
+
+```tsx
+import { Breadcrumb } from '@globalxtreme/dot-ui';
+
+export function Contoh() {
+  return (
+    <Breadcrumb
+      items={[
+        { label: 'Beranda', href: '#/', icon: 'house' },
+        { label: 'Manajemen', href: '#/pengguna' },
+        { label: 'Pengguna' },
+      ]}
+    />
+  );
+}
+```
+
+#### Props
+
+| Prop | Tipe | Default | Keterangan |
+| --- | --- | --- | --- |
+| `items` | `BreadcrumbItem[]` | wajib | Urutan halaman. Butir terakhir adalah halaman sekarang. |
+| `label` | `string` | `'Lokasi halaman'` | Nama navigasi untuk pembaca layar. |
+| `loading` | `boolean` | `false` | Menampilkan kerangka. |
+| `onNavigate` | `(item: BreadcrumbItem, event: MouseEvent<HTMLAnchorElement>) => void` | tidak ada | Dipanggil saat tautan diklik. Pakai untuk router sisi klien. |
+| `className` | `string` | tidak ada | Class tambahan. |
+
+Tipe `BreadcrumbItem`:
+
+| Kunci | Tipe | Keterangan |
+| --- | --- | --- |
+| `label` | `string` | Teks butir. Wajib. |
+| `href` | `string` | Tujuan tautan. Tidak perlu untuk butir terakhir. |
+| `icon` | `string` | Nama ikon Bootstrap Icons tanpa awalan `bi-`. |
+| `disabled` | `boolean` | Butir tidak bisa diklik. |
+
+#### Aksesibilitas
+
+- Keyboard: Tab berpindah antar tautan. Enter membuka halaman. Halaman sekarang dan butir nonaktif dilewati karena bukan tautan.
+- Wadah memakai `nav` dengan `aria-label`, sehingga pembaca layar menyebutnya sebagai navigasi "Lokasi halaman".
+- Butir terakhir diberi `aria-current="page"`.
+- Pemisah dan ikon diberi `aria-hidden="true"` supaya tidak dibacakan.
+
+#### Contoh benar dan salah
+
+Benar: butir terakhir tanpa `href`, pemisah dari Bootstrap 6.
+
+```tsx
+<Breadcrumb items={[{ label: 'Beranda', href: '#/' }, { label: 'Tiket' }]} />
+```
+
+Salah: menulis pemisah sebagai teks dan membuat halaman sekarang tetap berupa tautan.
+
+<!-- salah:mulai -->
+```html
+<p><a href="/">Beranda</a> / <a href="/tiket">Tiket</a></p>
+```
+<!-- salah:selesai -->
+
+### Admin Layout
+
+Status: stable. Versi: 1.0.1. React: `<AdminLayout>`. Sumber: `components/admin-layout`.
+
+#### Kegunaan
+
+Admin Layout adalah kerangka siap pakai untuk aplikasi admin. Isinya menu samping setinggi layar dengan nama aplikasi di atasnya, bilah atas berisi judul halaman, jejak lokasi (Breadcrumb), isi halaman, dan kaki halaman. Pola ini mirip template admin populer seperti AdminLTE, tetapi seluruh tampilannya memakai komponen dan token DoT UI.
+
+Template aplikasi lengkap yang memakai komponen ini ada di folder `templates/admin`. Cara memakainya, lengkap dengan pratinjau hidup, ada di bagian "Template Admin".
+
+#### Kapan dipakai
+
+- Aplikasi internal dengan banyak menu, misalnya panel admin, helpdesk, atau back office.
+- Menu yang bertingkat satu level, misalnya "Tiket" berisi "Kotak masuk" dan "Analitik".
+
+#### Kapan tidak dipakai
+
+- Halaman login atau halaman publik. Pakai susunan `xui-auth` di Pola Layout.
+- Aplikasi kecil dengan dua atau tiga halaman. Pakai kerangka `xui-shell` dengan Navbar saja.
+
+#### Anatomi
+
+1. Wadah: `div.xui-admin`. Tambah `xui-admin-collapsed` saat menu diringkas.
+2. Sisi kiri: `div.xui-admin-aside`, setinggi layar dan ikut menempel saat halaman digulir. Tersembunyi di bawah 1024px.
+3. Nama aplikasi: `a.xui-admin-brand` berisi Logo dan `span.xui-admin-brand-name`.
+4. Menu: komponen Sidebar. Butir boleh punya submenu.
+5. Sisi kanan: `div.xui-admin-main`.
+6. Bilah atas: `header.navbar.xui-navbar.xui-admin-topbar`. Isinya tombol menu, judul `p.xui-navbar-title`, dan `div.xui-navbar-actions`.
+7. Isi: `div.xui-admin-content` berisi `div.xui-admin-crumbs` (Breadcrumb) lalu `main.xui-page`.
+8. Kaki: `footer.xui-admin-footer` dengan isi kiri dan `div.xui-admin-footer-end` di kanan.
+9. Menu layar kecil: Drawer dari sisi kiri berisi Sidebar yang sama. Hanya ada di React.
+
+#### Varian
+
+| Varian | Class | Kapan dipakai |
+| --- | --- | --- |
+| default | `xui-admin` | Menu samping lebar 320px dengan teks. |
+| ringkas | tambah `xui-admin-collapsed`, dan `xui-sidebar-rail` pada Sidebar | Hanya ikon. Memberi ruang lebih untuk tabel lebar. |
+| layar kecil | otomatis di bawah 1024px | Menu samping disembunyikan. Tombol menu membuka Drawer. |
+
+#### Ukuran
+
+| Bagian | Ukuran |
+| --- | --- |
+| Menu samping | `--xui-size-sidebar` (320px), ringkas `--xui-size-sidebar-rail` (56px). |
+| Nama aplikasi dan bilah atas | Tinggi `--xui-size-topbar` (56px). |
+| Jarak tepi isi | `--xui-grid-page-padding` (24px). |
+
+#### State
+
+| State | Tampilan | Cara memicu |
+| --- | --- | --- |
+| default | Menu lebar, butir halaman sekarang berlatar `--xui-primary-subtle`. | Tidak perlu apa pun. |
+| hover | Butir menu berlatar `--xui-bg-muted`. Tautan jejak lokasi berlatar pil `--xui-bg-muted`. | Arahkan kursor. |
+| focus | Cincin fokus `--xui-focus-ring` pada nama aplikasi, tombol, dan tautan. | Tekan Tab. |
+| active | Menu ringkas. Tombol menu memakai `aria-expanded="false"`. | Klik tombol menu di layar lebar, atau prop `defaultCollapsed`. |
+| disabled | Butir menu nonaktif redup dan dilewati Tab. | `disabled: true` pada butir menu. |
+| loading | Menu dan jejak lokasi menampilkan kerangka. | Prop `loading`. |
+| error | Menu diganti pesan merah. Isi halaman tetap tampil. | Prop `menuError`. |
+
+#### Kode HTML
+
+Buka dan tutup submenu jalan tanpa JavaScript karena memakai `details`. Tombol ringkas di versi HTML butuh skrip pendek yang ada di bagian "Template Admin", tab HTML. Skrip itu bekerja untuk semua tombol yang punya atribut `data-xui-admin-toggle`. Drawer untuk layar kecil hanya ada di versi React.
+
+```html
+<div class="vstack gap-6">
+<div class="xui-admin xui-preview-short">
+  <div class="xui-admin-aside">
+    <a class="xui-admin-brand" href="#adminContohBeranda"><span class="xui-logo xui-logo-icon" aria-hidden="true"><svg viewBox="0 0 384 384" fill="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M312.297 40.4036C278.929 13.5048 238.866 0 192 0C136.927 0 91.1406 18.5967 54.6412 55.6794C18.2497 92.8729 0 138.368 0 192.277C0 204.342 1.07987 215.855 2.91564 227.035L312.297 40.4036Z"/><path fill="currentColor" d="M341.669 69.4053L163.6 382.007C172.778 383.225 182.173 384 192 384C247.073 384 292.859 365.514 329.359 328.652C365.858 291.791 384 246.295 384 192.387C384 144.788 369.854 103.942 341.669 69.4053Z"/><path class="xui-logo-accent" d="M282.385 100.953L12.6348 263.785C21.7056 287.695 35.6359 309.391 54.7495 328.652C75.6989 349.906 99.8879 364.849 126.992 373.816L282.385 100.953Z"/></svg></span><span class="xui-admin-brand-name">Project Connect</span></a>
+    <aside class="xui-sidebar">
+      <nav aria-label="Menu utama">
+        <div class="xui-sidebar-group">
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link" href="#adminContohDasbor"><i class="bi bi-speedometer2" aria-hidden="true"></i><span class="xui-sidebar-label">Dasbor</span></a></li>
+            <li><a class="xui-sidebar-link" href="#adminContohNotif"><i class="bi bi-bell" aria-hidden="true"></i><span class="xui-sidebar-label">Notifikasi</span><span class="badge xui-badge theme-danger">3</span></a></li>
+          </ul>
+        </div>
+        <div class="xui-sidebar-group">
+          <p class="xui-sidebar-heading">Manajemen</p>
+          <ul class="xui-sidebar-list">
+            <li>
+              <details class="xui-sidebar-sub" open>
+                <summary class="xui-sidebar-link xui-sidebar-link-parent"><i class="bi bi-people" aria-hidden="true"></i><span class="xui-sidebar-label">Pengguna</span><i class="bi bi-chevron-down xui-sidebar-caret" aria-hidden="true"></i></summary>
+                <ul class="xui-sidebar-sublist">
+                  <li><a class="xui-sidebar-link active" href="#adminContohDaftar" aria-current="page"><span class="xui-sidebar-label">Daftar pengguna</span></a></li>
+                  <li><a class="xui-sidebar-link" href="#adminContohBaru"><span class="xui-sidebar-label">Tambah pengguna</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="xui-sidebar-sub">
+                <summary class="xui-sidebar-link"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span class="xui-sidebar-label">Tiket</span><i class="bi bi-chevron-down xui-sidebar-caret" aria-hidden="true"></i></summary>
+                <ul class="xui-sidebar-sublist">
+                  <li><a class="xui-sidebar-link" href="#adminContohKotak"><span class="xui-sidebar-label">Kotak masuk</span></a></li>
+                  <li><a class="xui-sidebar-link" href="#adminContohAnalitik"><span class="xui-sidebar-label">Analitik</span></a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+  </div>
+  <div class="xui-admin-main">
+    <header class="navbar xui-navbar xui-admin-topbar">
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ringkas menu" aria-expanded="true" data-xui-admin-toggle><i class="bi bi-list" aria-hidden="true"></i></button>
+      <p class="xui-navbar-title">Pengguna</p>
+      <div class="xui-navbar-actions">
+        <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+        <span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Dewi Lestari">DL</span>
+      </div>
+    </header>
+    <div class="xui-admin-content">
+      <div class="xui-admin-crumbs">
+        <nav aria-label="Lokasi halaman" class="xui-breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a class="breadcrumb-link" href="#adminContohBeranda2"><i class="bi bi-house" aria-hidden="true"></i><span>Beranda</span></a></li>
+            <li class="breadcrumb-divider" aria-hidden="true"></li>
+            <li class="breadcrumb-item"><a class="breadcrumb-link" href="#adminContohManajemen"><span>Manajemen</span></a></li>
+            <li class="breadcrumb-divider" aria-hidden="true"></li>
+            <li class="breadcrumb-item" aria-current="page"><span class="breadcrumb-link active"><span>Pengguna</span></span></li>
+          </ol>
+        </nav>
+      </div>
+      <main class="xui-page">
+        <header class="xui-page-hero">
+          <div class="xui-page-hero-main">
+            <p class="xui-eyebrow mb-0">Manajemen</p>
+            <h1 class="xui-page-hero-title">Pengguna</h1>
+            <p class="xui-page-hero-text">Isi halaman ditaruh di sini.</p>
+          </div>
+        </header>
+      </main>
+    </div>
+    <footer class="xui-admin-footer">
+      <div>© 2026 GlobalXtreme</div>
+      <div class="xui-admin-footer-end">Versi 2026.12.12.6</div>
+    </footer>
+  </div>
+</div>
+<div class="xui-admin xui-preview-short xui-admin-collapsed">
+  <div class="xui-admin-aside">
+    <a class="xui-admin-brand" href="#adminRingkasBeranda" title="Project Connect"><span class="xui-logo xui-logo-icon" aria-hidden="true"><svg viewBox="0 0 384 384" fill="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M312.297 40.4036C278.929 13.5048 238.866 0 192 0C136.927 0 91.1406 18.5967 54.6412 55.6794C18.2497 92.8729 0 138.368 0 192.277C0 204.342 1.07987 215.855 2.91564 227.035L312.297 40.4036Z"/><path fill="currentColor" d="M341.669 69.4053L163.6 382.007C172.778 383.225 182.173 384 192 384C247.073 384 292.859 365.514 329.359 328.652C365.858 291.791 384 246.295 384 192.387C384 144.788 369.854 103.942 341.669 69.4053Z"/><path class="xui-logo-accent" d="M282.385 100.953L12.6348 263.785C21.7056 287.695 35.6359 309.391 54.7495 328.652C75.6989 349.906 99.8879 364.849 126.992 373.816L282.385 100.953Z"/></svg></span><span class="xui-admin-brand-name">Project Connect</span></a>
+    <aside class="xui-sidebar xui-sidebar-rail">
+      <nav aria-label="Menu utama">
+        <div class="xui-sidebar-group">
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link" href="#adminRingkasDasbor" title="Dasbor"><i class="bi bi-speedometer2" aria-hidden="true"></i><span class="xui-sidebar-label">Dasbor</span></a></li>
+            <li><a class="xui-sidebar-link" href="#adminRingkasNotif" title="Notifikasi"><i class="bi bi-bell" aria-hidden="true"></i><span class="xui-sidebar-label">Notifikasi</span><span class="badge xui-badge theme-danger">3</span></a></li>
+          </ul>
+        </div>
+        <div class="xui-sidebar-group">
+          <p class="xui-sidebar-heading">Manajemen</p>
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link active" href="#adminRingkasPengguna" title="Pengguna" aria-current="page"><i class="bi bi-people" aria-hidden="true"></i><span class="xui-sidebar-label">Pengguna</span></a></li>
+            <li><a class="xui-sidebar-link" href="#adminRingkasTiket" title="Tiket"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span class="xui-sidebar-label">Tiket</span></a></li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+  </div>
+  <div class="xui-admin-main">
+    <header class="navbar xui-navbar xui-admin-topbar">
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Lebarkan menu" aria-expanded="false" data-xui-admin-toggle><i class="bi bi-list" aria-hidden="true"></i></button>
+      <p class="xui-navbar-title">Pengguna</p>
+      <div class="xui-navbar-actions">
+        <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+        <span class="avatar xui-avatar xui-avatar-sm" role="img" aria-label="Dewi Lestari">DL</span>
+      </div>
+    </header>
+    <div class="xui-admin-content">
+      <div class="xui-admin-crumbs">
+        <nav aria-label="Lokasi halaman" class="xui-breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a class="breadcrumb-link" href="#adminRingkasBeranda2"><i class="bi bi-house" aria-hidden="true"></i><span>Beranda</span></a></li>
+            <li class="breadcrumb-divider" aria-hidden="true"></li>
+            <li class="breadcrumb-item"><a class="breadcrumb-link" href="#adminRingkasManajemen"><span>Manajemen</span></a></li>
+            <li class="breadcrumb-divider" aria-hidden="true"></li>
+            <li class="breadcrumb-item" aria-current="page"><span class="breadcrumb-link active"><span>Pengguna</span></span></li>
+          </ol>
+        </nav>
+      </div>
+      <main class="xui-page">
+        <header class="xui-page-hero">
+          <div class="xui-page-hero-main">
+            <p class="xui-eyebrow mb-0">Manajemen</p>
+            <h1 class="xui-page-hero-title">Pengguna</h1>
+            <p class="xui-page-hero-text">Isi halaman ditaruh di sini.</p>
+          </div>
+        </header>
+      </main>
+    </div>
+    <footer class="xui-admin-footer">
+      <div>© 2026 GlobalXtreme</div>
+      <div class="xui-admin-footer-end">Versi 2026.12.12.6</div>
+    </footer>
+  </div>
+</div>
+</div>
+```
+
+#### Kode React
+
+```tsx
+import { useState } from 'react';
+import { AdminLayout, Avatar, Badge, IconButton, Logo, PageHero } from '@globalxtreme/dot-ui';
+import type { SidebarGroup } from '@globalxtreme/dot-ui';
+
+const MENU: SidebarGroup[] = [
+  {
+    id: 'utama',
+    items: [
+      { id: 'dasbor', label: 'Dasbor', href: '#/', icon: 'speedometer2' },
+      { id: 'notif', label: 'Notifikasi', href: '#/notifikasi', icon: 'bell', badge: <Badge tone="danger" appearance="solid">3</Badge> },
+    ],
+  },
+  {
+    id: 'manajemen',
+    heading: 'Manajemen',
+    items: [
+      {
+        id: 'pengguna',
+        label: 'Pengguna',
+        icon: 'people',
+        children: [
+          { id: 'pengguna-daftar', label: 'Daftar pengguna', href: '#/pengguna', active: true },
+          { id: 'pengguna-baru', label: 'Tambah pengguna', href: '#/pengguna/baru' },
+        ],
+      },
+    ],
+  },
+];
+
+export function Contoh() {
+  const [ringkas] = useState(() => localStorage.getItem('menu-ringkas') === '1');
+  return (
+    <AdminLayout
+      brand="Project Connect"
+      logo={<Logo variant="icon" decorative />}
+      title="Pengguna"
+      breadcrumb={[{ label: 'Beranda', href: '#/', icon: 'house' }, { label: 'Manajemen', href: '#/pengguna' }, { label: 'Pengguna' }]}
+      menu={MENU}
+      defaultCollapsed={ringkas}
+      onCollapsedChange={(nilai) => localStorage.setItem('menu-ringkas', nilai ? '1' : '0')}
+      actions={
+        <>
+          <IconButton label="Notifikasi, 3 belum dibaca" soft size="md" icon={<i className="bi bi-bell" aria-hidden="true" />} />
+          <Avatar name="Dewi Lestari" size="sm" />
+        </>
+      }
+      footer="© 2026 GlobalXtreme"
+      footerEnd="Versi 2026.12.12.6"
+    >
+      <main className="xui-page">
+        <PageHero eyebrow="Manajemen" title="Pengguna" description="Isi halaman ditaruh di sini." />
+      </main>
+    </AdminLayout>
+  );
+}
+```
+
+#### Props
+
+| Prop | Tipe | Default | Keterangan |
+| --- | --- | --- | --- |
+| `brand` | `ReactNode` | wajib | Nama aplikasi di atas menu. |
+| `logo` | `ReactNode` | tidak ada | Logo di depan nama aplikasi. |
+| `brandHref` | `string` | `'#/'` | Tujuan saat nama aplikasi diklik. |
+| `title` | `ReactNode` | wajib | Judul halaman di bilah atas. |
+| `breadcrumb` | `BreadcrumbItem[]` | tidak ada | Jejak lokasi. Kosongkan untuk menyembunyikan. |
+| `menu` | `SidebarGroup[]` | wajib | Kelompok menu. Butir boleh punya `children`. |
+| `menuLabel` | `string` | `'Menu utama'` | Nama menu untuk pembaca layar. |
+| `actions` | `ReactNode` | tidak ada | Isi kanan bilah atas. |
+| `footer` | `ReactNode` | tidak ada | Isi kiri kaki halaman. |
+| `footerEnd` | `ReactNode` | tidak ada | Isi kanan kaki halaman. |
+| `defaultCollapsed` | `boolean` | `false` | Menu ringkas saat pertama tampil. |
+| `onCollapsedChange` | `(collapsed: boolean) => void` | tidak ada | Dipanggil saat menu diringkas atau dilebarkan. |
+| `loading` | `boolean` | `false` | Menu dan jejak lokasi menampilkan kerangka. |
+| `menuError` | `ReactNode` | tidak ada | Pesan kesalahan menu. |
+| `onNavigate` | `(href: string, event: MouseEvent<HTMLAnchorElement>) => void` | tidak ada | Dipanggil saat tautan menu atau jejak lokasi diklik. |
+| `className` | `string` | tidak ada | Class tambahan. |
+| `children` | `ReactNode` | wajib | Isi halaman, biasanya `main.xui-page`. |
+
+#### Aksesibilitas
+
+- Keyboard: Tab berurutan dari nama aplikasi, menu, tombol menu, aksi bilah atas, jejak lokasi, lalu isi halaman. Enter atau Spasi pada tombol menu meringkas menu di layar lebar, atau membuka Drawer di layar kecil. Escape menutup Drawer dan mengembalikan fokus ke tombol menu.
+- Tombol menu punya `aria-label` yang berubah ("Ringkas menu" atau "Lebarkan menu") dan `aria-expanded`.
+- Menu memakai `nav` dengan `aria-label` "Menu utama". Jejak lokasi memakai `nav` dengan `aria-label` "Lokasi halaman".
+- Saat menu ringkas, nama aplikasi dan teks menu tetap terbaca pembaca layar.
+- Isi halaman tetap di dalam satu `main`.
+
+#### Contoh benar dan salah
+
+Benar: memakai AdminLayout dan mengirim menu sebagai data.
+
+```tsx
+<AdminLayout brand="Project Connect" title="Tiket" menu={MENU}>
+  <main className="xui-page">Isi</main>
+</AdminLayout>
+```
+
+Salah: menyusun kerangka sendiri dengan ukuran dan warna hardcode.
+
+<!-- salah:mulai -->
+```tsx
+<div style={{ display: 'flex' }}>
+  <aside style={{ width: 250, background: '#343a40' }}>Menu</aside>
+  <main>Isi</main>
+</div>
+```
+<!-- salah:selesai -->
+
 ## 6. Pola Layout dan Contoh Halaman
 
 ### Kerangka aplikasi
@@ -8732,13 +9324,27 @@ PREVIEW
 
 Class `xui-preview-short` hanya dipakai di dokumen ini supaya contoh tidak setinggi layar. Jangan dipakai di aplikasi.
 
+### Kerangka setiap halaman
+
+Screenshot "header setiap page" menunjukkan bilah atas yang sama di semua halaman. Bilah ini adalah Navbar bentuk judul: tombol menu, judul halaman, lalu di kanan kotak cari, tombol muat ulang, pilihan bahasa, tombol mode gelap, notifikasi, dan tombol profil. Susunan lengkapnya ada di spec Navbar.
+
+Aturan:
+
+1. Pasang Navbar satu kali di kerangka aplikasi, bukan di setiap halaman. Halaman cukup mengirim judulnya ke Navbar.
+2. Judul di Navbar sama dengan nama menu yang sedang dibuka, misalnya "Kotak masuk" atau "Log aktivitas".
+3. Contoh halaman di bagian ini menampilkan Navbar di kode HTML supaya terlihat utuh. Kode React-nya hanya berisi `main`, karena Navbar sudah dipasang di kerangka.
+
+### Aplikasi admin siap pakai
+
+Untuk memulai aplikasi admin baru, pakai Template Admin. Penjelasan lengkap, pratinjau hidup, dan langkah pemasangannya ada di bagian "Template Admin".
+
 ### Class tata letak tambahan
 
 Class berikut ada di `src/base.css`. Semuanya dipakai di contoh halaman.
 
 | Class | Kegunaan | Dipakai di |
 | --- | --- | --- |
-| `xui-toolbar` | Bilah alat di atas tabel. Anak dengan `xui-toolbar-grow` melebar. Anak dengan `xui-toolbar-end` menempel di kanan. | Daftar pengguna, tiket, log aktivitas, board. |
+| `xui-toolbar` | Bilah alat di atas tabel. Anak dengan `xui-toolbar-grow` melebar. Anak dengan `xui-toolbar-search` selebar 416px. Anak dengan `xui-toolbar-end` menempel di kanan. | Daftar pengguna, tiket, log aktivitas, board. |
 | `xui-split` | Judul dan keterangan di kiri, isi di kanan. Menumpuk di bawah 1024px. | Profil (bagian "Sesi browser"). |
 | `xui-definition` | Daftar pasangan nama dan nilai memakai `dl`, `dt`, `dd`. | Profil (rincian akun). |
 | `xui-doc` | Daftar isi di kiri, isi dokumen di kanan. Pakai bersama `xui-doc-nav`, `xui-doc-nav-label`, `xui-doc-link`, dan `xui-doc-content`. | Panduan pengguna. |
@@ -8986,7 +9592,7 @@ Susunan dari atas ke bawah:
 
 1. Page Hero berisi label kecil, judul, keterangan, dan tombol pil. Tombol utama hanya satu, yaitu "Pengguna baru".
 2. Card dengan judul "Anggota tim" dan jumlah data.
-3. Bilah alat `div.xui-toolbar`: kotak cari di kiri (`xui-toolbar-grow`), Select di kanan (`xui-toolbar-end`).
+3. Bilah alat `div.xui-toolbar`: kotak cari di kiri selebar 416px (`xui-toolbar-search`), Select di kanan (`xui-toolbar-end`).
 4. Table. Kolom pertama memakai `div.xui-table-user` (Avatar, nama, email). Kolom terakhir memakai `div.xui-table-actions` berisi IconButton.
 5. Pagination.
 
@@ -9021,7 +9627,7 @@ Kode HTML:
     </header>
     <div class="card-body vstack gap-4">
       <div class="xui-toolbar">
-        <div class="form-field xui-field xui-toolbar-grow">
+        <div class="form-field xui-field xui-toolbar-search">
           <label for="penggunaCari" class="form-label visually-hidden">Cari pengguna</label>
           <div class="xui-search">
             <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
@@ -9196,7 +9802,7 @@ export function HalamanPengguna({ onUbah, onHapus, onBaru }: { onUbah: (id: stri
       <Card title="Anggota tim" subtitle={`${hasil.length} pengguna · ${role === 'semua' ? 'Semua role' : role}`}>
         <div className="vstack gap-4">
           <div className="xui-toolbar">
-            <SearchInput className="xui-toolbar-grow" label="Cari pengguna" placeholder="Cari nama, email, atau username" value={cari} onChange={(nilai) => { setCari(nilai); setHalaman(1); }} />
+            <SearchInput className="xui-toolbar-search" label="Cari pengguna" placeholder="Cari nama, email, atau username" value={cari} onChange={(nilai) => { setCari(nilai); setHalaman(1); }} />
             <div className="xui-toolbar-end">
               <Select label="Role" hideLabel options={PILIHAN_ROLE} value={role} onChange={(nilai) => { setRole(nilai); setHalaman(1); }} />
               <Select label="Baris per halaman" hideLabel options={PILIHAN_BARIS} value={baris} onChange={(nilai) => { setBaris(nilai); setHalaman(1); }} />
@@ -10617,9 +11223,10 @@ Halaman notifikasi menampilkan pemberitahuan dari yang terbaru. Contoh ini mengi
 
 Susunan dari atas ke bawah:
 
-1. Page Hero.
-2. Card berisi bilah alat: Segmented Control (Semua, Belum dibaca, Sebutan) di kiri, tombol "Tandai semua sudah dibaca" di kanan.
-3. Activity Feed bentuk daftar. Setiap butir punya lambang bulat berwarna, judul, keterangan, dan waktu.
+1. Navbar judul halaman (lihat bagian "Kerangka setiap halaman" di Pola Layout). Kode React di bawah hanya berisi `main`. Navbar-nya dipasang sekali di kerangka aplikasi.
+2. Page Hero.
+3. Card berisi bilah alat: Segmented Control (Semua, Belum dibaca, Sebutan) di kiri, tombol "Tandai semua sudah dibaca" di kanan.
+4. Activity Feed bentuk daftar. Setiap butir punya lambang bulat berwarna, judul, keterangan, dan waktu.
 
 Aturan:
 
@@ -10629,62 +11236,83 @@ Aturan:
 Kode HTML:
 
 ```html
-<main class="xui-page">
-  <header class="xui-page-hero">
-    <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Kotak masuk</p>
-      <h1 class="xui-page-hero-title">Notifikasi</h1>
-      <p class="xui-page-hero-text">Semua pemberitahuan tentang tugas dan board Anda.</p>
-    </div>
-    <i class="bi bi-bell xui-page-hero-mark" aria-hidden="true"></i>
-  </header>
-  <section class="card xui-card">
-    <div class="card-body vstack gap-4">
-      <div class="xui-toolbar">
-        <div class="xui-segmented" role="radiogroup" aria-label="Jenis notifikasi">
-          <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="semua" checked><span>Semua</span></label>
-          <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="belum"><span>Belum dibaca</span></label>
-          <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="sebutan"><span>Sebutan</span></label>
-        </div>
-        <div class="xui-toolbar-end">
-          <button type="button" class="xui-button btn-text theme-secondary btn-sm"><i class="bi bi-check2-all" aria-hidden="true"></i><span>Tandai semua sudah dibaca</span></button>
-        </div>
+<div class="xui-shell xui-preview-short">
+  <header class="navbar xui-navbar">
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Buka menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+    <p class="xui-navbar-title">Kotak masuk</p>
+    <div class="xui-navbar-actions">
+      <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas Command K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-primary" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+      <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa">
+        <label class="xui-segmented-option"><input type="radio" name="notifNavBahasa" value="en"><span>EN</span></label>
+        <label class="xui-segmented-option"><input type="radio" name="notifNavBahasa" value="id" checked><span>ID</span></label>
       </div>
-      <ol class="xui-activity" aria-label="Notifikasi">
-          <li>
-            <a class="xui-activity-item xui-activity-item-unread" href="#notifTujuan">
-              <span class="xui-activity-icon xui-activity-icon-danger" aria-hidden="true"><i class="bi bi-alarm"></i></span>
-              <span class="xui-activity-body">
-                <span class="xui-activity-title"><span class="visually-hidden">Belum dibaca. </span>Ada 10 tugas terlambat</span>
-                <span class="xui-activity-text">Ambil router cadangan dari gudang, Perbarui daftar kontak pelanggan</span>
-                <time class="xui-activity-time">10 jam lalu</time>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="xui-activity-item" href="#notifTujuan">
-              <span class="xui-activity-icon" aria-hidden="true"><i class="bi bi-journal-text"></i></span>
-              <span class="xui-activity-body">
-                <span class="xui-activity-title">Laporan mingguan: Daily Task</span>
-                <span class="xui-activity-text">1 selesai, 2 terlambat, 1 macet</span>
-                <time class="xui-activity-time">6 hari lalu</time>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="xui-activity-item" href="#notifTujuan">
-              <span class="xui-activity-icon xui-activity-icon-warning" aria-hidden="true"><i class="bi bi-calendar-event"></i></span>
-              <span class="xui-activity-body">
-                <span class="xui-activity-title">"Susun ringkasan gangguan mingguan" jatuh tempo besok</span>
-                <span class="xui-activity-text">Daily Task</span>
-                <time class="xui-activity-time">6 hari lalu</time>
-              </span>
-            </a>
-          </li>
-      </ol>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+      <button type="button" class="xui-navbar-profile" aria-label="Menu akun Dewi Lestari" aria-expanded="false">
+        <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span>
+        <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Dewi Lestari</span><span class="xui-navbar-profile-role">Editor</span></span>
+        <i class="bi bi-chevron-down" aria-hidden="true"></i>
+      </button>
     </div>
-  </section>
-</main>
+  </header>
+  <main class="xui-page">
+    <header class="xui-page-hero">
+      <div class="xui-page-hero-main">
+        <p class="xui-eyebrow mb-0">Kotak masuk</p>
+        <h1 class="xui-page-hero-title">Notifikasi</h1>
+        <p class="xui-page-hero-text">Semua pemberitahuan tentang tugas dan board Anda.</p>
+      </div>
+      <i class="bi bi-bell xui-page-hero-mark" aria-hidden="true"></i>
+    </header>
+    <section class="card xui-card">
+      <div class="card-body vstack gap-4">
+        <div class="xui-toolbar">
+          <div class="xui-segmented" role="radiogroup" aria-label="Jenis notifikasi">
+            <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="semua" checked><span>Semua</span></label>
+            <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="belum"><span>Belum dibaca</span></label>
+            <label class="xui-segmented-option"><input type="radio" name="notifJenis" value="sebutan"><span>Sebutan</span></label>
+          </div>
+          <div class="xui-toolbar-end">
+            <button type="button" class="xui-button btn-text theme-secondary btn-sm"><i class="bi bi-check2-all" aria-hidden="true"></i><span>Tandai semua sudah dibaca</span></button>
+          </div>
+        </div>
+        <ol class="xui-activity" aria-label="Notifikasi">
+            <li>
+              <a class="xui-activity-item xui-activity-item-unread" href="#notifTujuan">
+                <span class="xui-activity-icon xui-activity-icon-danger" aria-hidden="true"><i class="bi bi-alarm"></i></span>
+                <span class="xui-activity-body">
+                  <span class="xui-activity-title"><span class="visually-hidden">Belum dibaca. </span>Ada 10 tugas terlambat</span>
+                  <span class="xui-activity-text">Ambil router cadangan dari gudang, Perbarui daftar kontak pelanggan</span>
+                  <time class="xui-activity-time">10 jam lalu</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="xui-activity-item" href="#notifTujuan">
+                <span class="xui-activity-icon" aria-hidden="true"><i class="bi bi-journal-text"></i></span>
+                <span class="xui-activity-body">
+                  <span class="xui-activity-title">Laporan mingguan: Daily Task</span>
+                  <span class="xui-activity-text">1 selesai, 2 terlambat, 1 macet</span>
+                  <time class="xui-activity-time">6 hari lalu</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="xui-activity-item" href="#notifTujuan">
+                <span class="xui-activity-icon xui-activity-icon-warning" aria-hidden="true"><i class="bi bi-calendar-event"></i></span>
+                <span class="xui-activity-body">
+                  <span class="xui-activity-title">"Susun ringkasan gangguan mingguan" jatuh tempo besok</span>
+                  <span class="xui-activity-text">Daily Task</span>
+                  <time class="xui-activity-time">6 hari lalu</time>
+                </span>
+              </a>
+            </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+</div>
 ```
 PREVIEW
 
@@ -10733,120 +11361,142 @@ Halaman log aktivitas mencatat siapa melakukan apa dan kapan. Contoh ini mengiku
 
 Susunan dari atas ke bawah:
 
-1. Page Hero dengan pil keterangan (`span.xui-page-hero-pill`).
-2. Card "Umpan kejadian" berisi Chip Filter jenis kejadian, kotak cari, dan Select jumlah baris.
-3. Activity Feed bentuk kartu (`xui-activity-cards`). Kejadian dikelompokkan per tanggal dengan `li.xui-activity-group`.
-4. Setiap kartu berisi lambang kotak, Badge jenis kejadian, waktu, pelaku, rincian di kotak abu-abu, dan kode kejadian huruf mono.
-5. Pagination.
+1. Navbar judul halaman (lihat bagian "Kerangka setiap halaman" di Pola Layout). Kode React di bawah hanya berisi `main`. Navbar-nya dipasang sekali di kerangka aplikasi.
+2. Page Hero dengan pil keterangan (`span.xui-page-hero-pill`).
+3. Card "Umpan kejadian" berisi Chip Filter jenis kejadian, kotak cari, dan Select jumlah baris.
+4. Activity Feed bentuk kartu (`xui-activity-cards`). Kejadian dikelompokkan per tanggal dengan `li.xui-activity-group`.
+5. Setiap kartu berisi lambang kotak, Badge jenis kejadian, waktu, pelaku, rincian di kotak abu-abu, dan kode kejadian huruf mono.
+6. Pagination.
 
 Kode HTML:
 
 ```html
-<main class="xui-page">
-  <header class="xui-page-hero">
-    <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Log aktivitas</p>
-      <h1 class="xui-page-hero-title">Linimasa sistem</h1>
-      <p class="xui-page-hero-text">Semua kejadian penting di ruang kerja ini.</p>
-      <div class="xui-page-hero-actions">
-        <span class="xui-page-hero-pill">Pemilik · 917 entri</span>
+<div class="xui-shell xui-preview-short">
+  <header class="navbar xui-navbar">
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Buka menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+    <p class="xui-navbar-title">Log aktivitas</p>
+    <div class="xui-navbar-actions">
+      <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas Command K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-primary" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+      <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa">
+        <label class="xui-segmented-option"><input type="radio" name="logNavBahasa" value="en"><span>EN</span></label>
+        <label class="xui-segmented-option"><input type="radio" name="logNavBahasa" value="id" checked><span>ID</span></label>
       </div>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+      <button type="button" class="xui-navbar-profile" aria-label="Menu akun Dewi Lestari" aria-expanded="false">
+        <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span>
+        <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Dewi Lestari</span><span class="xui-navbar-profile-role">Editor</span></span>
+        <i class="bi bi-chevron-down" aria-hidden="true"></i>
+      </button>
     </div>
-    <i class="bi bi-clock-history xui-page-hero-mark" aria-hidden="true"></i>
   </header>
-  <section class="card xui-card">
-    <header class="card-header">
-      <div class="min-w-0">
-        <h2 class="xui-card-title">Umpan kejadian</h2>
-        <p class="xui-card-subtitle">Kejadian terbaru ada di atas.</p>
+  <main class="xui-page">
+    <header class="xui-page-hero">
+      <div class="xui-page-hero-main">
+        <p class="xui-eyebrow mb-0">Log aktivitas</p>
+        <h1 class="xui-page-hero-title">Linimasa sistem</h1>
+        <p class="xui-page-hero-text">Semua kejadian penting di ruang kerja ini.</p>
+        <div class="xui-page-hero-actions">
+          <span class="xui-page-hero-pill">Pemilik · 917 entri</span>
+        </div>
       </div>
+      <i class="bi bi-clock-history xui-page-hero-mark" aria-hidden="true"></i>
     </header>
-    <div class="card-body vstack gap-4">
-      <div class="xui-chip-group" role="group" aria-label="Jenis kejadian">
-        <button type="button" class="chip xui-chip active" aria-pressed="true">Semua aktivitas</button>
-        <button type="button" class="chip xui-chip" aria-pressed="false">Masuk / keluar</button>
-        <button type="button" class="chip xui-chip" aria-pressed="false">Tugas</button>
-        <button type="button" class="chip xui-chip" aria-pressed="false">Board</button>
-        <button type="button" class="chip xui-chip" aria-pressed="false">Anggota</button>
-        <button type="button" class="chip xui-chip" aria-pressed="false">Pengaturan</button>
-      </div>
-      <div class="xui-toolbar">
-        <div class="form-field xui-field xui-toolbar-grow">
-          <label for="logCari" class="form-label visually-hidden">Cari kejadian</label>
-          <div class="xui-search">
-            <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
-            <input type="search" class="form-control xui-input xui-search-input" id="logCari" placeholder="Cari nama, email, atau kode kejadian">
-            <span class="xui-search-end"></span>
+    <section class="card xui-card">
+      <header class="card-header">
+        <div class="min-w-0">
+          <h2 class="xui-card-title">Umpan kejadian</h2>
+          <p class="xui-card-subtitle">Kejadian terbaru ada di atas.</p>
+        </div>
+      </header>
+      <div class="card-body vstack gap-4">
+        <div class="xui-chip-group" role="group" aria-label="Jenis kejadian">
+          <button type="button" class="chip xui-chip active" aria-pressed="true">Semua aktivitas</button>
+          <button type="button" class="chip xui-chip" aria-pressed="false">Masuk / keluar</button>
+          <button type="button" class="chip xui-chip" aria-pressed="false">Tugas</button>
+          <button type="button" class="chip xui-chip" aria-pressed="false">Board</button>
+          <button type="button" class="chip xui-chip" aria-pressed="false">Anggota</button>
+          <button type="button" class="chip xui-chip" aria-pressed="false">Pengaturan</button>
+        </div>
+        <div class="xui-toolbar">
+          <div class="form-field xui-field xui-toolbar-grow">
+            <label for="logCari" class="form-label visually-hidden">Cari kejadian</label>
+            <div class="xui-search">
+              <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
+              <input type="search" class="form-control xui-input xui-search-input" id="logCari" placeholder="Cari nama, email, atau kode kejadian">
+              <span class="xui-search-end"></span>
+            </div>
+          </div>
+          <div class="xui-toolbar-end">
+            <span class="xui-menu-wrap">
+              <button type="button" class="xui-select-trigger" data-bs-toggle="menu" aria-haspopup="listbox" aria-expanded="false" aria-label="Baris per halaman: 50 baris">
+                <span class="xui-select-value">50 baris</span>
+                <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
+              </button>
+              <div class="menu xui-menu xui-select-menu" role="listbox" aria-label="Baris per halaman">
+                <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>25 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+                <button type="button" class="menu-item xui-select-option" role="option" aria-selected="true"><span>50 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+                <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>100 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
+              </div>
+            </span>
           </div>
         </div>
-        <div class="xui-toolbar-end">
-          <span class="xui-menu-wrap">
-            <button type="button" class="xui-select-trigger" data-bs-toggle="menu" aria-haspopup="listbox" aria-expanded="false" aria-label="Baris per halaman: 50 baris">
-              <span class="xui-select-value">50 baris</span>
-              <i class="bi bi-chevron-down xui-select-caret" aria-hidden="true"></i>
-            </button>
-            <div class="menu xui-menu xui-select-menu" role="listbox" aria-label="Baris per halaman">
-              <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>25 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
-              <button type="button" class="menu-item xui-select-option" role="option" aria-selected="true"><span>50 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
-              <button type="button" class="menu-item xui-select-option" role="option" aria-selected="false"><span>100 baris</span><i class="bi bi-check-lg xui-select-check" aria-hidden="true"></i></button>
-            </div>
-          </span>
+        <ol class="xui-activity xui-activity-cards" aria-label="Log aktivitas">
+          <li class="xui-activity-group" role="presentation">Sabtu, 12 Desember 2026</li>
+          <li>
+            <article class="xui-activity-card">
+              <span class="xui-activity-icon xui-activity-icon-square xui-activity-icon-success" aria-hidden="true"><i class="bi bi-box-arrow-in-right"></i></span>
+              <div class="xui-activity-body">
+                <div class="xui-activity-card-head">
+                  <span class="badge xui-badge xui-badge-pill badge-subtle theme-success">Masuk</span>
+                  <time class="xui-activity-time">4 menit lalu</time>
+                </div>
+                <div class="xui-activity-actor">
+                  <span class="avatar xui-avatar" aria-hidden="true">DL</span>
+                  <span><span class="xui-activity-actor-name">Dewi Lestari</span><span class="xui-activity-actor-text">dewi.lestari@contoh.co.id</span></span>
+                </div>
+                  <dl class="xui-activity-details">
+                    <div><dt>Metode:</dt><dd>password</dd></div>
+                    <div><dt>Email:</dt><dd>dewi.lestari@contoh.co.id</dd></div>
+                  </dl>
+                <p class="xui-activity-code"><code>auth.sign_in</code> · 192.168.65.1</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="xui-activity-card">
+              <span class="xui-activity-icon xui-activity-icon-square" aria-hidden="true"><i class="bi bi-box-arrow-right"></i></span>
+              <div class="xui-activity-body">
+                <div class="xui-activity-card-head">
+                  <span class="badge xui-badge xui-badge-pill badge-subtle theme-secondary">Keluar</span>
+                  <time class="xui-activity-time">24 menit lalu</time>
+                </div>
+                <div class="xui-activity-actor">
+                  <span class="avatar xui-avatar" aria-hidden="true">DL</span>
+                  <span><span class="xui-activity-actor-name">Dewi Lestari</span><span class="xui-activity-actor-text">dewi.lestari@contoh.co.id</span></span>
+                </div>
+                <p class="xui-activity-code"><code>auth.sign_out</code> · 192.168.65.1</p>
+              </div>
+            </article>
+          </li>
+        </ol>
+        <div class="xui-pagination-bar">
+          <p class="xui-pagination-summary" role="status"><span>Menampilkan 1–2 dari 917</span><strong class="xui-pagination-page">Halaman 1 / 3</strong></p>
+          <nav aria-label="Halaman log aktivitas">
+            <ul class="pagination xui-pagination">
+              <li class="page-item disabled"><button type="button" class="page-link xui-pagination-step" disabled><i class="bi bi-chevron-left" aria-hidden="true"></i><span>Sebelumnya</span></button></li>
+              <li class="page-item active"><button type="button" class="page-link" aria-label="Halaman 1" aria-current="page">1</button></li>
+              <li class="page-item"><button type="button" class="page-link" aria-label="Halaman 2">2</button></li>
+              <li class="page-item"><button type="button" class="page-link" aria-label="Halaman 3">3</button></li>
+              <li class="page-item"><button type="button" class="page-link xui-pagination-step"><span>Berikutnya</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button></li>
+            </ul>
+          </nav>
         </div>
       </div>
-      <ol class="xui-activity xui-activity-cards" aria-label="Log aktivitas">
-        <li class="xui-activity-group" role="presentation">Sabtu, 12 Desember 2026</li>
-        <li>
-          <article class="xui-activity-card">
-            <span class="xui-activity-icon xui-activity-icon-square xui-activity-icon-success" aria-hidden="true"><i class="bi bi-box-arrow-in-right"></i></span>
-            <div class="xui-activity-body">
-              <div class="xui-activity-card-head">
-                <span class="badge xui-badge xui-badge-pill badge-subtle theme-success">Masuk</span>
-                <time class="xui-activity-time">4 menit lalu</time>
-              </div>
-              <div class="xui-activity-actor">
-                <span class="avatar xui-avatar" aria-hidden="true">DL</span>
-                <span><span class="xui-activity-actor-name">Dewi Lestari</span><span class="xui-activity-actor-text">dewi.lestari@contoh.co.id</span></span>
-              </div>
-                <dl class="xui-activity-details">
-                  <div><dt>Metode:</dt><dd>password</dd></div>
-                  <div><dt>Email:</dt><dd>dewi.lestari@contoh.co.id</dd></div>
-                </dl>
-              <p class="xui-activity-code"><code>auth.sign_in</code> · 192.168.65.1</p>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article class="xui-activity-card">
-            <span class="xui-activity-icon xui-activity-icon-square" aria-hidden="true"><i class="bi bi-box-arrow-right"></i></span>
-            <div class="xui-activity-body">
-              <div class="xui-activity-card-head">
-                <span class="badge xui-badge xui-badge-pill badge-subtle theme-secondary">Keluar</span>
-                <time class="xui-activity-time">24 menit lalu</time>
-              </div>
-              <div class="xui-activity-actor">
-                <span class="avatar xui-avatar" aria-hidden="true">DL</span>
-                <span><span class="xui-activity-actor-name">Dewi Lestari</span><span class="xui-activity-actor-text">dewi.lestari@contoh.co.id</span></span>
-              </div>
-              <p class="xui-activity-code"><code>auth.sign_out</code> · 192.168.65.1</p>
-            </div>
-          </article>
-        </li>
-      </ol>
-      <div class="xui-pagination-bar">
-        <p class="xui-pagination-summary" role="status"><span>Menampilkan 1–2 dari 917</span><strong class="xui-pagination-page">Halaman 1 / 3</strong></p>
-        <nav aria-label="Halaman log aktivitas">
-          <ul class="pagination xui-pagination">
-            <li class="page-item disabled"><button type="button" class="page-link xui-pagination-step" disabled><i class="bi bi-chevron-left" aria-hidden="true"></i><span>Sebelumnya</span></button></li>
-            <li class="page-item active"><button type="button" class="page-link" aria-label="Halaman 1" aria-current="page">1</button></li>
-            <li class="page-item"><button type="button" class="page-link" aria-label="Halaman 2">2</button></li>
-            <li class="page-item"><button type="button" class="page-link" aria-label="Halaman 3">3</button></li>
-            <li class="page-item"><button type="button" class="page-link xui-pagination-step"><span>Berikutnya</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button></li>
-          </ul>
-        </nav>
-      </div>
-    </div>
-  </section>
-</main>
+    </section>
+  </main>
+</div>
 ```
 PREVIEW
 
@@ -10944,64 +11594,86 @@ Halaman ini menampilkan catatan rilis, yaitu daftar perubahan di setiap versi. C
 
 Susunan dari atas ke bawah:
 
-1. Page Hero dengan tombol "Bantuan dan panduan".
-2. Satu Card untuk setiap versi. Versi terbaru di atas.
-3. Kepala kartu `div.xui-release-head`: nomor versi, tanggal, dan jumlah perubahan di kanan (`span.xui-release-meta`).
-4. Ringkasan satu kalimat.
-5. Label bagian `p.xui-release-label` (Ditingkatkan, Diperbaiki, Baru) dengan ikon, lalu daftar `ul.xui-release-list`. Setiap butir diawali kalimat tebal.
+1. Navbar judul halaman (lihat bagian "Kerangka setiap halaman" di Pola Layout). Kode React di bawah hanya berisi `main`. Navbar-nya dipasang sekali di kerangka aplikasi.
+2. Page Hero dengan tombol "Bantuan dan panduan".
+3. Satu Card untuk setiap versi. Versi terbaru di atas.
+4. Kepala kartu `div.xui-release-head`: nomor versi, tanggal, dan jumlah perubahan di kanan (`span.xui-release-meta`).
+5. Ringkasan satu kalimat.
+6. Label bagian `p.xui-release-label` (Ditingkatkan, Diperbaiki, Baru) dengan ikon, lalu daftar `ul.xui-release-list`. Setiap butir diawali kalimat tebal.
 
 Kode HTML:
 
 ```html
-<main class="xui-page">
-  <header class="xui-page-hero">
-    <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Kabar terbaru</p>
-      <h1 class="xui-page-hero-title">Yang baru</h1>
-      <p class="xui-page-hero-text">Catatan perubahan di setiap versi aplikasi.</p>
-      <div class="xui-page-hero-actions">
-        <button type="button" class="xui-button xui-button-pill btn-outline theme-secondary btn-sm"><i class="bi bi-book" aria-hidden="true"></i><span>Bantuan dan panduan</span></button>
+<div class="xui-shell xui-preview-short">
+  <header class="navbar xui-navbar">
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Buka menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+    <p class="xui-navbar-title">Yang baru</p>
+    <div class="xui-navbar-actions">
+      <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas Command K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-primary" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+      <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa">
+        <label class="xui-segmented-option"><input type="radio" name="baruNavBahasa" value="en"><span>EN</span></label>
+        <label class="xui-segmented-option"><input type="radio" name="baruNavBahasa" value="id" checked><span>ID</span></label>
       </div>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+      <button type="button" class="xui-navbar-profile" aria-label="Menu akun Dewi Lestari" aria-expanded="false">
+        <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span>
+        <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Dewi Lestari</span><span class="xui-navbar-profile-role">Editor</span></span>
+        <i class="bi bi-chevron-down" aria-hidden="true"></i>
+      </button>
     </div>
-    <i class="bi bi-stars xui-page-hero-mark" aria-hidden="true"></i>
   </header>
-  <section class="card xui-card">
-    <div class="card-body vstack gap-4">
-      <div class="xui-release-head">
-        <h2 class="xui-card-title">Versi 2026.12.12.6</h2>
-        <span class="xui-text-muted">12 Desember 2026</span>
-        <span class="xui-release-meta">2 diperbaiki · 1 baru</span>
+  <main class="xui-page">
+    <header class="xui-page-hero">
+      <div class="xui-page-hero-main">
+        <p class="xui-eyebrow mb-0">Kabar terbaru</p>
+        <h1 class="xui-page-hero-title">Yang baru</h1>
+        <p class="xui-page-hero-text">Catatan perubahan di setiap versi aplikasi.</p>
+        <div class="xui-page-hero-actions">
+          <button type="button" class="xui-button xui-button-pill btn-outline theme-secondary btn-sm"><i class="bi bi-book" aria-hidden="true"></i><span>Bantuan dan panduan</span></button>
+        </div>
       </div>
-      <p class="mb-0">Rilis ini merapikan board dan menambah ringkasan mingguan.</p>
-      <p class="xui-release-label"><i class="bi bi-arrow-up-circle" aria-hidden="true"></i>Ditingkatkan</p>
-      <ul class="xui-release-list">
-        <li><strong>Board lebih cepat.</strong> Daftar tugas panjang kini dimuat bertahap. <a href="#baruPanduan">Baca di panduan</a></li>
-      </ul>
-      <p class="xui-release-label"><i class="bi bi-wrench" aria-hidden="true"></i>Diperbaiki</p>
-      <ul class="xui-release-list">
-        <li><strong>Tenggat salah zona waktu.</strong> Tanggal kini mengikuti zona waktu profil. <a href="#baruPanduan">Baca di panduan</a></li>
-      </ul>
-      <p class="xui-release-label"><i class="bi bi-plus-circle" aria-hidden="true"></i>Baru</p>
-      <ul class="xui-release-list">
-        <li><strong>Laporan mingguan.</strong> Ringkasan tugas dikirim setiap Senin pagi. <a href="#baruPanduan">Baca di panduan</a></li>
-      </ul>
-    </div>
-  </section>
-  <section class="card xui-card">
-    <div class="card-body vstack gap-4">
-      <div class="xui-release-head">
-        <h2 class="xui-card-title">Versi 2026.12.05.2</h2>
-        <span class="xui-text-muted">5 Desember 2026</span>
-        <span class="xui-release-meta">1 diperbaiki</span>
+      <i class="bi bi-stars xui-page-hero-mark" aria-hidden="true"></i>
+    </header>
+    <section class="card xui-card">
+      <div class="card-body vstack gap-4">
+        <div class="xui-release-head">
+          <h2 class="xui-card-title">Versi 2026.12.12.6</h2>
+          <span class="xui-text-muted">12 Desember 2026</span>
+          <span class="xui-release-meta">2 diperbaiki · 1 baru</span>
+        </div>
+        <p class="mb-0">Rilis ini merapikan board dan menambah ringkasan mingguan.</p>
+        <p class="xui-release-label"><i class="bi bi-arrow-up-circle" aria-hidden="true"></i>Ditingkatkan</p>
+        <ul class="xui-release-list">
+          <li><strong>Board lebih cepat.</strong> Daftar tugas panjang kini dimuat bertahap. <a href="#baruPanduan">Baca di panduan</a></li>
+        </ul>
+        <p class="xui-release-label"><i class="bi bi-wrench" aria-hidden="true"></i>Diperbaiki</p>
+        <ul class="xui-release-list">
+          <li><strong>Tenggat salah zona waktu.</strong> Tanggal kini mengikuti zona waktu profil. <a href="#baruPanduan">Baca di panduan</a></li>
+        </ul>
+        <p class="xui-release-label"><i class="bi bi-plus-circle" aria-hidden="true"></i>Baru</p>
+        <ul class="xui-release-list">
+          <li><strong>Laporan mingguan.</strong> Ringkasan tugas dikirim setiap Senin pagi. <a href="#baruPanduan">Baca di panduan</a></li>
+        </ul>
       </div>
-      <p class="mb-0">Perbaikan kecil pada notifikasi.</p>
-      <p class="xui-release-label"><i class="bi bi-wrench" aria-hidden="true"></i>Diperbaiki</p>
-      <ul class="xui-release-list">
-        <li><strong>Notifikasi ganda.</strong> Satu kejadian kini hanya mengirim satu notifikasi. <a href="#baruPanduan">Baca di panduan</a></li>
-      </ul>
-    </div>
-  </section>
-</main>
+    </section>
+    <section class="card xui-card">
+      <div class="card-body vstack gap-4">
+        <div class="xui-release-head">
+          <h2 class="xui-card-title">Versi 2026.12.05.2</h2>
+          <span class="xui-text-muted">5 Desember 2026</span>
+          <span class="xui-release-meta">1 diperbaiki</span>
+        </div>
+        <p class="mb-0">Perbaikan kecil pada notifikasi.</p>
+        <p class="xui-release-label"><i class="bi bi-wrench" aria-hidden="true"></i>Diperbaiki</p>
+        <ul class="xui-release-list">
+          <li><strong>Notifikasi ganda.</strong> Satu kejadian kini hanya mengirim satu notifikasi. <a href="#baruPanduan">Baca di panduan</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
 ```
 PREVIEW
 
@@ -11066,10 +11738,11 @@ Halaman panduan menampilkan dokumen panjang dengan daftar isi. Contoh ini mengik
 
 Susunan dari atas ke bawah:
 
-1. Page Hero dengan pil keterangan versi dan tombol "Cetak / PDF".
-2. Tata letak `div.xui-doc`: daftar isi di kiri, isi di kanan. Di layar di bawah 1024px keduanya menumpuk.
-3. Daftar isi: Search Input, jumlah bagian, label kelompok `p.xui-doc-nav-label`, dan tautan `a.xui-doc-link`. Tautan aktif berlatar krem.
-4. Isi: `div.xui-doc-content` berisi judul, paragraf, daftar, catatan krem (Alert varian `note`), dan Table.
+1. Navbar judul halaman (lihat bagian "Kerangka setiap halaman" di Pola Layout). Kode React di bawah hanya berisi `main`. Navbar-nya dipasang sekali di kerangka aplikasi.
+2. Page Hero dengan pil keterangan versi dan tombol "Cetak / PDF".
+3. Tata letak `div.xui-doc`: daftar isi di kiri, isi di kanan. Di layar di bawah 1024px keduanya menumpuk.
+4. Daftar isi: Search Input, jumlah bagian, label kelompok `p.xui-doc-nav-label`, dan tautan `a.xui-doc-link`. Tautan aktif berlatar krem.
+5. Isi: `div.xui-doc-content` berisi judul, paragraf, daftar, catatan krem (Alert varian `note`), dan Table.
 
 Aturan:
 
@@ -11079,75 +11752,96 @@ Aturan:
 Kode HTML:
 
 ```html
-<main class="xui-page">
-  <header class="xui-page-hero">
-    <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Dokumen</p>
-      <h1 class="xui-page-hero-title">Panduan pengguna</h1>
-      <p class="xui-page-hero-text">Cara memakai setiap bagian aplikasi, langkah demi langkah.</p>
-      <div class="xui-page-hero-actions">
-        <span class="xui-page-hero-pill">Versi 2026.12.12.6</span>
-        <span class="xui-page-hero-pill">Diperbarui 12 Des 2026</span>
-        <button type="button" class="xui-button xui-button-pill btn-outline theme-secondary btn-sm"><i class="bi bi-printer" aria-hidden="true"></i><span>Cetak / PDF</span></button>
+<div class="xui-shell xui-preview-short">
+  <header class="navbar xui-navbar">
+    <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Buka menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+    <p class="xui-navbar-title">Bantuan dan panduan</p>
+    <div class="xui-navbar-actions">
+      <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas Command K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-primary" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+      <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa">
+        <label class="xui-segmented-option"><input type="radio" name="panduanNavBahasa" value="en"><span>EN</span></label>
+        <label class="xui-segmented-option"><input type="radio" name="panduanNavBahasa" value="id" checked><span>ID</span></label>
       </div>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+      <button type="button" class="xui-navbar-profile" aria-label="Menu akun Dewi Lestari" aria-expanded="false">
+        <span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span>
+        <span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Dewi Lestari</span><span class="xui-navbar-profile-role">Editor</span></span>
+        <i class="bi bi-chevron-down" aria-hidden="true"></i>
+      </button>
     </div>
-    <i class="bi bi-journal-text xui-page-hero-mark" aria-hidden="true"></i>
   </header>
-  <div class="xui-doc">
-    <aside class="card xui-card xui-card-sm">
-      <div class="card-body vstack gap-3">
-        <div class="form-field xui-field">
-          <label for="panduanCari" class="form-label visually-hidden">Cari di panduan</label>
-          <div class="xui-search">
-            <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
-            <input type="search" class="form-control xui-input xui-search-input" id="panduanCari" placeholder="Cari di panduan">
-            <span class="xui-search-end"></span>
+  <main class="xui-page">
+    <header class="xui-page-hero">
+      <div class="xui-page-hero-main">
+        <p class="xui-eyebrow mb-0">Dokumen</p>
+        <h1 class="xui-page-hero-title">Panduan pengguna</h1>
+        <p class="xui-page-hero-text">Cara memakai setiap bagian aplikasi, langkah demi langkah.</p>
+        <div class="xui-page-hero-actions">
+          <span class="xui-page-hero-pill">Versi 2026.12.12.6</span>
+          <span class="xui-page-hero-pill">Diperbarui 12 Des 2026</span>
+          <button type="button" class="xui-button xui-button-pill btn-outline theme-secondary btn-sm"><i class="bi bi-printer" aria-hidden="true"></i><span>Cetak / PDF</span></button>
+        </div>
+      </div>
+      <i class="bi bi-journal-text xui-page-hero-mark" aria-hidden="true"></i>
+    </header>
+    <div class="xui-doc">
+      <aside class="card xui-card xui-card-sm">
+        <div class="card-body vstack gap-3">
+          <div class="form-field xui-field">
+            <label for="panduanCari" class="form-label visually-hidden">Cari di panduan</label>
+            <div class="xui-search">
+              <i class="bi bi-search xui-search-icon" aria-hidden="true"></i>
+              <input type="search" class="form-control xui-input xui-search-input" id="panduanCari" placeholder="Cari di panduan">
+              <span class="xui-search-end"></span>
+            </div>
+          </div>
+          <p class="xui-text-muted fs-sm mb-0">38 bagian</p>
+          <nav aria-label="Daftar isi panduan">
+            <p class="xui-doc-nav-label">Mulai</p>
+            <ul class="xui-doc-nav">
+              <li><a class="xui-doc-link active" href="#panduanMasuk" aria-current="true">Masuk ke aplikasi</a></li>
+              <li><a class="xui-doc-link" href="#panduanProfil">Mengatur profil</a></li>
+            </ul>
+            <p class="xui-doc-nav-label">Board</p>
+            <ul class="xui-doc-nav">
+              <li><a class="xui-doc-link" href="#panduanBoard">Membuat board</a></li>
+              <li><a class="xui-doc-link" href="#panduanGeser">Menggeser tugas</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <article class="card xui-card">
+        <div class="card-body xui-doc-content">
+          <h2 id="panduanMasuk">Masuk ke aplikasi</h2>
+          <p>Buka alamat aplikasi, lalu isi email atau username dan password Anda.</p>
+          <ul>
+            <li>Pakai akun kantor, bukan akun pribadi.</li>
+            <li>Jika lupa password, tekan "Lupa password?" di atas kotak password.</li>
+          </ul>
+          <div class="alert xui-alert xui-alert-note" role="note">
+            <i class="bi bi-lightbulb xui-alert-icon" aria-hidden="true"></i>
+            <div class="xui-alert-content"><div class="xui-alert-text"><strong>Tips.</strong> Tombol "Masuk dengan GX Heart" memakai akun GX Anda tanpa mengetik password.</div></div>
+          </div>
+          <h3>Hak akses setiap role</h3>
+          <div class="xui-table-wrap">
+            <table class="table xui-table">
+              <caption class="visually-hidden">Hak akses setiap role</caption>
+              <thead>
+                <tr><th scope="col">Aksi</th><th scope="col" class="text-center">Super Admin</th><th scope="col" class="text-center">Editor</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Melihat board</td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td></tr>
+                <tr><td>Menghapus board</td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td><td class="text-center"><span class="xui-text-muted">Tidak</span></td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
-        <p class="xui-text-muted fs-sm mb-0">38 bagian</p>
-        <nav aria-label="Daftar isi panduan">
-          <p class="xui-doc-nav-label">Mulai</p>
-          <ul class="xui-doc-nav">
-            <li><a class="xui-doc-link active" href="#panduanMasuk" aria-current="true">Masuk ke aplikasi</a></li>
-            <li><a class="xui-doc-link" href="#panduanProfil">Mengatur profil</a></li>
-          </ul>
-          <p class="xui-doc-nav-label">Board</p>
-          <ul class="xui-doc-nav">
-            <li><a class="xui-doc-link" href="#panduanBoard">Membuat board</a></li>
-            <li><a class="xui-doc-link" href="#panduanGeser">Menggeser tugas</a></li>
-          </ul>
-        </nav>
-      </div>
-    </aside>
-    <article class="card xui-card">
-      <div class="card-body xui-doc-content">
-        <h2 id="panduanMasuk">Masuk ke aplikasi</h2>
-        <p>Buka alamat aplikasi, lalu isi email atau username dan password Anda.</p>
-        <ul>
-          <li>Pakai akun kantor, bukan akun pribadi.</li>
-          <li>Jika lupa password, tekan "Lupa password?" di atas kotak password.</li>
-        </ul>
-        <div class="alert xui-alert xui-alert-note" role="note">
-          <i class="bi bi-lightbulb xui-alert-icon" aria-hidden="true"></i>
-          <div class="xui-alert-content"><div class="xui-alert-text"><strong>Tips.</strong> Tombol "Masuk dengan GX Heart" memakai akun GX Anda tanpa mengetik password.</div></div>
-        </div>
-        <h3>Hak akses setiap role</h3>
-        <div class="xui-table-wrap">
-          <table class="table xui-table">
-            <caption class="visually-hidden">Hak akses setiap role</caption>
-            <thead>
-              <tr><th scope="col">Aksi</th><th scope="col" class="text-center">Super Admin</th><th scope="col" class="text-center">Editor</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Melihat board</td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td></tr>
-              <tr><td>Menghapus board</td><td class="text-center"><i class="bi bi-check-lg" role="img" aria-label="Boleh"></i></td><td class="text-center"><span class="xui-text-muted">Tidak</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </article>
-  </div>
-</main>
+      </article>
+    </div>
+  </main>
+</div>
 ```
 PREVIEW
 
@@ -11548,7 +12242,7 @@ Kode HTML:
 <main class="xui-page xui-page-narrow">
   <header class="xui-page-hero">
     <div class="xui-page-hero-main">
-      <p class="xui-eyebrow mb-0">Management</p>
+      <p class="xui-eyebrow mb-0">Manajemen</p>
       <h1 class="xui-page-hero-title">Ubah pengguna</h1>
       <p class="xui-page-hero-text">Perubahan berlaku setelah Anda menekan "Simpan perubahan".</p>
     </div>
@@ -11764,7 +12458,7 @@ export function HalamanForm({ awal, onSimpan, onHapus, onBatal }: HalamanFormPro
 
   return (
     <main className="xui-page xui-page-narrow">
-      <PageHero eyebrow="Management" title="Ubah pengguna" description={'Perubahan berlaku setelah Anda menekan "Simpan perubahan".'} />
+      <PageHero eyebrow="Manajemen" title="Ubah pengguna" description={'Perubahan berlaku setelah Anda menekan "Simpan perubahan".'} />
       {galatForm ? <Alert tone="danger">{galatForm}</Alert> : null}
 
       <form className="vstack gap-5" noValidate onSubmit={kirim}>
@@ -11862,13 +12556,465 @@ export function HalamanForm({ awal, onSimpan, onHapus, onBatal }: HalamanFormPro
 }
 ```
 
-## 7. Ikon dan Ilustrasi
+## 7. Template Admin
+
+### Apa itu Template Admin
+
+Template Admin adalah aplikasi admin utuh yang siap dijalankan, mirip template admin populer seperti AdminLTE. Bedanya, semua tampilannya memakai komponen dan token DoT UI. Template ini cocok untuk memulai panel admin, helpdesk, atau back office baru.
+
+Isi template:
+
+| Bagian | Isi |
+| --- | --- |
+| Kerangka | Komponen Admin Layout: menu samping setinggi layar, bilah atas, jejak lokasi (Breadcrumb), isi, dan kaki halaman. |
+| Menu | Menu bertingkat satu level. Tombol menu meringkas menu menjadi ikon saja di layar lebar, dan membuka Drawer di layar kecil. Pilihan ringkas disimpan di browser. |
+| Bilah atas | Kotak cari, muat ulang, pilihan bahasa, mode gelap, notifikasi, dan menu profil dengan tombol keluar. |
+| Halaman | Login, dasbor, notifikasi, kotak masuk tiket, analitik, board, log aktivitas, daftar pengguna, ubah pengguna, pengaturan, profil, yang baru, panduan, dan halaman "tidak ditemukan". |
+| Router | Router hash sederhana di `src/router.ts`. Alamat halaman ditulis setelah `#`, misalnya `#/pengguna`. Tidak butuh pengaturan server. |
+
+Template ini memakai dua komponen yang dibuat khusus untuknya: Admin Layout dan Breadcrumb. Keduanya juga bisa dipakai sendiri. Spec lengkapnya ada di bagian Komponen.
+
+### Coba langsung
+
+Pratinjau di bawah adalah halaman dasbor dari template, lengkap dengan kerangkanya. Coba hal berikut:
+
+1. Tekan tombol menu (ikon tiga garis) di kiri bilah atas. Menu samping menjadi ikon saja. Tekan sekali lagi untuk melebarkannya.
+2. Tekan "Tiket" atau "Akun dan sistem" di menu untuk membuka dan menutup submenu.
+3. Tekan tombol "Mode gelap" di kanan atas dokumen ini untuk melihat versi gelapnya.
+
+Tab HTML berisi susunan yang sama persis dengan pratinjau, ditambah sedikit JavaScript untuk tombol ringkas. Tab React berisi kode yang menghasilkan tampilan ini dengan komponen Admin Layout. Di versi React, tombol menu di layar kecil juga membuka menu dari samping (Drawer).
+
+<!-- tabs:mulai -->
+```html
+<div class="xui-admin xui-preview-short">
+  <div class="xui-admin-aside">
+    <a class="xui-admin-brand" href="#templateAdmin-beranda"><span class="xui-logo xui-logo-icon" aria-hidden="true"><svg viewBox="0 0 384 384" fill="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M312.297 40.4036C278.929 13.5048 238.866 0 192 0C136.927 0 91.1406 18.5967 54.6412 55.6794C18.2497 92.8729 0 138.368 0 192.277C0 204.342 1.07987 215.855 2.91564 227.035L312.297 40.4036Z"/><path fill="currentColor" d="M341.669 69.4053L163.6 382.007C172.778 383.225 182.173 384 192 384C247.073 384 292.859 365.514 329.359 328.652C365.858 291.791 384 246.295 384 192.387C384 144.788 369.854 103.942 341.669 69.4053Z"/><path class="xui-logo-accent" d="M282.385 100.953L12.6348 263.785C21.7056 287.695 35.6359 309.391 54.7495 328.652C75.6989 349.906 99.8879 364.849 126.992 373.816L282.385 100.953Z"/></svg></span><span class="xui-admin-brand-name">Project Connect</span></a>
+    <aside class="xui-sidebar">
+      <nav aria-label="Menu utama">
+        <div class="xui-sidebar-group">
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link active" href="#templateAdmin-beranda" aria-current="page"><i class="bi bi-speedometer2" aria-hidden="true"></i><span class="xui-sidebar-label">Dasbor</span></a></li>
+            <li><a class="xui-sidebar-link" href="#templateAdmin-notifikasi"><i class="bi bi-bell" aria-hidden="true"></i><span class="xui-sidebar-label">Notifikasi</span><span class="badge xui-badge theme-danger">3</span></a></li>
+          </ul>
+        </div>
+        <div class="xui-sidebar-group">
+          <p class="xui-sidebar-heading">Kerja</p>
+          <ul class="xui-sidebar-list">
+            <li>
+              <details class="xui-sidebar-sub" open>
+                <summary class="xui-sidebar-link"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span class="xui-sidebar-label">Tiket</span><i class="bi bi-chevron-down xui-sidebar-caret" aria-hidden="true"></i></summary>
+                <ul class="xui-sidebar-sublist">
+                  <li><a class="xui-sidebar-link" href="#templateAdmin-tiket"><span class="xui-sidebar-label">Kotak masuk</span></a></li>
+                  <li><a class="xui-sidebar-link" href="#templateAdmin-analitik"><span class="xui-sidebar-label">Analitik</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li><a class="xui-sidebar-link" href="#templateAdmin-board"><i class="bi bi-kanban" aria-hidden="true"></i><span class="xui-sidebar-label">Daily Task</span></a></li>
+            <li><a class="xui-sidebar-link" href="#templateAdmin-log-aktivitas"><i class="bi bi-clock-history" aria-hidden="true"></i><span class="xui-sidebar-label">Log aktivitas</span></a></li>
+          </ul>
+        </div>
+        <div class="xui-sidebar-group">
+          <p class="xui-sidebar-heading">Manajemen</p>
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link" href="#templateAdmin-pengguna"><i class="bi bi-people" aria-hidden="true"></i><span class="xui-sidebar-label">Pengguna</span></a></li>
+            <li>
+              <details class="xui-sidebar-sub">
+                <summary class="xui-sidebar-link"><i class="bi bi-gear" aria-hidden="true"></i><span class="xui-sidebar-label">Akun dan sistem</span><i class="bi bi-chevron-down xui-sidebar-caret" aria-hidden="true"></i></summary>
+                <ul class="xui-sidebar-sublist">
+                  <li><a class="xui-sidebar-link" href="#templateAdmin-profil"><span class="xui-sidebar-label">Profil saya</span></a></li>
+                  <li><a class="xui-sidebar-link" href="#templateAdmin-pengaturan"><span class="xui-sidebar-label">Pengaturan sistem</span></a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </div>
+        <div class="xui-sidebar-group">
+          <p class="xui-sidebar-heading">Bantuan</p>
+          <ul class="xui-sidebar-list">
+            <li><a class="xui-sidebar-link" href="#templateAdmin-yang-baru"><i class="bi bi-stars" aria-hidden="true"></i><span class="xui-sidebar-label">Yang baru</span></a></li>
+            <li><a class="xui-sidebar-link" href="#templateAdmin-panduan"><i class="bi bi-journal-text" aria-hidden="true"></i><span class="xui-sidebar-label">Panduan pengguna</span></a></li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+  </div>
+  <div class="xui-admin-main">
+    <header class="navbar xui-navbar xui-admin-topbar">
+      <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ringkas menu" aria-expanded="true" data-xui-admin-toggle><i class="bi bi-list" aria-hidden="true"></i></button>
+      <p class="xui-navbar-title">Dasbor</p>
+      <div class="xui-navbar-actions">
+        <button type="button" class="xui-navbar-search" aria-label="Cari, tombol pintas ⌘K"><i class="bi bi-search" aria-hidden="true"></i><span>Cari</span><kbd>⌘K</kbd></button>
+        <button type="button" class="xui-icon-button xui-icon-button-primary xui-icon-button-md" aria-label="Muat ulang"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+        <div class="xui-segmented-wrap">
+          <div class="xui-segmented-row">
+            <div class="xui-segmented xui-segmented-sm" role="radiogroup" aria-label="Bahasa"><label class="xui-segmented-option"><input type="radio" value="en" name="templateBahasa"><span>EN</span></label><label class="xui-segmented-option"><input type="radio" value="id" checked name="templateBahasa"><span>ID</span></label></div>
+          </div>
+        </div>
+        <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-ghost" aria-label="Ganti ke mode gelap" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+        <button type="button" class="xui-icon-button xui-icon-button-md xui-icon-button-soft" aria-label="Notifikasi, 3 belum dibaca"><i class="bi bi-bell" aria-hidden="true"></i></button>
+      <span class="xui-menu-wrap"><button type="button" class="xui-navbar-profile" data-bs-toggle="menu" aria-expanded="false" aria-label="Menu akun Dewi Lestari"><span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span><span class="xui-navbar-profile-text"><span class="xui-navbar-profile-name">Dewi Lestari</span><span class="xui-navbar-profile-role">Editor</span></span><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="menu xui-menu xui-profile-menu" aria-label="Menu akun"><div class="xui-profile-menu-head"><span class="avatar xui-avatar xui-avatar-lg xui-profile-menu-avatar" aria-hidden="true">DL</span><div class="xui-profile-menu-who"><p class="xui-profile-menu-name">Dewi Lestari</p><p class="xui-profile-menu-email">dewi.lestari@contoh.co.id</p></div></div><div class="xui-profile-menu-list"><a class="xui-profile-menu-item" href="#templateAdmin-profil"><span class="xui-profile-menu-icon" aria-hidden="true"><i class="bi bi-person"></i></span><span class="xui-profile-menu-item-body"><span class="xui-profile-menu-title">Profil saya</span></span></a><a class="xui-profile-menu-item" href="#templateAdmin-pengaturan"><span class="xui-profile-menu-icon" aria-hidden="true"><i class="bi bi-gear"></i></span><span class="xui-profile-menu-item-body"><span class="xui-profile-menu-title">Pengaturan</span></span></a></div><div class="xui-profile-menu-foot"><button type="button" class="xui-profile-menu-signout"><i class="bi bi-box-arrow-right" aria-hidden="true"></i><span>Keluar</span></button><span>Versi 2026.12.12.6</span></div></div></span>
+      </div>
+    </header>
+    <div class="xui-admin-content">
+      <div class="xui-admin-crumbs">
+        <nav aria-label="Lokasi halaman" class="xui-breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a class="breadcrumb-link" href="#templateAdmin-beranda"><i class="bi bi-house" aria-hidden="true"></i><span>Beranda</span></a></li>
+            <li class="breadcrumb-divider" aria-hidden="true">
+            </li>
+            <li class="breadcrumb-item" aria-current="page"><span class="breadcrumb-link active"><span>Dasbor</span></span></li>
+          </ol>
+        </nav>
+      </div>
+      <main class="xui-page">
+        <header class="xui-page-hero">
+          <div class="xui-page-hero-main">
+            <p class="xui-eyebrow mb-0">Dasbor</p>
+            <h1 class="xui-page-hero-title">Selamat pagi, Dewi Lestari</h1>
+            <p class="xui-page-hero-text">Ringkasan tiket dan tugas tim hari ini.</p>
+            <div class="xui-page-hero-actions">
+              <button type="button" class="xui-button btn-solid theme-primary"><i class="bi bi-plus-lg" aria-hidden="true"></i><span>Buka kotak masuk</span></button>
+            </div>
+          </div>
+        <i class="bi bi-speedometer2 xui-page-hero-mark" aria-hidden="true"></i>
+        </header>
+        <div class="row g-4">
+          <div class="col-12 md:col-6 xl:col-3">
+            <section class="card xui-card xui-card-sm xui-stat-card">
+              <div class="card-body">
+                <span class="xui-stat-card-icon" aria-hidden="true"><i class="bi bi-ticket-perforated"></i></span>
+                <div class="xui-stat-card-main">
+                  <p class="xui-stat-card-label">Tiket terbuka</p>
+                  <p class="xui-stat-card-value">128</p>
+                  <div class="xui-stat-card-foot"><span class="badge xui-badge badge-subtle theme-danger"><i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden">naik</span>12</span><span>dibanding kemarin</span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="col-12 md:col-6 xl:col-3">
+            <section class="card xui-card xui-card-sm xui-stat-card xui-stat-card-success">
+              <div class="card-body">
+                <span class="xui-stat-card-icon" aria-hidden="true"><i class="bi bi-check2-circle"></i></span>
+                <div class="xui-stat-card-main">
+                  <p class="xui-stat-card-label">Selesai hari ini</p>
+                  <p class="xui-stat-card-value">46</p>
+                  <div class="xui-stat-card-foot"><span class="badge xui-badge badge-subtle theme-success"><i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden">naik</span>8%</span><span>dibanding kemarin</span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="col-12 md:col-6 xl:col-3">
+            <section class="card xui-card xui-card-sm xui-stat-card xui-stat-card-info">
+              <div class="card-body">
+                <span class="xui-stat-card-icon" aria-hidden="true"><i class="bi bi-stopwatch"></i></span>
+                <div class="xui-stat-card-main">
+                  <p class="xui-stat-card-label">Respons pertama</p>
+                  <p class="xui-stat-card-value">3m</p>
+                  <div class="xui-stat-card-foot"><span class="badge xui-badge badge-subtle theme-success"><i class="bi bi-arrow-down-right" aria-hidden="true"></i><span class="visually-hidden">turun</span>30d</span><span>rata-rata hari ini</span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="col-12 md:col-6 xl:col-3">
+            <section class="card xui-card xui-card-sm xui-stat-card xui-stat-card-danger">
+              <div class="card-body">
+                <span class="xui-stat-card-icon" aria-hidden="true"><i class="bi bi-exclamation-triangle"></i></span>
+                <div class="xui-stat-card-main">
+                  <p class="xui-stat-card-label">Perlu tindak lanjut</p>
+                  <p class="xui-stat-card-value">6</p>
+                  <div class="xui-stat-card-foot"><span>belum diperiksa setelah H+1</span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 xl:col-8">
+            <section class="card xui-card xui-chart-card">
+              <header class="card-header">
+                <div class="min-w-0">
+                  <h3 class="xui-card-title">Tiket masuk per hari</h3>
+                  <p class="xui-card-subtitle">7 hari terakhir</p>
+                </div>
+              </header>
+              <div class="card-body vstack gap-4">
+                <ul class="xui-chart xui-chart-columns">
+                  <li class="xui-chart-item" style="--_bar: 65.625%;"><span class="xui-chart-label">Sen</span><span class="xui-chart-value">42</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 90.625%;"><span class="xui-chart-label">Sel</span><span class="xui-chart-value">58</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 57.8125%;"><span class="xui-chart-label">Rab</span><span class="xui-chart-value">37</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 100%;"><span class="xui-chart-label">Kam</span><span class="xui-chart-value">64</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 79.6875%;"><span class="xui-chart-label">Jum</span><span class="xui-chart-value">51</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 34.375%;"><span class="xui-chart-label">Sab</span><span class="xui-chart-value">22</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                  <li class="xui-chart-item" style="--_bar: 28.125%;"><span class="xui-chart-label">Min</span><span class="xui-chart-value">18</span><span class="xui-chart-track" aria-hidden="true"><span class="xui-chart-bar"></span></span></li>
+                </ul>
+                <p class="xui-chart-summary">Total 292 tiket, naik 9% dari minggu lalu.</p>
+              </div>
+            </section>
+          </div>
+          <div class="col-12 xl:col-4">
+            <section class="card xui-card">
+              <header class="card-header">
+                <div class="min-w-0">
+                  <h3 class="xui-card-title">Aktivitas terbaru</h3>
+                </div>
+              </header>
+              <div class="card-body" id="templateBahasaEn">
+                <ol class="xui-activity" aria-label="Aktivitas terbaru">
+                  <li>
+                    <div class="xui-activity-item"><span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">HR</span><span class="xui-activity-body"><span class="xui-activity-text">Hisyam memindahkan "Ambil router cadangan" ke Dikerjakan.</span><time class="xui-activity-time">5 menit lalu</time></span></div>
+                  </li>
+                  <li>
+                    <div class="xui-activity-item"><span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">DL</span><span class="xui-activity-body"><span class="xui-activity-text">Dewi menutup tiket CS-20261212-0007.</span><time class="xui-activity-time">24 menit lalu</time></span></div>
+                  </li>
+                  <li>
+                    <div class="xui-activity-item"><span class="avatar xui-avatar xui-avatar-sm" aria-hidden="true">AA</span><span class="xui-activity-body"><span class="xui-activity-text">Abdillah menambah pengguna baru.</span><time class="xui-activity-time">1 jam lalu</time></span></div>
+                  </li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <section class="card xui-card">
+          <header class="card-header">
+            <div class="min-w-0">
+              <h3 class="xui-card-title">Tugas berisiko</h3>
+              <p class="xui-card-subtitle">Tugas yang lewat tenggat atau macet.</p>
+            </div>
+          </header>
+          <div class="card-body" id="templateBahasaId">
+            <div class="xui-table-wrap">
+              <table class="table table-hover xui-table table-sm">
+                <caption class="visually-hidden">Tugas berisiko</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" class="">Tugas</th>
+                    <th scope="col" class="">Board</th>
+                    <th scope="col" class="">Tenggat</th>
+                    <th scope="col" class="">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="">
+                    <td class="">Konfirmasi survei lokasi Denpasar</td>
+                    <td class="">Daily Task</td>
+                    <td class="">5 Des</td>
+                    <td class=""><span class="badge xui-badge badge-subtle theme-danger xui-badge-pill xui-badge-dot">Macet</span></td>
+                  </tr>
+                  <tr class="">
+                    <td class="">Ambil router cadangan dari gudang</td>
+                    <td class="">Daily Task</td>
+                    <td class="">5 Des</td>
+                    <td class=""><span class="badge xui-badge badge-subtle theme-warning xui-badge-pill xui-badge-dot">Dikerjakan</span></td>
+                  </tr>
+                  <tr class="">
+                    <td class="">Perbarui daftar kontak pelanggan</td>
+                    <td class="">Rilis Desember</td>
+                    <td class="">7 Des</td>
+                    <td class=""><span class="badge xui-badge badge-subtle theme-secondary xui-badge-pill xui-badge-dot">Belum mulai</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer class="xui-admin-footer">
+      <div>© 2026 GlobalXtreme</div>
+      <div class="xui-admin-footer-end">Versi 2026.12.12.6</div>
+    </footer>
+  </div>
+</div>
+<script>
+  // Tombol menu: meringkas menu samping menjadi ikon saja, lalu melebarkannya lagi.
+  document.addEventListener('click', function (event) {
+    var tombol = event.target.closest('[data-xui-admin-toggle]');
+    if (!tombol) return;
+    var admin = tombol.closest('.xui-admin');
+    var ringkas = admin.classList.toggle('xui-admin-collapsed');
+    admin.querySelector('.xui-admin-aside .xui-sidebar').classList.toggle('xui-sidebar-rail', ringkas);
+    tombol.setAttribute('aria-expanded', String(!ringkas));
+    tombol.setAttribute('aria-label', ringkas ? 'Lebarkan menu' : 'Ringkas menu');
+  });
+</script>
+```
+
+```tsx
+import { AdminLayout, Badge, IconButton, Logo, Avatar } from '@globalxtreme/dot-ui';
+import type { SidebarGroup } from '@globalxtreme/dot-ui';
+import { HalamanDasbor } from './views/Dasbor';
+
+const MENU: SidebarGroup[] = [
+  {
+    id: 'utama',
+    items: [
+      { id: 'dasbor', label: 'Dasbor', href: '#/', icon: 'speedometer2', active: true },
+      { id: 'notifikasi', label: 'Notifikasi', href: '#/notifikasi', icon: 'bell', badge: <Badge tone="danger" appearance="solid">3</Badge> },
+    ],
+  },
+  {
+    id: 'kerja',
+    heading: 'Kerja',
+    items: [
+      {
+        id: 'tiket',
+        label: 'Tiket',
+        icon: 'ticket-perforated',
+        defaultOpen: true,
+        children: [
+          { id: 'tiket-kotak', label: 'Kotak masuk', href: '#/tiket' },
+          { id: 'tiket-analitik', label: 'Analitik', href: '#/analitik' },
+        ],
+      },
+      { id: 'board', label: 'Daily Task', href: '#/board', icon: 'kanban' },
+      { id: 'log', label: 'Log aktivitas', href: '#/log-aktivitas', icon: 'clock-history' },
+    ],
+  },
+  {
+    id: 'manajemen',
+    heading: 'Manajemen',
+    items: [
+      { id: 'pengguna', label: 'Pengguna', href: '#/pengguna', icon: 'people' },
+      {
+        id: 'akun',
+        label: 'Akun dan sistem',
+        icon: 'gear',
+        children: [
+          { id: 'profil', label: 'Profil saya', href: '#/profil' },
+          { id: 'pengaturan', label: 'Pengaturan sistem', href: '#/pengaturan' },
+        ],
+      },
+    ],
+  },
+];
+
+export function AplikasiAdmin() {
+  return (
+    <AdminLayout
+      brand="Project Connect"
+      logo={<Logo variant="icon" decorative />}
+      title="Dasbor"
+      breadcrumb={[{ label: 'Beranda', href: '#/', icon: 'house' }, { label: 'Dasbor' }]}
+      menu={MENU}
+      actions={
+        <>
+          <IconButton label="Notifikasi, 3 belum dibaca" soft size="md" icon="bell" />
+          <Avatar name="Dewi Lestari" size="sm" />
+        </>
+      }
+      footer="© 2026 GlobalXtreme"
+      footerEnd="Versi 2026.12.12.6"
+    >
+      <HalamanDasbor />
+    </AdminLayout>
+  );
+}
+```
+<!-- tabs:selesai -->
+
+### Susunan folder
+
+Template ada di folder `templates/admin` di repo DoT UI. Susunannya:
+
+```text
+templates/admin/
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── public/favicon.svg
+└── src/
+    ├── main.tsx        # memuat CSS Bootstrap, ikon, DoT UI, lalu App
+    ├── App.tsx         # login, Admin Layout, dan isi bilah atas
+    ├── router.ts       # router hash
+    ├── routes.tsx      # daftar halaman: alamat, judul, jejak lokasi
+    ├── menu.tsx        # isi menu samping
+    ├── data.tsx        # data contoh, ganti dengan data dari API
+    ├── pages/          # halaman contoh, dibangkitkan dari content/pages
+    └── views/          # dasbor dan halaman "tidak ditemukan"
+```
+
+### Membuat proyek baru
+
+Dari repo DoT UI:
+
+1. Bangun paket dan dokumen supaya halaman template terbaru:
+
+```bash
+npm run docs:build
+```
+
+2. Buat proyek baru. Ganti `../helpdesk-admin` dengan folder tujuan:
+
+```bash
+npm run admin:new ../helpdesk-admin
+```
+
+3. Masuk ke folder itu, pasang paket, pasang skill, lalu jalankan:
+
+```bash
+cd ../helpdesk-admin
+npm install
+node node_modules/@globalxtreme/dot-ui/scripts/install-skill.mjs
+npm run dev
+```
+
+4. Buka alamat yang tampil di terminal, biasanya http://localhost:5173. Isi username dan password apa saja untuk masuk.
+
+Dari luar repo DoT UI, setelah paket bisa diunduh dari registry npm tim, langkah 2 diganti dengan:
+
+```bash
+npm exec --package=@globalxtreme/dot-ui -- dot-ui-admin helpdesk-admin
+```
+
+Untuk mencoba template tanpa membuat proyek, jalankan `npm run admin:dev` di repo DoT UI. Perintah ini memakai kode sumber DoT UI langsung.
+
+### Menambah halaman
+
+1. Buat file baru di `src/views/`, misalnya `src/views/Laporan.tsx`. Isinya satu komponen yang mengembalikan `main.xui-page`:
+
+```tsx
+import { Card, PageHero } from '@globalxtreme/dot-ui';
+
+export function HalamanLaporan() {
+  return (
+    <main className="xui-page">
+      <PageHero eyebrow="Kerja" title="Laporan" description="Rekap tiket per bulan." icon="bar-chart" />
+      <Card title="Ringkasan">Isi laporan.</Card>
+    </main>
+  );
+}
+```
+
+2. Daftarkan di `src/routes.tsx`, di dalam `ROUTES`:
+
+```tsx
+{ path: '/laporan', title: 'Laporan', parents: [{ label: 'Kerja' }], render: () => <HalamanLaporan /> },
+```
+
+3. Tambahkan ke menu di `src/menu.tsx`, di kelompok yang cocok:
+
+```tsx
+{ id: 'laporan', label: 'Laporan', href: '#/laporan', icon: 'bar-chart' },
+```
+
+4. Simpan. Halaman langsung muncul di menu, judul bilah atas, dan jejak lokasi.
+
+Untuk submenu, tulis butir dengan `children` dan tanpa `href`, seperti butir "Tiket" di `src/menu.tsx`.
+
+### Aturan template
+
+1. Halaman di `templates/admin/src/pages/` dibangkitkan oleh `npm run docs:build` dari blok kode React di `content/pages/`. Di repo DoT UI, ubah file di `content/pages/`, bukan di `src/pages/`. Di proyek hasil `admin:new`, file itu sudah menjadi milik proyek dan boleh diubah.
+2. Login di template menerima username dan password apa pun. Ganti isi `onMasuk` di `src/App.tsx` dengan panggilan API login sebelum dipakai sungguhan.
+3. Data di `src/data.tsx` hanya contoh. Ganti dengan data dari API.
+
+## 8. Ikon dan Ilustrasi
 
 ### Ikon
 
 DoT UI memakai Bootstrap Icons versi 1.13.2. Ikon dimuat sebagai font. Setiap ikon ditulis sebagai elemen `<i>` dengan dua class: `bi` dan `bi-<nama>`.
 
-> ASUMSI: screenshot menunjukkan ikon bergaya garis tipis, tetapi nama set ikonnya tidak bisa dipastikan. Bootstrap Icons dipilih karena gayanya mirip, resmi dari tim Bootstrap, dan berlisensi MIT.
+> Ketetapan: screenshot menunjukkan ikon bergaya garis tipis, tetapi nama set ikonnya tidak bisa dipastikan. Bootstrap Icons dipilih karena gayanya mirip, resmi dari tim Bootstrap, dan berlisensi MIT.
 
 ```html
 <div class="hstack gap-4 fs-xl">
@@ -11930,7 +13076,7 @@ Jika nanti ilustrasi ditambahkan, ikuti aturan ini:
 3. Ilustrasi hiasan diberi `aria-hidden="true"`.
 4. Foto mengikuti gaya gambar di bagian Brand: komposisi rule of thirds, nuansa terang dan hangat.
 
-## 8. Temuan Inkonsistensi dan Daftar ASUMSI
+## 9. Temuan Inkonsistensi dan Daftar Ketetapan
 
 ### Temuan Inkonsistensi
 
@@ -11999,13 +13145,29 @@ Batas komponen yang sudah dibuat:
 
 Untuk menambah komponen, ikuti alur "Menambah komponen baru" di `CONTRIBUTING.md`.
 
-### Daftar ASUMSI
+### Selisih contoh halaman dengan screenshot
 
-ASUMSI adalah nilai yang tidak terlihat di PPT maupun screenshot. Nilainya dipilih dengan alasan tertulis. Setiap asumsi perlu dikonfirmasi oleh tim desain.
+Hasil audit 0.7.1. Contoh halaman sengaja lebih pendek dari screenshot supaya mudah dibaca. Susunan, warna, dan ukurannya sama. Selisih yang masih ada:
 
-Asumsi umum:
+| Halaman | Selisih | Alasan |
+| --- | --- | --- |
+| Semua halaman | Jumlah baris, kartu, dan butir lebih sedikit. | Contoh cukup menunjukkan pola. Data asli datang dari API. |
+| Semua halaman | Teks Bahasa Indonesia. | Ketetapan 20. |
+| Analitik | Screenshot punya 6 kartu angka dan tombol mata serta perbesar di kepala kartu. Contoh punya 3 kartu dan tombol lipat. | Pola kartunya sama. Tambah kartu dan tombol lewat prop `actions` di Card. |
+| Analitik | Spanduk di screenshot punya cahaya emas bulat di kanan atas. Contoh memakai gradasi lurus. | Cahaya bulat butuh nilai posisi dan ukuran yang tidak bisa diukur pasti dari screenshot. |
+| Kotak masuk tiket | Di screenshot, pilihan rentang tanggal dan kotak cari ada di dua kartu terpisah. Contoh menggabungkannya di satu kartu. | Satu kartu lebih ringkas. Pisahkan jika halaman butuh. |
+| Kotak masuk tiket | Kolom tiket di screenshot berisi banyak label (wilayah, bahasa, VIP). Contoh hanya berisi kode tiket dan pelanggan. | Label tambahan memakai Badge, polanya sama. |
+| Notifikasi | Contoh memberi latar krem pada butir yang belum dibaca. Screenshot tidak menunjukkan butir belum dibaca. | Ketetapan DoT UI. Latar mengikuti warna `--xui-primary-subtle`. |
+| Profil | Rincian akun di screenshot ditulis bertumpuk (label di atas nilai). Contoh memakai dua kolom (`xui-definition`). | Dua kolom lebih mudah dipindai. Bisa diganti dengan susunan bertumpuk. |
+| Login | Hiasan orbit di panel kanan disederhanakan. | Butuh file ilustrasi asli dari tim desain. |
 
-| No | Asumsi | Alasan |
+### Daftar Ketetapan
+
+Ketetapan adalah nilai yang tidak terlihat di PPT maupun screenshot, lalu ditetapkan sebagai standar DoT UI. Alasan setiap ketetapan ditulis di tabel. Untuk mengubahnya, ikuti alur di `CONTRIBUTING.md`.
+
+Ketetapan umum:
+
+| No | Ketetapan | Alasan |
 | --- | --- | --- |
 | 1 | Seluruh mode gelap | Referensi hanya menunjukkan mode terang, kecuali panel gelap di halaman login. Warna gelap diturunkan dari warna panel login (`#0B1020` sampai `#13192C`). |
 | 2 | Set ikon Bootstrap Icons | Nama set ikon di screenshot tidak bisa dipastikan. |
@@ -12030,7 +13192,7 @@ Asumsi umum:
 | 21 | Tampilan tanggal terpilih dan pita rentang di kalender Date Range | Screenshot kalender hanya menunjukkan kalender kosong dengan hari ini. Tanggal terpilih dibuat lingkaran emas penuh dan tanggal di antaranya diberi pita krem, mengikuti warna tombol utama dan latar hari ini. |
 | 22 | Kalender dibuka untuk kotak awal dulu, lalu pindah sendiri ke kotak akhir | Screenshot tidak menunjukkan urutan. Pola ini mengurangi satu klik. |
 
-Asumsi per token, dibangkitkan otomatis dari `tokens/tokens.json`:
+Ketetapan per token, dibangkitkan otomatis dari `tokens/tokens.json`:
 
 | Token | Nilai | Alasan |
 | --- | --- | --- |
@@ -12051,16 +13213,11 @@ Asumsi per token, dibangkitkan otomatis dari `tokens/tokens.json`:
 | `--xui-color-gold-600` | `#E3B947` | Hover tombol utama. Tidak ada screenshot state hover, jadi dibuat sedikit lebih gelap dari gold-500. |
 | `--xui-color-gold-700` | `#D4A937` | Active tombol utama. Tidak ada screenshot state ditekan. |
 | `--xui-color-navy-650` | `#3A3418` | Garis tepi banner di mode gelap. Tidak ada screenshot mode gelap. |
-| `--xui-bg-muted` | `var(--xui-color-slate-100)` | Latar chip netral, input nonaktif, hover baris. Nilai dark ASUMSI. |
 | `--xui-text-muted` | `var(--xui-color-slate-550)` | Teks keterangan dan placeholder. Lihat catatan slate-550. |
-| `--xui-border` | `var(--xui-color-slate-250)` | Garis tepi umum. Nilai dark ASUMSI. |
 | `--xui-primary-hover` | `var(--xui-color-gold-600)` | PPT tidak mendefinisikan state hover. |
 | `--xui-primary-active` | `var(--xui-color-gold-700)` | PPT tidak mendefinisikan state active. |
 | `--xui-success-text` | `var(--xui-color-green-700)` | Lihat catatan green-700. |
 | `--xui-focus-ring` | `var(--xui-color-amber-700)` | Cincin fokus harus kontras 3:1 dengan latar. Kuning brand di atas putih tidak cukup, jadi dipakai amber gelap. |
-| `--xui-gradient-brand-1` | `linear-gradient(135deg, var(--xui-color-yellow-500), var(--xui-color-orange-brand-1))` | Arah 135deg ASUMSI. PPT hanya menulis dua warna ujung. |
-| `--xui-font-display` | `'Neue Haas Grotesk Display', 'Manrope', 'Helvetica Neue', Arial, sans-serif` | Fallback Manrope ASUMSI: tampak dipakai di screenshot Project Connect. |
-| `--xui-font-body` | `'Nimbus Sans', 'Manrope', 'Inter', 'Helvetica Neue', Arial, sans-serif` | Fallback Manrope dan Inter ASUMSI dari screenshot. |
 | `--xui-font-mono` | `ui-monospace, 'SF Mono', Menlo, Consolas, monospace` | Kode tiket di screenshot memakai font monospace. Namanya tidak terbaca. |
 | `--xui-line-height-tight` | `1.2` | Untuk judul. Tidak bisa diukur pasti dari screenshot. |
 | `--xui-line-height-snug` | `1.4` | Untuk teks kecil. |
@@ -12092,7 +13249,7 @@ Asumsi per token, dibangkitkan otomatis dari `tokens/tokens.json`:
 | `--xui-motion-ease-standard` | `cubic-bezier(0.2, 0, 0, 1)` | Gerak umum. |
 | `--xui-motion-ease-overlay` | `cubic-bezier(0.22, 1, 0.36, 1)` | Sama dengan overlay Bootstrap 6. |
 
-## 9. Risiko Alpha dan Cara Upgrade
+## 10. Risiko Alpha dan Cara Upgrade
 
 ### Versi yang dipakai
 
@@ -12228,7 +13385,7 @@ npm run docs:build
 
 Saat Bootstrap 6 stabil dirilis, ulangi langkah yang sama, lalu hapus peringatan alpha dari `content/01-pendahuluan.md`.
 
-## 10. Panduan Implementasi
+## 11. Panduan Implementasi
 
 ### Tiga cara memasang DoT UI
 
@@ -12654,7 +13811,7 @@ Bagian penting dari `package.json` repo DoT UI:
 ```json
 {
   "name": "@globalxtreme/dot-ui",
-  "version": "0.7.0",
+  "version": "0.9.0",
   "exports": {
     ".": {
       "types": "./dist/types/src/index.d.ts",
@@ -12826,13 +13983,13 @@ export function App() {
 
 ```bash
 npm install
-npm install --save-exact @globalxtreme/dot-ui@0.7.0
+npm install --save-exact @globalxtreme/dot-ui@0.9.0
 ```
 
-Belum punya registry? Anda tetap bisa mencoba. Di repo DoT UI jalankan `npm run build`, lalu `npm pack`. Perintah `npm pack` membuat file `globalxtreme-dot-ui-0.7.0.tgz`. Lalu di folder layanan, ganti perintah kedua di atas dengan perintah ini (sesuaikan lokasi filenya):
+Belum punya registry? Anda tetap bisa mencoba. Di repo DoT UI jalankan `npm run build`, lalu `npm pack`. Perintah `npm pack` membuat file `globalxtreme-dot-ui-0.9.0.tgz`. Lalu di folder layanan, ganti perintah kedua di atas dengan perintah ini (sesuaikan lokasi filenya):
 
 ```bash
-npm install --save-exact ../dot-ui/globalxtreme-dot-ui-0.7.0.tgz
+npm install --save-exact ../dot-ui/globalxtreme-dot-ui-0.9.0.tgz
 ```
 
 11. Jalankan layanan:
@@ -12914,7 +14071,7 @@ Arti nomor versi `MAJOR.MINOR.PATCH`: PATCH naik untuk perbaikan kecil, MINOR na
 
 | Kesalahan | Akibat | Cara benar |
 | --- | --- | --- |
-| Menulis `"@globalxtreme/dot-ui": "^0.7.0"`. | Layanan bisa mendapat versi berbeda tanpa disadari. | Pakai `--save-exact`. |
+| Menulis `"@globalxtreme/dot-ui": "^0.9.0"`. | Layanan bisa mendapat versi berbeda tanpa disadari. | Pakai `--save-exact`. |
 | Tidak membuat `.npmrc`. | `npm install` mencari paket di registry publik dan gagal. | Buat `.npmrc` seperti langkah 2. |
 | Menulis `import '@globalxtreme/dot-ui/dist/css/dot-ui.css'`. | Error, karena path itu tidak dibuka oleh paket. | Tulis `import '@globalxtreme/dot-ui/dot-ui.css'`. |
 | Setiap micro-frontend memuat CSS Bootstrap sendiri. | CSS termuat berkali-kali. | Hanya aplikasi induk yang memuat CSS. |
@@ -13016,7 +14173,7 @@ rmdir packages/ui/tokens
 ```json
 {
   "name": "@globalxtreme/dot-ui-tokens",
-  "version": "0.7.0",
+  "version": "0.9.0",
   "description": "Sumber token DoT UI.",
   "type": "module",
   "exports": {
@@ -13060,8 +14217,8 @@ cd ../..
   },
   "dependencies": {
     "@floating-ui/dom": "1.8.0",
-    "@globalxtreme/dot-ui": "0.7.0",
-    "@globalxtreme/dot-ui-tokens": "0.7.0",
+    "@globalxtreme/dot-ui": "0.9.0",
+    "@globalxtreme/dot-ui-tokens": "0.9.0",
     "bootstrap": "6.0.0-alpha.2",
     "bootstrap-icons": "1.13.2",
     "react": "19.3.1",
@@ -13266,7 +14423,7 @@ Cara memilih dengan cepat:
 
 Pindah dari A ke B atau C tidak mengubah kode halaman, karena semua panduan mengimpor dari `@globalxtreme/dot-ui`. Yang berubah hanya cara pasang dan satu baris import CSS.
 
-## 11. Glosarium
+## 12. Glosarium
 
 Daftar istilah yang dipakai di dokumen ini, urut abjad.
 
@@ -13311,3 +14468,226 @@ Daftar istilah yang dipakai di dokumen ini, urut abjad.
 | Variabel CSS | Nilai bernama di CSS, ditulis `--nama` dan dipakai dengan `var(--nama)`. |
 | Varian | Pilihan gaya dari komponen yang sama. |
 | WCAG | Standar internasional aksesibilitas web. DoT UI menargetkan tingkat AA. |
+
+## 13. Yang Baru
+
+### Cara membaca bagian ini
+
+Bagian ini merangkum perubahan setiap versi DoT UI, dari yang terbaru ke yang terlama. Isinya dibuat otomatis oleh `npm run docs:build` dari file `CHANGELOG.md`. Changelog adalah catatan resmi perubahan setiap versi.
+
+Setiap versi berisi kelompok berikut:
+
+- **Ditambah**: token, komponen, atau fitur baru.
+- **Diubah**: perubahan yang tidak merusak kode pemakai.
+- **Diperbaiki**: perbaikan bug.
+- **Deprecated**: hal yang akan dihapus, beserta penggantinya.
+- **Dihapus**: hal yang sudah dihapus.
+- **Catatan migrasi**: langkah mengubah kode pemakai saat naik ke versi itu. Versi dengan label "Perlu migrasi" punya bagian ini.
+
+> Jangan mengubah bagian ini di file dokumen. Tulis perubahan di `CHANGELOG.md`, lalu jalankan `npm run docs:build`.
+
+
+### Versi 0.9.0 (terbaru)
+
+Dirilis 13 Desember 2026. Isi: 3 ditambah · 1 diubah.
+
+#### Ditambah
+
+- Bagian "Yang Baru" di design-system.html dan DESIGN_SYSTEM.md (bagian 13). Isinya semua versi dari 0.1.0 sampai sekarang, yang terbaru di atas. Setiap versi tampil sebagai kartu dengan tanggal, ringkasan jumlah perubahan, daftar Ditambah, Diubah, Diperbaiki, dan Catatan migrasi. Versi terbaru diberi badge "Terbaru". Versi yang punya catatan migrasi diberi badge "Perlu migrasi".
+- Tautan "Yang baru" di bilah atas design-system.html. Badge versi di sebelah nama DoT UI juga membuka bagian ini.
+- `npm run docs:build` membaca `CHANGELOG.md` dan membangkitkan bagian Yang Baru. Build berhenti dengan pesan jelas jika judul versi tidak berbentuk `## X.Y.Z - YYYY-MM-DD`, atau jika versi teratas berbeda dengan `package.json`.
+
+#### Diubah
+
+- Template Admin memakai `@globalxtreme/dot-ui` versi 0.9.0.
+
+### Versi 0.8.1
+
+Dirilis 13 Desember 2026. Isi: 2 diubah · 1 diperbaiki.
+
+#### Diubah
+
+- Template Admin sekarang punya bagian sendiri di dokumentasi (bagian 7), bukan lagi subbagian Pola Layout. Isinya pratinjau hidup kerangka admin dengan dasbor, tab kode HTML dan React, susunan folder, langkah membuat proyek, cara menambah halaman, dan aturan template. Nomor bagian sesudahnya bergeser satu.
+- File content bisa memakai blok `<!-- tabs:mulai -->` dan `<!-- tabs:selesai -->` berisi satu kode html dan satu kode tsx. Di design-system.html, blok ini menjadi pratinjau hidup dengan tab HTML dan React.
+
+#### Diperbaiki
+
+- Admin Layout versi HTML: tombol menu dengan atribut `data-xui-admin-toggle` meringkas dan melebarkan menu. Di mode ringkas, submenu Sidebar disembunyikan.
+
+### Versi 0.8.0
+
+Dirilis 13 Desember 2026. Isi: 6 ditambah · 2 diperbaiki.
+
+#### Ditambah
+
+- Template Admin di `templates/admin/`: aplikasi admin siap jalan mirip AdminLTE, dibangun dari komponen DoT UI. Isinya login, dasbor, 11 halaman contoh, halaman "tidak ditemukan", menu bertingkat yang bisa diringkas, Drawer di layar kecil, mode gelap, dan router hash.
+- Perintah `npm run admin:dev`, `npm run admin:build`, dan `npm run admin:new <folder>`. Perintah `dot-ui-admin` untuk membuat proyek admin dari paket yang sudah terpasang.
+- Komponen Admin Layout: kerangka aplikasi admin dengan menu samping setinggi layar, bilah atas, Breadcrumb, dan kaki halaman.
+- Komponen Breadcrumb: jejak lokasi halaman memakai class `breadcrumb` Bootstrap 6.
+- Sidebar: submenu satu tingkat lewat `children` pada butir menu, dan `defaultOpen`. Prop `href` sekarang boleh kosong untuk butir induk.
+- Bagian "Template Admin" di Pola Layout.
+
+#### Diperbaiki
+
+- `IconButton` sekarang menerima nama ikon berupa teks, misalnya `icon="pencil"`. Sebelumnya teks itu tampil apa adanya, bukan sebagai ikon. Contoh halaman tiket, pengguna, pengaturan, board, dan login memakai bentuk ini.
+- Contoh halaman form memakai label "Manajemen", bukan "Management".
+
+### Versi 0.7.1
+
+Dirilis 13 Desember 2026. Isi: 4 ditambah · 1 diubah · 3 diperbaiki.
+
+Hasil audit menyeluruh terhadap brief dan screenshot.
+
+#### Ditambah
+
+- Class `xui-toolbar-search`: kotak cari selebar 416px di bilah alat, seperti di halaman pengguna.
+- Bagian "Kerangka setiap halaman" di Pola Layout. Contoh halaman notifikasi, log aktivitas, panduan, dan yang baru sekarang menampilkan Navbar judul di atasnya.
+- Contoh HTML untuk state loading dan error yang belum ada: Input (loading), Checkbox (loading), Radio (loading dan error), Switch (loading dan error), dan Choice Card (loading).
+- Tabel "Selisih contoh halaman dengan screenshot" di Temuan Inkonsistensi.
+
+#### Diubah
+
+- Nilai yang tidak terlihat di referensi sekarang berlabel `KETETAPAN` dan berlaku sebagai standar DoT UI. Bagian daftarnya di Temuan Inkonsistensi bernama "Daftar Ketetapan". Di `tokens.json`, token seperti ini memakai `"source": "KETETAPAN"`.
+
+#### Diperbaiki
+
+- Radio dan Switch memberi `aria-invalid="true"` saat ada error.
+- 21 spec komponen sekarang punya poin "Keyboard" di bagian Aksesibilitas.
+- Versi komponen di `registry.json` dinaikkan sesuai perubahan 0.6.0 dan 0.7.0: Accordion, Activity Feed, Alert, Card, Checkbox, dan Password Input ke 1.1.0. Date Range ke 2.0.0. Radio ke 1.0.1. Switch ke 1.1.1.
+
+### Versi 0.7.0
+
+Dirilis 13 Desember 2026. Isi: 3 ditambah · 2 diubah.
+
+#### Ditambah
+
+- `DatePicker` (di file Date Range): satu kotak tanggal dengan kalender yang sama.
+- `formatDateShort`: mengubah `2026-12-13` menjadi `13 Des 2026`.
+- Date Range: prop `placeholder`, `todayLabel`, dan `hideLabel`.
+
+#### Diubah
+
+- Date Range tidak lagi memakai kalender bawaan browser. Kalendernya dibuat sendiri mengikuti screenshot: kepala gradasi krem, nama bulan di tengah, minggu mulai Senin, hari ini berupa lingkaran krem, dan tombol "Hari ini" di kaki.
+- Nilai bawaan `startLabel` dan `endLabel` menjadi "Tanggal awal" dan "Tanggal akhir". Keduanya sekarang hanya dibaca pembaca layar.
+
+#### Catatan migrasi
+
+1. Props React lama tetap berlaku. Format nilainya tetap `YYYY-MM-DD`.
+2. Di HTML, ganti `input[type=date]` di dalam `div.xui-date-range-part` dengan kotak pemicu dan panel baru. Salin susunannya dari spec Date Range.
+3. Hapus label kecil "Dari" dan "Sampai" yang tampil di atas kotak. Ganti dengan `span.visually-hidden`.
+
+### Versi 0.6.0
+
+Dirilis 13 Desember 2026. Isi: 14 ditambah · 7 diubah.
+
+Versi ini menyamakan komponen dan contoh halaman dengan 18 screenshot referensi.
+
+#### Ditambah
+
+- Komponen Board Table: tabel tugas per grup dengan baris yang bisa digeser, lewat mouse atau keyboard.
+- Komponen Profile Menu: tombol profil dan panel akun di Navbar.
+- `IconButton` (di Button), `NavbarSearch` (di Navbar), `AlertPanel` dan `DangerZone` (di Alert).
+- Activity Feed bentuk kartu (`variant="cards"`) untuk log aktivitas.
+- Accordion bentuk kartu (`variant="cards"`) dengan Badge dan tombol aksi, untuk halaman pengaturan.
+- Alert `tone="note"`: kotak krem untuk tips.
+- Card: prop `icon`, `collapsible`, dan `defaultCollapsed`.
+- Input: prop `iconStart`, `iconEnd`, `tinted`, dan `labelAction`. Password Input: prop `iconStart`, `tinted`, dan `labelAction`.
+- Table: prop `caution` dan `flush`, kolom `className`, serta class bantu `xui-table-user`, `xui-table-actions`, `xui-table-code`, dan `xui-table-check`.
+- Checkbox: prop `hideLabel`. Button: varian `danger-ghost`.
+- Badge: class `xui-badge-caps` dan `xui-badge-code`.
+- Token warna emas (`gold-050` sampai `gold-700`), `accent-subtle`, `accent-text`, `primary-muted`, `primary-soft`, `primary-border-subtle`, serta ukuran `control-xs`, `hero`, `row`, dan `menu`.
+- Sembilan contoh halaman baru: kotak masuk tiket, analitik, board, pengaturan, profil, notifikasi, log aktivitas, yang baru, dan panduan pengguna.
+- Class tata letak `xui-toolbar`, `xui-split`, `xui-definition`, `xui-doc`, dan `xui-release-*`.
+
+#### Diubah
+
+- Warna utama (`--xui-primary`) dari kuning `#F9C900` menjadi emas `#EDC75B`, mengikuti screenshot. Kuning PPT tetap ada sebagai `--xui-color-yellow-500` dan dipakai di logo.
+- Garis tepi kartu dan kontrol lebih terang. Sudut `md` menjadi 8px. Tinggi kontrol `md` menjadi 38px.
+- Page Hero: tampilan spanduk krem sekarang bawaan. Tombol aksi berada di bawah keterangan.
+- Pagination: tombol "Sebelumnya" dan "Berikutnya" berbentuk pil, halaman aktif berbentuk lingkaran emas.
+- Stat Card: ikon di kiri, label huruf besar, angka berwarna, dan batang kemajuan.
+- Chip Filter aktif berwarna ungu muda. Segmented Control aktif berwarna emas. Choice Card terpilih berlatar krem.
+- Halaman login: form di kiri, panel gelap di kanan. Contoh daftar ditulis ulang menjadi halaman daftar pengguna.
+
+#### Catatan migrasi
+
+Versi ini masih 0.x, jadi perubahan yang merusak boleh terjadi di versi MINOR. Ikuti langkah berikut saat naik dari 0.5.0.
+
+1. Select bukan lagi elemen `select` bawaan. Ganti `onChange={(event) => setNilai(event.target.value)}` menjadi `onChange={setNilai}`. Di HTML, ganti `<select class="form-control xui-select">` dengan susunan baru di spec Select.
+2. Combobox: susunan HTML berubah. Salin ulang dari spec Combobox. Props lama tetap berlaku.
+3. Page Hero: hapus `variant="highlight"` dan class `xui-page-hero-highlight`. Untuk kepala tanpa latar, pakai `variant="plain"` atau class `xui-page-hero-plain`. Di HTML, pindahkan `div.xui-page-hero-actions` ke dalam `div.xui-page-hero-main`.
+4. Stat Card: di HTML, pindahkan `span.xui-stat-card-icon` ke sebelum `div.xui-stat-card-main`.
+5. Pagination: di HTML, tombol sebelumnya dan berikutnya memakai class `xui-pagination-step` dan berisi teks.
+6. Choice Card: ikon centang dihapus. Hapus elemen ikon centang dari HTML Choice Card.
+7. Jika ada kode yang bergantung pada warna `#F9C900` lewat `--xui-primary`, ganti ke `--xui-color-yellow-500`.
+
+### Versi 0.5.0
+
+Dirilis 13 Desember 2026. Isi: 3 ditambah · 2 diubah.
+
+#### Ditambah
+
+- File logo resmi GlobalXtreme di `assets/logo/`.
+- Komponen Logo (wordmark dan ikon) yang berganti versi otomatis di mode terang dan gelap.
+- Prop `logo` pada Navbar.
+
+#### Diubah
+
+- Contoh Navbar, halaman login, dashboard, dan daftar sekarang memakai logo resmi, bukan huruf "GX".
+- Bagian Brand menampilkan logo dan aturan pemakaiannya.
+
+### Versi 0.4.0
+
+Dirilis 13 Desember 2026. Isi: 1 ditambah.
+
+#### Ditambah
+
+- Komponen baru, berstatus stable: Combobox, Date Range, Chart Card, Kanban, Calendar, dan Timeline. Tidak ada token baru.
+
+### Versi 0.3.0
+
+Dirilis 13 Desember 2026. Isi: 5 ditambah · 1 diubah · 2 diperbaiki.
+
+#### Ditambah
+
+- Pola layout dan empat halaman contoh: login, dashboard, form, dan daftar. Class tata letak baru di `src/base.css`: `xui-shell`, `xui-shell-body`, `xui-page`, `xui-page-narrow`, `xui-form-actions`, dan keluarga `xui-auth`.
+- Panduan implementasi untuk monolith, microservice atau micro-frontend, dan monorepo, beserta tabel perbandingan.
+- Script `scripts/install-skill.mjs` (perintah `npx dot-ui-install-skill`) untuk memasang skill dan `AGENTS.md` di proyek pemakai.
+- File opsional `dot-ui.config.json` untuk memindahkan lokasi `tokens.json`. Dipakai di monorepo.
+- File tipe TypeScript di `dist/types/`, dibuat oleh `npm run build`.
+
+#### Diubah
+
+- Breaking change: pintu impor CSS berganti dari `@globalxtreme/dot-ui/css` menjadi `@globalxtreme/dot-ui/dot-ui.css`. Nama lama ditolak TypeScript karena tidak berakhiran `.css`.
+
+#### Diperbaiki
+
+- Kelompok aksi di kepala Card sekarang rata kanan.
+- Contoh `Select` di dokumen memakai prop `options`, sesuai komponennya.
+
+#### Catatan migrasi
+
+Ganti baris `import '@globalxtreme/dot-ui/css';` menjadi `import '@globalxtreme/dot-ui/dot-ui.css';`.
+
+### Versi 0.2.0
+
+Dirilis 13 Desember 2026. Isi: 1 ditambah.
+
+#### Ditambah
+
+- Komponen tambahan dari screenshot, berstatus stable: Avatar, Menu, Drawer, Search Input, Password Input, Chip Filter, Segmented Control, Stat Card, Page Hero, Choice Card, Accordion, dan Activity Feed.
+
+### Versi 0.1.0
+
+Dirilis 13 Desember 2026. Isi: 6 ditambah.
+
+Rilis pertama.
+
+#### Ditambah
+
+- Token desain di `tokens/tokens.json`: warna primitif dan semantik untuk mode terang dan gelap, gradien, tipografi, jarak, ukuran, radius, bayangan, garis tepi, z-index, breakpoint, grid, gerak, dan opasitas.
+- Jembatan token ke variabel Bootstrap 6.0.0-alpha.2.
+- Komponen berstatus stable: Button, Input, Select, Checkbox, Radio, Switch, Card, Modal, Table, Badge, Alert, Toast, Tabs, Navbar, Sidebar, Pagination, Tooltip, Empty State, dan Skeleton.
+- Script `docs:build`, `ds:check`, dan `ds:new`.
+- Skill untuk AI agent di `skills/dot-ui/`.
+- Dokumen `docs/DESIGN_SYSTEM.md` dan `docs/design-system.html`.

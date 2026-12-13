@@ -24,6 +24,7 @@ export function Switch({ label, description, error, loading = false, id, disable
           role="switch"
           id={inputId}
           className={error ? 'is-invalid' : undefined}
+          aria-invalid={error ? true : undefined}
           disabled={disabled || loading}
           aria-describedby={error ? `${inputId}-error` : undefined}
           aria-busy={loading || undefined}

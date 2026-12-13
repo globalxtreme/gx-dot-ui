@@ -88,6 +88,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Empty state tidak menerima fokus. Tombol aksinya dicapai dengan Tab dan ditekan dengan Enter atau Spasi.
 - Varian neutral memakai `role="status"`. Varian error memakai `role="alert"`.
 - Ikon diberi `aria-hidden="true"` karena maknanya ada di judul.
 - Judul memakai `<h3>`. Sesuaikan tingkat judul dengan halaman jika menulis HTML sendiri.

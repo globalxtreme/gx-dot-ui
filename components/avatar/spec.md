@@ -81,6 +81,7 @@ export function Contoh() {
 
 ## Aksesibilitas
 
+- Keyboard: Avatar tidak menerima fokus. Jika Avatar dibungkus tombol atau tautan, fokus ada di pembungkusnya.
 - Wadah memakai `role="img"` dan `aria-label` berisi nama. Status ikut disebut, misalnya "Dewi Lestari, daring".
 - Gambar di dalamnya memakai `alt=""` supaya nama tidak dibacakan dua kali.
 - Status tidak hanya dibedakan dengan warna. Teksnya ada di `aria-label`.

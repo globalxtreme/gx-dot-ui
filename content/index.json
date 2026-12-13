@@ -55,6 +55,13 @@
       ]
     },
     {
+      "id": "template-admin",
+      "title": "Template Admin",
+      "files": [
+        "template-admin.md"
+      ]
+    },
+    {
       "id": "ikon",
       "title": "Ikon dan Ilustrasi",
       "files": [
@@ -63,7 +70,7 @@
     },
     {
       "id": "temuan",
-      "title": "Temuan Inkonsistensi dan Daftar ASUMSI",
+      "title": "Temuan Inkonsistensi dan Daftar Ketetapan",
       "files": [
         "08-temuan.md"
       ]
@@ -92,11 +99,18 @@
       "files": [
         "11-glosarium.md"
       ]
+    },
+    {
+      "id": "yang-baru",
+      "title": "Yang Baru",
+      "type": "changelog",
+      "intro": "yang-baru.md"
     }
   ],
   "bootstrap6": "09-risiko-alpha.md",
   "recipes": [
     "06-layout.md",
+    "template-admin.md",
     "pages/login.md",
     "pages/list.md",
     "pages/tickets.md",

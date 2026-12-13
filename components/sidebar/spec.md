@@ -22,13 +22,15 @@ Sidebar adalah daftar menu tegak di sisi kiri halaman. Sidebar dipakai saat menu
 3. Navigasi: `nav` dengan `aria-label`.
 4. Kelompok: `div.xui-sidebar-group` berisi judul `p.xui-sidebar-heading` (opsional) dan daftar `ul.xui-sidebar-list`.
 5. Butir: `a.xui-sidebar-link` berisi ikon `i.bi`, teks `span.xui-sidebar-label`, dan Badge (opsional).
-6. Kaki (opsional): `div.xui-sidebar-footer`.
+6. Submenu (opsional): `details.xui-sidebar-sub`. Kepalanya `summary.xui-sidebar-link` dengan panah `i.xui-sidebar-caret`. Isinya `ul.xui-sidebar-sublist`. Induk yang anaknya aktif diberi `xui-sidebar-link-parent`.
+7. Kaki (opsional): `div.xui-sidebar-footer`.
 
 ## Varian
 
 | Varian | Class | Kapan dipakai |
 | --- | --- | --- |
 | default | `xui-sidebar` | Layar lebar, mulai breakpoint `lg` (1024px). |
+| dengan submenu | butir berisi `details.xui-sidebar-sub` | Menu bertingkat, misalnya di Admin Layout. Hanya satu tingkat. |
 | rail | tambah `xui-sidebar-rail` | Hanya ikon. Menghemat ruang untuk tabel lebar. |
 | di dalam Drawer | taruh `aside.xui-sidebar` di dalam `dialog.drawer.drawer-start` | Layar kecil. Dibuka lewat tombol menu di Navbar. |
 
@@ -69,7 +71,7 @@ export function Contoh() {
         {
           id: 'utama',
           items: [
-            { id: 'kerja', label: 'My Work', href: '/my-work', icon: 'house', active: true },
+            { id: 'kerja', label: 'My Work', href: '/my-work', icon: 'house' },
             { id: 'notif', label: 'Notifikasi', href: '/notifikasi', icon: 'inbox', badge: <Badge tone="danger" appearance="solid">3</Badge> },
           ],
         },
@@ -78,6 +80,15 @@ export function Contoh() {
           heading: 'Spaces',
           items: [
             { id: 'harian', label: 'Daily Task', href: '/spaces/daily-task', icon: 'kanban' },
+            {
+              id: 'manajemen',
+              label: 'Manajemen',
+              icon: 'people',
+              children: [
+                { id: 'pengguna', label: 'Pengguna', href: '/pengguna', active: true },
+                { id: 'role', label: 'Role dan akses', href: '/role' },
+              ],
+            },
             { id: 'arsip', label: 'Arsip', href: '/spaces/arsip', icon: 'archive', disabled: true },
           ],
         },
@@ -103,10 +114,14 @@ export function Contoh() {
 
 Isi `SidebarGroup`: `id: string`, `heading?: string`, `items: SidebarItem[]`.
 
-Isi `SidebarItem`: `id: string`, `label: string`, `href: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`.
+Isi `SidebarItem`: `id: string`, `label: string`, `href?: string`, `icon?: string`, `badge?: ReactNode`, `active?: boolean`, `disabled?: boolean`, `children?: SidebarItem[]`, `defaultOpen?: boolean`.
+
+Butir yang punya `children` menjadi submenu. Submenu terbuka sendiri jika salah satu anaknya `active`. Di mode rail, butir induk menjadi tautan ke anak yang aktif atau anak pertama.
 
 ## Aksesibilitas
 
+- Keyboard: Tab berpindah antar tautan dari atas ke bawah. Enter membuka halaman. Enter atau Spasi pada kepala submenu membuka dan menutup submenu. Tautan nonaktif dilewati.
+- Submenu memakai `details` dan `summary` bawaan browser, sehingga pembaca layar menyebut keadaan terbuka atau tertutup.
 - Wadah memakai `<aside>` dan daftar dibungkus `<nav>` dengan `aria-label` yang berbeda dari Navbar.
 - Butir halaman saat ini memakai `aria-current="page"`.
 - Pada varian rail, teks tetap ada untuk pembaca layar dan muncul sebagai `title` saat kursor diam di atas ikon.

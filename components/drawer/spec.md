@@ -105,6 +105,7 @@ Komponen React memakai fungsi bawaan browser `showModal()` dan `close()`. Tidak 
 
 ## Aksesibilitas
 
+- Keyboard: Tab dan Shift+Tab berputar di dalam Drawer selama terbuka. Escape menutup Drawer dan mengembalikan fokus ke tombol pembuka.
 - Elemen `<dialog>` mengurung fokus dan mengembalikannya ke tombol pembuka saat ditutup.
 - Judul terhubung lewat `aria-labelledby`.
 - Esc menutup Drawer, kecuali saat loading atau `dismissible` bernilai `false`.

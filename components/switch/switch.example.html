@@ -16,6 +16,23 @@
   </div>
   <div class="form-field xui-field xui-switch">
     <div class="switch">
+      <input type="checkbox" role="switch" id="switchContohEmail" checked disabled aria-busy="true">
+    </div>
+    <div class="form-field-content">
+      <label for="switchContohEmail">Notifikasi email<span class="spinner-border spinner-sm ms-2" role="status" aria-label="Menyimpan"></span></label>
+    </div>
+  </div>
+  <div class="form-field xui-field xui-switch">
+    <div class="switch">
+      <input type="checkbox" role="switch" id="switchContohWa" class="is-invalid" aria-invalid="true" aria-describedby="switchContohWa-error">
+    </div>
+    <div class="form-field-content">
+      <label for="switchContohWa">Notifikasi WhatsApp</label>
+      <div id="switchContohWa-error" class="invalid-feedback d-block">Nomor WhatsApp belum diisi di profil.</div>
+    </div>
+  </div>
+  <div class="form-field xui-field xui-switch">
+    <div class="switch">
       <input type="checkbox" role="switch" id="switchContohMati" disabled>
     </div>
     <label for="switchContohMati">Pengaturan terkunci oleh admin</label>

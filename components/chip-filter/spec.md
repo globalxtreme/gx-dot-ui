@@ -92,6 +92,7 @@ Isi `ChipFilterOption`: `value: string`, `label: ReactNode`, `count?: number`, `
 
 ## Aksesibilitas
 
+- Keyboard: Tab berpindah antar chip. Enter atau Spasi menyalakan atau mematikan chip.
 - Setiap chip adalah `<button>` dengan `aria-pressed`, sehingga pembaca layar menyebut "ditekan" atau "tidak ditekan".
 - Kelompok memakai `role="group"` dan `aria-label`.
 - Chip terpilih dibedakan dengan garis dan latar, bukan warna teks saja.
